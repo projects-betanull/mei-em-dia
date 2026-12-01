@@ -844,6 +844,46 @@ A.append(("cancelar-nfs-e-mei-emissor-nacional","Como cancelar NFS-e do MEI no E
 <p>Cancelar nota não serve para esconder faturamento. Se o serviço foi prestado e pago, a receita existe e precisa ser declarada, com nota ou sem.</p>
 """))
 
+A.append(("codigo-de-tributacao-nacional-nfs-e-mei","Código de Tributação Nacional na NFS-e do MEI: como achar o seu (e o item da NBS)",
+"O Código de Tributação Nacional tem 6 dígitos: item e subitem da LC 116 mais o desdobro nacional. Veja como o MEI acha o seu e preenche o item da NBS.",
+"""<h1>Código de Tributação Nacional na NFS-e do MEI: como achar o seu (e o item da NBS)</h1>
+<p>Na etapa <strong>Serviço</strong> do Emissor Nacional da NFS-e, o MEI precisa escolher o <strong>"Código de Tributação Nacional"</strong>. É o campo que mais trava quem emite a primeira nota: a lista é enorme, os nomes são técnicos e nenhum deles parece com o que você faz no dia a dia. Logo depois vem outro campo novo, o <strong>"Item da NBS correspondente ao serviço prestado"</strong>. Este guia mostra o que cada código significa, como achar o seu sem chutar e o que fazer quando a lista não aceita o código.</p>
+<h2>Resposta curta</h2>
+<p>O Código de Tributação Nacional tem <strong>6 dígitos</strong>: os 4 primeiros são o item e o subitem da lista de serviços da <strong>Lei Complementar 116/2003</strong> (a lei do ISS), e os 2 últimos são um desdobramento nacional criado para a NFS-e. Para achar o seu, parta da atividade do seu MEI, procure no campo por uma <strong>palavra-chave do serviço</strong> (não pelo código CNAE) e escolha a descrição que corresponde ao que você fez naquela nota. Depois, salve o serviço como favorito para não procurar de novo.</p>
+<h2>Como o código é montado</h2>
+<p>A LC 116 organiza os serviços em itens (por exemplo, o item 6 reúne serviços de cuidados pessoais, estética e atividades físicas) e subitens (6.01, 6.02...). Esses códigos têm 4 dígitos. O sistema nacional acrescentou mais 2, o <strong>desdobro</strong>, para separar serviços que estavam juntos no mesmo subitem. Por isso a dúvida "por que o código da NFS-e tem 6 dígitos se a LC 116 usa só 4?" é tão comum: o 01.07 da lei vira, por exemplo, <strong>01.07.01</strong> no emissor.</p>
+<p>Na nota, o código aparece com ou sem pontos, conforme a tela (010701 e 01.07.01 são o mesmo código).</p>
+<h2>Exemplos de códigos usados por MEIs</h2>
+<table><tr><th>Código</th><th>Serviço (resumo)</th><th>Exemplo de MEI</th></tr>
+<tr><td>01.01.01</td><td>Análise e desenvolvimento de sistemas</td><td>Desenvolvedor de sites e sistemas</td></tr>
+<tr><td>01.07.01</td><td>Suporte técnico em informática</td><td>Técnico de manutenção de computadores</td></tr>
+<tr><td>06.01.01</td><td>Barbearia, cabeleireiros, manicuros e pedicuros</td><td>Cabeleireiro, barbeiro, manicure</td></tr>
+<tr><td>06.02.01</td><td>Esteticistas, tratamento de pele e congêneres</td><td>Esteticista, designer de sobrancelhas</td></tr>
+<tr><td>08.02.01</td><td>Instrução, treinamento, orientação pedagógica</td><td>Professor particular, instrutor de cursos livres</td></tr></table>
+<p>A tabela é só um ponto de partida. Confira sempre a descrição completa no próprio emissor, porque um mesmo subitem pode ter mais de um desdobro, e cada prefeitura pode limitar quais códigos aceita.</p>
+<h2>Passo a passo para achar o seu código</h2>
+<ol><li><strong>Veja a atividade do seu MEI.</strong> No Certificado da Condição de MEI (CCMEI), no Portal do Empreendedor, estão a ocupação principal e as secundárias.</li>
+<li><strong>Pense no serviço da nota, não na empresa.</strong> O código descreve o que você prestou naquela nota. Se você faz manutenção de computadores e também dá aula de informática, cada serviço tem o seu código.</li>
+<li><strong>Busque por palavra-chave.</strong> No campo "Código de Tributação Nacional", digite uma palavra do serviço (por exemplo, "cabeleireiro", "informática", "treinamento") e leia as opções que aparecem.</li>
+<li><strong>Escolha a descrição mais específica.</strong> Se houver uma opção que descreve exatamente o seu serviço e outra genérica, fique com a específica.</li>
+<li><strong>Confira se o serviço é permitido para o seu MEI.</strong> O serviço da nota precisa estar entre as atividades do seu CNPJ. Se não estiver, não basta achar um código parecido: é preciso incluir a ocupação no cadastro, se ela for permitida ao MEI.</li>
+<li><strong>Salve como favorito.</strong> Depois da primeira nota, cadastre o serviço (código, NBS e descrição) para reaproveitar. Na emissão simplificada, exclusiva do MEI, você escolhe o serviço justamente a partir desses cadastros.</li></ol>
+<h2>CNAE não é Código de Tributação Nacional</h2>
+<p>É o erro mais comum. O CNAE (7 dígitos, como 9602-5/01) classifica a <strong>atividade da empresa</strong> no CNPJ. O Código de Tributação Nacional classifica o <strong>serviço da nota</strong> pela lista do ISS. Os dois conversam, mas não existe uma tabela oficial que transforme um no outro automaticamente. Use o CNAE para entender o que você pode fazer, e a busca por palavra-chave para achar o código da nota.</p>
+<h2>"Item da NBS correspondente ao serviço prestado"</h2>
+<p>A <strong>NBS</strong> (Nomenclatura Brasileira de Serviços) é outra classificação de serviços, com códigos de 9 dígitos no formato 1.XXXX.XX.XX. Ela ganhou importância com a Reforma Tributária, porque é usada para classificar as operações no IBS e na CBS. No Emissor Nacional, o campo aparece logo depois do Código de Tributação Nacional, e a lista costuma vir filtrada pelos itens compatíveis com o código escolhido.</p>
+<ul><li>Escolha o item da NBS que descreve o mesmo serviço do Código de Tributação Nacional.</li>
+<li>Se aparecer mais de uma opção parecida, leia a descrição completa e escolha a mais específica.</li>
+<li>Para o MEI, a NBS <strong>não muda o valor do imposto</strong>: tudo continua no valor fixo mensal do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>. Ela serve para classificar a operação, inclusive para o cliente que é empresa.</li></ul>
+<p>O que muda para o MEI com IBS e CBS em 2027 está no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
+<h2>O emissor não aceita o código. E agora?</h2>
+<ul><li><strong>O código não aparece na busca:</strong> tente sinônimos e palavras mais gerais ("manutenção", "reparação", "instrução"). Os nomes seguem a linguagem da lei, não a do dia a dia.</li>
+<li><strong>O código aparece, mas a nota é rejeitada:</strong> o município do local da prestação pode não aceitar aquele código. Confira se escolheu o município certo no início da etapa Serviço; se estiver certo, procure o setor de ISS da prefeitura.</li>
+<li><strong>Você emitiu com o código errado:</strong> a nota não pode ser editada. Substitua a nota ou cancele e emita de novo, como mostra o guia <a href="https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/">como cancelar NFS-e do MEI no Emissor Nacional</a>.</li></ul>
+<h2>Depois da etapa Serviço</h2>
+<p>Na etapa Valores, o bloco de tributação municipal vem travado para o MEI e o campo de tributos tem uma opção certa. Os dois estão explicados nos guias <a href="https://projects-betanull.github.io/mei-em-dia/tributacao-do-issqn-nfs-e-mei/">tributação do ISSQN na NFS-e do MEI</a> e <a href="https://projects-betanull.github.io/mei-em-dia/valor-aproximado-dos-tributos-nfs-e-mei/">valor aproximado dos tributos</a>. Emitida a nota, lance o valor no seu controle: ele entra no relatório mensal e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027).</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -859,6 +899,14 @@ A.append(("cancelar-nfs-e-mei-emissor-nacional","Como cancelar NFS-e do MEI no E
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"codigo-de-tributacao-nacional-nfs-e-mei":dict(grupo="nf",pub="2026-12-01",mod="2026-12-01",gratis=True,tit="Código de Tributação Nacional MEI: como achar na NFS-e",
+ resumo=["O <strong>Código de Tributação Nacional</strong> tem 6 dígitos: item e subitem da LC 116 mais o desdobro nacional (ex.: 01.07.01, suporte técnico em informática).",
+  "Busque no campo por uma <strong>palavra-chave do serviço</strong>, não pelo CNAE, e escolha a descrição mais específica.",
+  "No <strong>\"Item da NBS correspondente ao serviço prestado\"</strong>, escolha o item que descreve o mesmo serviço. Para o MEI, a NBS não muda o DAS."],
+ faq=[("Por que o Código de Tributação Nacional tem 6 dígitos se a LC 116 usa 4?","Os 4 primeiros dígitos são o item e o subitem da lista da LC 116. Os 2 últimos são um desdobramento nacional criado para a NFS-e, que separa serviços que estavam juntos no mesmo subitem. Exemplo: o subitem 01.07 vira 01.07.01."),
+  ("O Código de Tributação Nacional é o mesmo que o CNAE do MEI?","Não. O CNAE classifica a atividade da empresa no CNPJ; o Código de Tributação Nacional classifica o serviço da nota pela lista do ISS. Não há conversão oficial automática entre os dois."),
+  ("O item da NBS muda o imposto do MEI?","Não. O MEI continua pagando o valor fixo mensal do DAS. A NBS só classifica o serviço, o que é usado na Reforma Tributária para IBS e CBS.")],
+ rel=["nota-fiscal-mei","tributacao-do-issqn-nfs-e-mei","cancelar-nfs-e-mei-emissor-nacional"]),
 "cancelar-nfs-e-mei-emissor-nacional":dict(grupo="nf",pub="2026-11-27",mod="2026-11-27",gratis=True,tit="Como cancelar NFS-e MEI no Emissor Nacional (e substituir)",
  resumo=["Nas notas emitidas do Emissor Nacional, clique nos <strong>três pontinhos</strong> da nota e escolha cancelar ou substituir.",
   "O prazo de cancelamento é definido pelo <strong>município</strong>, até 730 dias. Fora das regras, aparece <strong>\"Solicitar Análise Fiscal\"</strong> e a prefeitura decide.",
@@ -951,7 +999,7 @@ META={
  faq=[("O MEI precisa emitir nota para pessoa física?","Em 2026, só se o cliente pedir. Para 2027, veja a seção \"O que muda em 2027\" acima: a regra geral passa a exigir documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel nessas vendas."),
   ("Emitir nota fiscal de serviço tem custo?","Não. O Emissor Nacional da NFS-e (site e app) é gratuito; basta a conta gov.br nível prata ou ouro."),
   ("Venda sem nota entra no faturamento?","Sim. Ela entra no relatório mensal e conta para o limite anual de faturamento.")],
- rel=["valor-aproximado-dos-tributos-nfs-e-mei","tributacao-do-issqn-nfs-e-mei","cancelar-nfs-e-mei-emissor-nacional"]),
+ rel=["codigo-de-tributacao-nacional-nfs-e-mei","valor-aproximado-dos-tributos-nfs-e-mei","tributacao-do-issqn-nfs-e-mei"]),
 "mei-pode-ter-funcionario":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-11-08",tit="MEI pode ter funcionário? Regras e custo em 2026 e 2027",
  resumo=["Em 2026 o MEI pode ter <strong>1 empregado</strong>. A partir de 1º/01/2027, pela LC 238/2026, até <strong>2</strong>.",
   "Cada um recebe salário mínimo ou piso da categoria. Encargos: <strong>3% de INSS + 8% de FGTS</strong>.",
@@ -1004,7 +1052,7 @@ META={
   "O ISS continua municipal e, no MEI, segue dentro do DAS."],
  faq=[("O MEI precisa fazer algo novo por causa da mudança de novembro?","Não. O MEI já emite a NFS-e pelo Emissor Nacional desde setembro de 2023. A mudança vale para ME e EPP."),
   ("Onde o MEI emite a nota de serviço?","No site nfse.gov.br ou no app NFS-e Mobile, com a conta gov.br nível prata ou ouro.")],
- rel=["nota-fiscal-mei","valor-aproximado-dos-tributos-nfs-e-mei","tributacao-do-issqn-nfs-e-mei"]),
+ rel=["nota-fiscal-mei","codigo-de-tributacao-nacional-nfs-e-mei","tributacao-do-issqn-nfs-e-mei"]),
 "como-sair-das-dividas":dict(grupo="fin",pub="2026-11-03",mod="2026-11-08",tit="Como sair das dívidas: plano em 7 passos",
  resumo=["Liste todas as dívidas (o Registrato e a Serasa ajudam a achar as esquecidas).",
   "Quite primeiro as de <strong>juros mais altos</strong>: rotativo do cartão e cheque especial.",
