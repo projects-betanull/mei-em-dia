@@ -23,8 +23,8 @@ table{border-collapse:collapse;width:100%;margin:16px 0;display:block;overflow-x
 @media(max-width:560px){.prazos{grid-template-columns:1fr}h1{font-size:1.6rem}.chips a{font-size:.85rem;padding:5px 10px;margin:0 4px 6px 0}header nav{gap:4px 12px}}
 footer{text-align:center;color:#6b7280;font-size:.85rem;padding:30px 20px;border-top:1px solid #e5e7eb}footer a{color:#6b7280}.aviso{font-size:.85rem;color:#6b7280}"""
 CHECKOUT2="https://pay.kiwify.com.br/YThmb2o"
-# Combo (MEI + Financeira). Preço: R$ 39,90 até 30/11/2026; a partir de 1º/12/2026, R$ 44,90.
-CHECKOUT3="https://pay.kiwify.com.br/JJkSEmX"; COMBO_PRECO="39,90"
+# Combo (MEI + Financeira). Preço: R$ 44,90 desde 1º/12/2026 (foi R$ 39,90 na Black Friday, até 30/11/2026).
+CHECKOUT3="https://pay.kiwify.com.br/JJkSEmX"; COMBO_PRECO="44,90"
 GRATIS=f"{BASE}/planilha-relatorio-mensal-mei-gratis/"
 MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
 def data_br(iso):
