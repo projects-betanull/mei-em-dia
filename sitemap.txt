@@ -21,3 +21,4 @@ https://projects-betanull.github.io/mei-em-dia/imposto-de-renda-mei-parcela-isen
 https://projects-betanull.github.io/mei-em-dia/tributacao-do-issqn-nfs-e-mei/
 https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/
 https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/
+https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei-cliente-exterior/

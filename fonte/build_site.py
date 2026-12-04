@@ -884,6 +884,48 @@ A.append(("codigo-de-tributacao-nacional-nfs-e-mei","Código de Tributação Nac
 <p>Na etapa Valores, o bloco de tributação municipal vem travado para o MEI e o campo de tributos tem uma opção certa. Os dois estão explicados nos guias <a href="https://projects-betanull.github.io/mei-em-dia/tributacao-do-issqn-nfs-e-mei/">tributação do ISSQN na NFS-e do MEI</a> e <a href="https://projects-betanull.github.io/mei-em-dia/valor-aproximado-dos-tributos-nfs-e-mei/">valor aproximado dos tributos</a>. Emitida a nota, lance o valor no seu controle: ele entra no relatório mensal e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027).</p>
 """))
 
+A.append(("nota-fiscal-mei-cliente-exterior","Nota fiscal MEI para cliente no exterior: como emitir a NFS-e de exportação de serviço",
+"MEI com cliente de fora: tomador \"Exterior\", NIF, \"Há imunidade, exportação de serviço ou não incidência\", modo de prestação e valor em reais. E o limite?",
+"""<h1>Nota fiscal MEI para cliente no exterior: como emitir a NFS-e de exportação de serviço</h1>
+<p>Cada vez mais MEIs prestam serviço para clientes de fora: tradução, design, programação, aulas on-line, edição de vídeo. Na hora da nota, o Emissor Nacional da NFS-e mostra campos que não aparecem na nota comum, como <strong>NIF</strong>, <strong>"Modo de Prestação"</strong> e <strong>"Vínculo entre as partes"</strong>. Este guia mostra como preencher cada etapa, o que acontece com o imposto e por que esse dinheiro conta, sim, para o limite do MEI.</p>
+<h2>Resposta curta</h2>
+<p>O MEI pode prestar serviço para cliente no exterior e deve emitir a NFS-e pelo Emissor Nacional, como em qualquer serviço. Na etapa do cliente, escolha que ele está localizado no <strong>"Exterior"</strong>; na etapa do serviço, responda <strong>"Sim"</strong> à pergunta <strong>"Há imunidade, exportação de serviço ou não incidência"</strong> e indique exportação, se o resultado do serviço acontece fora do Brasil. O valor da nota vai <strong>em reais</strong>. O DAS continua o mesmo, e a receita <strong>entra no limite anual do MEI</strong> (R$ 81 mil em 2026 e R$ 110 mil em 2027).</p>
+<h2>Antes de emitir: o que separar</h2>
+<ul><li>Nome completo ou razão social do cliente e endereço no exterior (cidade, código postal, estado ou província e país).</li>
+<li>O <strong>NIF</strong> do cliente, se ele tiver: é o número de identificação fiscal do país dele (o equivalente ao nosso CPF ou CNPJ).</li>
+<li>A invoice ou o combinado com o valor na moeda estrangeira.</li>
+<li>O comprovante do recebimento, com a data e o valor em reais que caiu na sua conta (banco, Wise, PayPal ou outra plataforma).</li></ul>
+<h2>Etapa Pessoas: o cliente no exterior</h2>
+<p>No bloco do tomador do serviço, o emissor pergunta <strong>"Onde está localizado"</strong>, com as opções <strong>"Brasil"</strong>, <strong>"Exterior"</strong> e <strong>"Tomador/Adquirente não informado"</strong>. Marque "Exterior". O campo de CPF/CNPJ dá lugar ao <strong>NIF</strong> e o endereço passa a ser o do exterior, com o país.</p>
+<p>Se o cliente não tiver NIF ou não quiser informar, o emissor pede o motivo de não informar. Escolha o que corresponde à situação e guarde o contrato ou as mensagens que identificam o cliente.</p>
+<h2>Etapa Serviço: exportação e comércio exterior</h2>
+<ol><li><strong>País e município da prestação:</strong> se você trabalhou daqui, a distância, informe o Brasil e o seu município.</li>
+<li><strong>Código de Tributação Nacional e item da NBS:</strong> os mesmos do serviço que você presta para clientes no Brasil. Se ainda não sabe qual é o seu, veja o guia <a href="https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/">Código de Tributação Nacional na NFS-e do MEI</a>.</li>
+<li><strong>"Há imunidade, exportação de serviço ou não incidência":</strong> responda "Sim" e escolha <strong>exportação de serviço</strong> quando o resultado do serviço acontece no exterior. O emissor pede então o país em que o resultado se verificou.</li>
+<li><strong>Descrição do serviço:</strong> descreva o que foi feito e o período (por exemplo, "Tradução de manual técnico, 40 páginas, novembro/2026"). Pode citar o número da invoice.</li></ol>
+<p>Logo depois vem o bloco de <strong>comércio exterior</strong>:</p>
+<table><tr><th>Campo</th><th>O que costuma ser marcado pelo MEI</th></tr>
+<tr><td>Modo de Prestação</td><td><strong>Transfronteiriço</strong>, quando você presta o serviço do Brasil, a distância, para o cliente lá fora. As outras opções (consumo no Brasil, movimento temporário de pessoas físicas, consumo no exterior) são para quando o cliente vem até aqui ou você vai até lá.</td></tr>
+<tr><td>Vínculo entre as partes</td><td>Sem vínculo com o tomador (quando o cliente não é empresa ligada à sua)</td></tr>
+<tr><td>Moeda</td><td>A moeda da invoice (dólar, euro, libra...)</td></tr>
+<tr><td>Valor do serviço em moeda estrangeira</td><td>O valor da invoice, na moeda dela</td></tr>
+<tr><td>Mecanismo de apoio/fomento (prestador e tomador)</td><td>Nenhum, se não houve financiamento ou incentivo à exportação</td></tr>
+<tr><td>Movimentação temporária de bens</td><td>Não, para serviço feito pela internet</td></tr></table>
+<p>Os nomes podem variar um pouco entre versões do emissor, mas a lógica é essa. Na dúvida sobre um campo específico, vale confirmar com um contador antes da primeira nota.</p>
+<h2>Etapa Valores: sempre em reais</h2>
+<p>O <strong>valor do serviço prestado</strong> é informado em reais, mesmo que o cliente pague em outra moeda. As fontes oficiais consultadas não trazem uma regra específica de câmbio para a nota do MEI. O caminho mais seguro e fácil de comprovar é usar o <strong>valor em reais que efetivamente entrou na sua conta</strong>, guardar o comprovante e usar sempre o mesmo critério. O bloco de tributação municipal continua travado para o MEI, como explica o guia <a href="https://projects-betanull.github.io/mei-em-dia/tributacao-do-issqn-nfs-e-mei/">tributação do ISSQN na NFS-e do MEI</a>.</p>
+<h2>E o imposto?</h2>
+<p>A Lei Complementar 116/2003 diz que o ISS não incide sobre a exportação de serviços, desde que o resultado não se verifique no Brasil. Para o MEI, porém, isso não muda a conta: o ISS do MEI é o valor fixo de R$ 5 que já está no <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>, e o DAS não depende do valor faturado nem de onde está o cliente. Não há imposto extra por exportar serviço.</p>
+<p>Atenção a um ponto: um serviço feito aqui, cujo resultado acontece aqui, não vira exportação só porque o pagamento veio de fora. Exemplo: atender um turista estrangeiro no seu salão é serviço no Brasil.</p>
+<h2>Conta para o limite do MEI?</h2>
+<p><strong>Sim.</strong> Microempresas e empresas de pequeno porte do Simples têm um limite adicional para exportação, mas o MEI não. A própria Receita Federal, nas perguntas e respostas sobre o MEI, diz que o limite é um só, somando mercado interno e externo. Ou seja:</p>
+<ul><li>em 2026, a soma do que você faturou no Brasil e no exterior não pode passar de <strong>R$ 81 mil</strong>;</li>
+<li>em 2027, o teto passa a <strong>R$ 110 mil</strong>, como mostra o guia do <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite do MEI</a>.</li></ul>
+<p>Com cliente que paga em dólar ou euro, o mesmo contrato vale mais ou menos em reais a cada mês. Some sempre o valor em reais e acompanhe o acumulado do ano, porque uma alta do câmbio pode aproximar você do limite sem que o volume de trabalho tenha mudado. Lance cada recebimento no <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas brutas</a>: a receita do exterior entra na linha de serviços, junto com a do Brasil.</p>
+<h2>Errei a nota de exportação</h2>
+<p>Como em qualquer NFS-e, a nota não pode ser editada depois de emitida. Use a substituição ou o cancelamento, conforme o prazo do seu município. O passo a passo está no guia <a href="https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/">como cancelar NFS-e do MEI no Emissor Nacional</a>.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -899,6 +941,14 @@ A.append(("codigo-de-tributacao-nacional-nfs-e-mei","Código de Tributação Nac
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"nota-fiscal-mei-cliente-exterior":dict(grupo="nf",sim=True,pub="2026-12-04",mod="2026-12-04",gratis=True,tit="Nota fiscal MEI para cliente no exterior: como emitir",
+ resumo=["No tomador, escolha <strong>\"Exterior\"</strong>; o CPF/CNPJ dá lugar ao <strong>NIF</strong> e ao endereço de fora.",
+  "Na etapa Serviço, responda \"Sim\" em <strong>\"Há imunidade, exportação de serviço ou não incidência\"</strong> e preencha o bloco de comércio exterior (serviço a distância: <strong>Transfronteiriço</strong>).",
+  "O valor vai em reais, o DAS não muda e a receita <strong>conta para o limite do MEI</strong>: não há limite extra de exportação."],
+ faq=[("MEI pode emitir nota fiscal para cliente no exterior?","Pode. A NFS-e é emitida pelo Emissor Nacional, com o tomador localizado no \"Exterior\", o NIF do cliente (se houver) e as informações de comércio exterior. O valor da nota é informado em reais."),
+  ("O faturamento do exterior conta para o limite do MEI?","Sim. Segundo a Receita Federal, o limite do MEI é um só, somando mercado interno e externo. O limite adicional de exportação vale para ME e EPP do Simples, não para o MEI."),
+  ("O MEI paga mais imposto ao exportar serviço?","Não. O MEI paga o valor fixo mensal do DAS, que não depende do faturamento nem de onde está o cliente.")],
+ rel=["limite-mei-2027","codigo-de-tributacao-nacional-nfs-e-mei","nota-fiscal-mei"]),
 "codigo-de-tributacao-nacional-nfs-e-mei":dict(grupo="nf",pub="2026-12-01",mod="2026-12-01",gratis=True,tit="Código de Tributação Nacional MEI: como achar na NFS-e",
  resumo=["O <strong>Código de Tributação Nacional</strong> tem 6 dígitos: item e subitem da LC 116 mais o desdobro nacional (ex.: 01.07.01, suporte técnico em informática).",
   "Busque no campo por uma <strong>palavra-chave do serviço</strong>, não pelo CNAE, e escolha a descrição mais específica.",
@@ -906,7 +956,7 @@ META={
  faq=[("Por que o Código de Tributação Nacional tem 6 dígitos se a LC 116 usa 4?","Os 4 primeiros dígitos são o item e o subitem da lista da LC 116. Os 2 últimos são um desdobramento nacional criado para a NFS-e, que separa serviços que estavam juntos no mesmo subitem. Exemplo: o subitem 01.07 vira 01.07.01."),
   ("O Código de Tributação Nacional é o mesmo que o CNAE do MEI?","Não. O CNAE classifica a atividade da empresa no CNPJ; o Código de Tributação Nacional classifica o serviço da nota pela lista do ISS. Não há conversão oficial automática entre os dois."),
   ("O item da NBS muda o imposto do MEI?","Não. O MEI continua pagando o valor fixo mensal do DAS. A NBS só classifica o serviço, o que é usado na Reforma Tributária para IBS e CBS.")],
- rel=["nota-fiscal-mei","tributacao-do-issqn-nfs-e-mei","cancelar-nfs-e-mei-emissor-nacional"]),
+ rel=["nota-fiscal-mei","nota-fiscal-mei-cliente-exterior","cancelar-nfs-e-mei-emissor-nacional"]),
 "cancelar-nfs-e-mei-emissor-nacional":dict(grupo="nf",pub="2026-11-27",mod="2026-11-27",gratis=True,tit="Como cancelar NFS-e MEI no Emissor Nacional (e substituir)",
  resumo=["Nas notas emitidas do Emissor Nacional, clique nos <strong>três pontinhos</strong> da nota e escolha cancelar ou substituir.",
   "O prazo de cancelamento é definido pelo <strong>município</strong>, até 730 dias. Fora das regras, aparece <strong>\"Solicitar Análise Fiscal\"</strong> e a prefeitura decide.",
