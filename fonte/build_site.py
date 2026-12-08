@@ -926,6 +926,58 @@ A.append(("nota-fiscal-mei-cliente-exterior","Nota fiscal MEI para cliente no ex
 <p>Como em qualquer NFS-e, a nota não pode ser editada depois de emitida. Use a substituição ou o cancelamento, conforme o prazo do seu município. O passo a passo está no guia <a href="https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/">como cancelar NFS-e do MEI no Emissor Nacional</a>.</p>
 """))
 
+A.append(("emissao-simplificada-nfs-e-mei-servicos-favoritos","Emissão simplificada da NFS-e do MEI: como cadastrar \"Serviços Favoritos\" e emitir em 1 minuto",
+"A emissão simplificada é exclusiva do MEI e usa os \"Serviços Favoritos\". Veja como cadastrar o favorito, emitir a nota e quando usar a emissão completa.",
+"""<h1>Emissão simplificada da NFS-e do MEI: como cadastrar "Serviços Favoritos" e emitir em 1 minuto</h1>
+<p>O Emissor Nacional da NFS-e tem duas formas de emitir nota: a <strong>emissão completa</strong>, com todas as etapas e campos, e a <strong>emissão simplificada</strong>, uma modalidade <strong>exclusiva do MEI</strong>. Na simplificada, você informa o cliente, escolhe um serviço já cadastrado e digita o valor. O segredo está no cadastro prévio, chamado <strong>"Serviços Favoritos"</strong>. Este guia mostra como preparar o emissor uma vez e emitir as próximas notas em cerca de um minuto, e em que casos a simplificada não serve.</p>
+<h2>Resposta curta</h2>
+<p>Antes da primeira emissão simplificada, confira as <strong>configurações</strong> (e-mail, telefone e valor aproximado dos tributos) e cadastre pelo menos um serviço em <strong>"Serviços Favoritos"</strong>, com município, apelido, Código de Tributação Nacional, item da NBS e descrição. Depois, na emissão simplificada, basta informar o cliente, escolher o favorito, digitar o valor e clicar em <strong>"Emitir NFS-e"</strong>. Para cliente no exterior ou situações tributárias especiais, use a emissão completa.</p>
+<h2>Emissão simplificada x emissão completa</h2>
+<table><tr><th></th><th>Emissão simplificada</th><th>Emissão completa</th></tr>
+<tr><td>Quem pode usar</td><td>Só MEI</td><td>Todos os emissores</td></tr>
+<tr><td>Serviço</td><td>Escolhido entre os "Serviços Favoritos"</td><td>Preenchido na etapa Serviço, campo a campo</td></tr>
+<tr><td>O que você digita</td><td>Cliente, serviço favorito e valor</td><td>Pessoas, Serviço, Valores e revisão</td></tr>
+<tr><td>Cliente no exterior (exportação)</td><td>Não</td><td>Sim</td></tr>
+<tr><td>Tempo médio</td><td>Cerca de 1 minuto, depois do cadastro</td><td>Alguns minutos</td></tr></table>
+<p>Na prática, a simplificada atende a maioria dos MEIs que prestam sempre os mesmos serviços para clientes no Brasil: manicure, cabeleireiro, professor particular, técnico de informática, designer, fotógrafo.</p>
+<h2>Passo 1: confira as configurações</h2>
+<p>No menu superior do emissor, abra as configurações (ícone de engrenagem) e confira:</p>
+<ul><li><strong>E-mail</strong> e <strong>Telefone</strong>: dados de contato que aparecem na nota. Verifique o e-mail, se o emissor pedir.</li>
+<li><strong>Valor aproximado dos tributos</strong>: para o MEI, a opção indicada é <strong>"Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014)"</strong>. Alguns tutoriais mandam informar a alíquota do Simples, mas essa regra facilitada é para microempresas e empresas de pequeno porte; o MEI paga valor fixo e não tem alíquota. O motivo está no guia <a href="https://projects-betanull.github.io/mei-em-dia/valor-aproximado-dos-tributos-nfs-e-mei/">valor aproximado dos tributos na NFS-e do MEI</a>.</li></ul>
+<p>Salve. Essa configuração vale para as próximas notas, inclusive as simplificadas.</p>
+<h2>Passo 2: cadastre os "Serviços Favoritos"</h2>
+<p>No menu superior, abra <strong>"Serviços Favoritos"</strong> (ícone de estrela) e clique em <strong>"+ Novo Serviço Favorito"</strong>. Preencha:</p>
+<table><tr><th>Campo</th><th>O que colocar</th></tr>
+<tr><td>Município</td><td>Onde o serviço costuma ser prestado (normalmente, o seu)</td></tr>
+<tr><td>Apelido</td><td>Um nome curto para reconhecer na lista, como "Corte masculino" ou "Aula particular 1h"</td></tr>
+<tr><td>Código de Tributação Nacional</td><td>O código de 6 dígitos do serviço (veja o guia <a href="https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/">Código de Tributação Nacional na NFS-e do MEI</a>)</td></tr>
+<tr><td>Item da NBS</td><td>O item que descreve o mesmo serviço, quando o emissor pedir</td></tr>
+<tr><td>Descrição do serviço</td><td>Um texto padrão, que você pode completar em cada nota</td></tr></table>
+<p>Clique em <strong>"Salvar"</strong>. Você pode cadastrar vários favoritos: um para cada serviço diferente que presta, ou para o mesmo serviço em municípios diferentes.</p>
+<p><strong>Dica de descrição:</strong> escreva o que é fixo ("Serviço de manutenção de computador") e deixe para completar na nota o que muda (data, quantidade, número do pedido).</p>
+<h2>Passo 3: emita a nota pela emissão simplificada</h2>
+<ol><li>Entre no Emissor Nacional (nfse.gov.br) com a conta gov.br ou o certificado digital.</li>
+<li>Abra a opção de nova NFS-e e escolha a <strong>emissão simplificada</strong>.</li>
+<li>Informe o <strong>CPF ou CNPJ do cliente</strong>. Quando o cliente é empresa, os dados costumam vir do cadastro da Receita.</li>
+<li>Escolha o <strong>serviço favorito</strong> na lista.</li>
+<li>Digite o <strong>valor do serviço</strong>.</li>
+<li>Se quiser completar a descrição, clique no lápis ao lado do serviço prestado e acrescente o que mudou naquela nota.</li>
+<li>Revise e clique em <strong>"Emitir NFS-e"</strong>.</li></ol>
+<p>Depois de emitida, baixe o <strong>DANFSe em PDF</strong> (a versão para mandar ao cliente) e, se o cliente pedir, o <strong>XML</strong>. As notas ficam na consulta de notas emitidas.</p>
+<h2>Quando usar a emissão completa</h2>
+<p>A simplificada não cobre todas as situações. Use a completa quando:</p>
+<ul><li>o cliente estiver no <strong>exterior</strong> (exportação de serviço), como mostra o guia <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei-cliente-exterior/">nota fiscal MEI para cliente no exterior</a>;</li>
+<li>o ISS for devido no município do cliente ou houver alguma situação tributária específica;</li>
+<li>você precisar de um campo que a simplificada não mostra (por exemplo, informações de obra ou de evento).</li></ul>
+<p>Se a emissão simplificada não aceitar a nota ou não mostrar o campo de que você precisa, volte e faça pela completa. A nota tem o mesmo valor legal nas duas formas.</p>
+<h2>E pelo celular?</h2>
+<p>O aplicativo oficial <strong>NFS-e Mobile</strong> (Android e iOS) segue a mesma lógica: ele emite a partir dos serviços já cadastrados como favoritos no emissor web. Por isso, faça o cadastro dos favoritos no computador primeiro. Se estiver sem internet, a nota fica guardada como não transmitida e é enviada quando a conexão voltar; confira depois se ela foi emitida.</p>
+<h2>Errei a nota simplificada</h2>
+<p>Vale a mesma regra de qualquer NFS-e: a nota emitida não pode ser editada. Substitua ou cancele, conforme o prazo do seu município, como explica o guia <a href="https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/">como cancelar NFS-e do MEI no Emissor Nacional</a>. Se o erro estava no favorito (código ou descrição), corrija o cadastro antes da próxima nota.</p>
+<h2>Depois de emitir</h2>
+<p>A emissão rápida facilita esquecer o controle. Lance cada nota no seu controle financeiro no mesmo dia: o valor entra no relatório mensal de receitas brutas e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027). O imposto não muda: o MEI continua pagando o valor fixo do DAS.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -941,6 +993,14 @@ A.append(("nota-fiscal-mei-cliente-exterior","Nota fiscal MEI para cliente no ex
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"emissao-simplificada-nfs-e-mei-servicos-favoritos":dict(grupo="nf",pub="2026-12-08",mod="2026-12-08",gratis=True,tit="Emissão simplificada NFS-e MEI: Serviços Favoritos",
+ resumo=["A <strong>emissão simplificada</strong> é exclusiva do MEI: você informa o cliente, escolhe um serviço cadastrado e digita o valor.",
+  "Antes, cadastre o serviço em <strong>\"Serviços Favoritos\"</strong> (estrela no menu): município, apelido, Código de Tributação Nacional, item da NBS e descrição.",
+  "Para cliente no exterior ou situação tributária especial, use a <strong>emissão completa</strong>."],
+ faq=[("Quem pode usar a emissão simplificada da NFS-e?","Só o MEI. Os demais emissores usam a emissão completa do Emissor Nacional."),
+  ("Por que não aparece nenhum serviço na emissão simplificada?","Porque a emissão simplificada usa os \"Serviços Favoritos\". Cadastre pelo menos um serviço em \"+ Novo Serviço Favorito\", com o Código de Tributação Nacional e a descrição, e ele passa a aparecer na lista."),
+  ("Dá para emitir nota para cliente no exterior pela emissão simplificada?","Não. A exportação de serviço exige a emissão completa, com o tomador no exterior e os campos de comércio exterior.")],
+ rel=["codigo-de-tributacao-nacional-nfs-e-mei","nota-fiscal-mei","valor-aproximado-dos-tributos-nfs-e-mei"]),
 "nota-fiscal-mei-cliente-exterior":dict(grupo="nf",sim=True,pub="2026-12-04",mod="2026-12-04",gratis=True,tit="Nota fiscal MEI para cliente no exterior: como emitir",
  resumo=["No tomador, escolha <strong>\"Exterior\"</strong>; o CPF/CNPJ dá lugar ao <strong>NIF</strong> e ao endereço de fora.",
   "Na etapa Serviço, responda \"Sim\" em <strong>\"Há imunidade, exportação de serviço ou não incidência\"</strong> e preencha o bloco de comércio exterior (serviço a distância: <strong>Transfronteiriço</strong>).",
@@ -1049,7 +1109,7 @@ META={
  faq=[("O MEI precisa emitir nota para pessoa física?","Em 2026, só se o cliente pedir. Para 2027, veja a seção \"O que muda em 2027\" acima: a regra geral passa a exigir documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel nessas vendas."),
   ("Emitir nota fiscal de serviço tem custo?","Não. O Emissor Nacional da NFS-e (site e app) é gratuito; basta a conta gov.br nível prata ou ouro."),
   ("Venda sem nota entra no faturamento?","Sim. Ela entra no relatório mensal e conta para o limite anual de faturamento.")],
- rel=["codigo-de-tributacao-nacional-nfs-e-mei","valor-aproximado-dos-tributos-nfs-e-mei","tributacao-do-issqn-nfs-e-mei"]),
+ rel=["codigo-de-tributacao-nacional-nfs-e-mei","emissao-simplificada-nfs-e-mei-servicos-favoritos","valor-aproximado-dos-tributos-nfs-e-mei"]),
 "mei-pode-ter-funcionario":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-11-08",tit="MEI pode ter funcionário? Regras e custo em 2026 e 2027",
  resumo=["Em 2026 o MEI pode ter <strong>1 empregado</strong>. A partir de 1º/01/2027, pela LC 238/2026, até <strong>2</strong>.",
   "Cada um recebe salário mínimo ou piso da categoria. Encargos: <strong>3% de INSS + 8% de FGTS</strong>.",
