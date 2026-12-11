@@ -978,6 +978,49 @@ A.append(("emissao-simplificada-nfs-e-mei-servicos-favoritos","Emissão simplifi
 <p>A emissão rápida facilita esquecer o controle. Lance cada nota no seu controle financeiro no mesmo dia: o valor entra no relatório mensal de receitas brutas e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027). O imposto não muda: o MEI continua pagando o valor fixo do DAS.</p>
 """))
 
+A.append(("alterar-atividade-mei-ocupacao-portal-do-empreendedor","Como alterar a atividade do MEI (ocupação principal e secundárias) no Portal do Empreendedor",
+"No Portal do Empreendedor: \"Já sou MEI\" > \"Atualização Cadastral\". Troque a ocupação principal ou inclua até 15 secundárias, grátis. Veja o efeito no DAS e na nota.",
+"""<h1>Como alterar a atividade do MEI (ocupação principal e secundárias) no Portal do Empreendedor</h1>
+<p>Começou a fazer um serviço novo, passou a vender produtos além de prestar serviços ou abriu o MEI com a atividade errada? A atividade do MEI, chamada de <strong>ocupação</strong> no Portal do Empreendedor (e ligada a um código CNAE), pode ser trocada ou ampliada pela internet, de graça, em poucos minutos. Este guia mostra o caminho no portal, as regras de quantas ocupações você pode ter e o que muda no DAS e na nota fiscal depois da alteração.</p>
+<h2>Resposta curta</h2>
+<p>No Portal do Empreendedor, entre em <strong>"Já sou MEI"</strong>, abra a <strong>"Atualização Cadastral"</strong> do MEI e clique em <strong>"Solicitar"</strong>. Faça login com a conta gov.br (nível prata ou ouro), altere a <strong>ocupação principal</strong> ou inclua, altere ou remova até <strong>15 ocupações secundárias</strong>, aceite as declarações e confirme. A mudança é gratuita, vale na hora e gera um novo <strong>CCMEI</strong>. Só podem ser escolhidas ocupações permitidas ao MEI.</p>
+<h2>Ocupação principal e ocupações secundárias</h2>
+<ul><li><strong>Ocupação principal:</strong> é a atividade mais importante do seu negócio. Só existe uma.</li>
+<li><strong>Ocupações secundárias:</strong> são as outras atividades que você também exerce. Podem ser até 15.</li></ul>
+<p>As duas valem igualmente para trabalhar e emitir nota. Não é preciso trocar a principal só porque começou um serviço novo: basta incluí-lo como secundária. Troque a principal quando o negócio mudou de verdade (por exemplo, a costureira que passou a viver principalmente de confeitaria).</p>
+<h2>Passo a passo no Portal do Empreendedor</h2>
+<ol><li>Acesse o Portal do Empreendedor, no site gov.br, e clique em <strong>"Já sou MEI"</strong>.</li>
+<li>Escolha o serviço de <strong>"Atualização Cadastral de MEI"</strong> e clique em <strong>"Solicitar"</strong>.</li>
+<li>Entre com a conta gov.br do titular do MEI. É preciso ter nível prata ou ouro.</li>
+<li>No quadro de dados para alteração, vá até as <strong>atividades</strong>.</li>
+<li>Para trocar a principal, pesquise a nova ocupação pelo nome e selecione. Para as secundárias, inclua, altere ou remova as ocupações que quiser, até o total de 15.</li>
+<li>Confira também os outros dados (endereço, telefone, e-mail, forma de atuação), já que o formulário é o mesmo.</li>
+<li>Leia e marque as <strong>declarações</strong>, clique em <strong>"Continuar"</strong> e depois em <strong>"Confirmar"</strong>.</li>
+<li>Emita o novo <strong>CCMEI</strong> (Certificado da Condição de Microempreendedor Individual) e guarde o PDF. Ele é o documento que comprova as novas atividades.</li></ol>
+<p>Os nomes dos botões podem mudar um pouco quando o portal é atualizado, mas o caminho é este. Desconfie de sites que cobram para fazer a alteração: pelo portal oficial ela é gratuita.</p>
+<h2>Quais ocupações podem ser escolhidas</h2>
+<p>O portal só mostra as ocupações permitidas ao MEI, que estão na lista oficial do Simples Nacional (Anexo XI da Resolução CGSN 140/2018). Ficam de fora, em geral, as profissões regulamentadas e as atividades intelectuais, como médico, advogado, engenheiro, psicólogo e muitas da área de tecnologia.</p>
+<p>Se a atividade que você passou a exercer não está na lista, não adianta escolher uma ocupação "parecida". Exercer atividade não permitida é motivo de <strong>desenquadramento</strong> do MEI: nesse caso, a comunicação deve ser feita até o último dia útil do mês seguinte ao fato, e a empresa passa a ser microempresa, com outras obrigações. Converse com um contador antes de decidir.</p>
+<h2>O que muda no DAS</h2>
+<p>O valor do DAS depende do tipo de atividade, não da quantidade de ocupações. Em 2026, com o salário mínimo de R$ 1.621:</p>
+<table><tr><th>Tipo de atividade</th><th>DAS mensal em 2026</th></tr>
+<tr><td>Só comércio ou indústria (INSS + R$ 1 de ICMS)</td><td>R$ 82,05</td></tr>
+<tr><td>Só serviços (INSS + R$ 5 de ISS)</td><td>R$ 86,05</td></tr>
+<tr><td>Comércio e serviços (INSS + R$ 1 + R$ 5)</td><td>R$ 87,05</td></tr></table>
+<p>Ou seja: se você era só prestador de serviço e incluiu uma ocupação de comércio, o DAS sobe R$ 1. Se era só comércio e incluiu um serviço, sobe R$ 5. A mudança aparece nas guias seguintes; confira o valor ao gerar o próximo DAS. Em 2027, os valores mudam com o novo salário mínimo, como explica o guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<h2>Prefeitura e licenças</h2>
+<p>Alterar a ocupação no portal não substitui as exigências do município. Dependendo da atividade e do endereço, a prefeitura pode pedir consulta prévia, alvará, licença sanitária ou outra providência. Isso vale principalmente para alimentos, beleza, saúde e atividades com atendimento ao público no endereço. Na dúvida, procure a sala do empreendedor ou o setor de licenciamento da sua cidade.</p>
+<h2>E a nota fiscal?</h2>
+<p>O serviço da nota precisa estar entre as ocupações do seu CNPJ. Por isso, inclua a atividade <strong>antes</strong> de faturar o serviço novo. Depois da alteração:</p>
+<ul><li>no Emissor Nacional da NFS-e, procure o <strong>Código de Tributação Nacional</strong> do serviço novo, como mostra o guia <a href="https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/">Código de Tributação Nacional na NFS-e do MEI</a>;</li>
+<li>cadastre o serviço novo nos favoritos, se você usa a <a href="https://projects-betanull.github.io/mei-em-dia/emissao-simplificada-nfs-e-mei-servicos-favoritos/">emissão simplificada</a>;</li>
+<li>se passou a vender produtos, a nota de venda (NF-e) segue as regras do seu estado.</li></ul>
+<h2>Quantas vezes dá para alterar?</h2>
+<p>Não há limite de alterações: o MEI pode atualizar as ocupações sempre que o negócio mudar, enquanto o CNPJ estiver ativo. O que importa é que o cadastro reflita o que você realmente faz. Uma boa prática é revisar as ocupações uma vez por ano, junto com a DASN-SIMEI.</p>
+<h2>Depois da alteração</h2>
+<p>A receita das ocupações novas soma no mesmo faturamento do MEI e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027). No relatório mensal, separe o que veio de comércio e de indústria do que veio de serviços, porque a DASN-SIMEI pede os valores por tipo de atividade.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -993,6 +1036,14 @@ A.append(("emissao-simplificada-nfs-e-mei-servicos-favoritos","Emissão simplifi
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-11",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
+ resumo=["Caminho: <strong>\"Já sou MEI\" > \"Atualização Cadastral de MEI\" > \"Solicitar\"</strong>, com login gov.br prata ou ouro. É grátis e vale na hora.",
+  "O MEI tem <strong>1 ocupação principal</strong> e até <strong>15 secundárias</strong>, todas da lista de ocupações permitidas.",
+  "Incluir comércio num MEI só de serviços soma R$ 1 ao DAS; incluir serviço num MEI só de comércio soma R$ 5. Emita o novo CCMEI no fim."],
+ faq=[("Quantas atividades o MEI pode ter?","Uma ocupação principal e até 15 ocupações secundárias, todas escolhidas da lista de ocupações permitidas ao MEI."),
+  ("Alterar a atividade do MEI custa alguma coisa?","Não. A atualização cadastral pelo Portal do Empreendedor é gratuita e feita pelo próprio MEI, com a conta gov.br."),
+  ("Mudar a atividade muda o valor do DAS?","Pode mudar. O DAS soma R$ 1 de ICMS para comércio ou indústria e R$ 5 de ISS para serviços. Quem passa a ter as duas atividades paga os dois valores.")],
+ rel=["das-mei-valor-vencimento","codigo-de-tributacao-nacional-nfs-e-mei","dasn-simei-declaracao-anual-mei"]),
 "emissao-simplificada-nfs-e-mei-servicos-favoritos":dict(grupo="nf",pub="2026-12-08",mod="2026-12-08",gratis=True,tit="Emissão simplificada NFS-e MEI: Serviços Favoritos",
  resumo=["A <strong>emissão simplificada</strong> é exclusiva do MEI: você informa o cliente, escolhe um serviço cadastrado e digita o valor.",
   "Antes, cadastre o serviço em <strong>\"Serviços Favoritos\"</strong> (estrela no menu): município, apelido, Código de Tributação Nacional, item da NBS e descrição.",
@@ -1016,7 +1067,7 @@ META={
  faq=[("Por que o Código de Tributação Nacional tem 6 dígitos se a LC 116 usa 4?","Os 4 primeiros dígitos são o item e o subitem da lista da LC 116. Os 2 últimos são um desdobramento nacional criado para a NFS-e, que separa serviços que estavam juntos no mesmo subitem. Exemplo: o subitem 01.07 vira 01.07.01."),
   ("O Código de Tributação Nacional é o mesmo que o CNAE do MEI?","Não. O CNAE classifica a atividade da empresa no CNPJ; o Código de Tributação Nacional classifica o serviço da nota pela lista do ISS. Não há conversão oficial automática entre os dois."),
   ("O item da NBS muda o imposto do MEI?","Não. O MEI continua pagando o valor fixo mensal do DAS. A NBS só classifica o serviço, o que é usado na Reforma Tributária para IBS e CBS.")],
- rel=["nota-fiscal-mei","nota-fiscal-mei-cliente-exterior","cancelar-nfs-e-mei-emissor-nacional"]),
+ rel=["nota-fiscal-mei","alterar-atividade-mei-ocupacao-portal-do-empreendedor","nota-fiscal-mei-cliente-exterior"]),
 "cancelar-nfs-e-mei-emissor-nacional":dict(grupo="nf",pub="2026-11-27",mod="2026-11-27",gratis=True,tit="Como cancelar NFS-e MEI no Emissor Nacional (e substituir)",
  resumo=["Nas notas emitidas do Emissor Nacional, clique nos <strong>três pontinhos</strong> da nota e escolha cancelar ou substituir.",
   "O prazo de cancelamento é definido pelo <strong>município</strong>, até 730 dias. Fora das regras, aparece <strong>\"Solicitar Análise Fiscal\"</strong> e a prefeitura decide.",

@@ -23,3 +23,4 @@ https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacion
 https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/
 https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei-cliente-exterior/
 https://projects-betanull.github.io/mei-em-dia/emissao-simplificada-nfs-e-mei-servicos-favoritos/
+https://projects-betanull.github.io/mei-em-dia/alterar-atividade-mei-ocupacao-portal-do-empreendedor/
