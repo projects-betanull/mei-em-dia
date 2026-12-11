@@ -751,17 +751,21 @@ A.append(("imposto-de-renda-mei-parcela-isenta-2027","Quanto do lucro do MEI é 
 """))
 
 A.append(("tributacao-do-issqn-nfs-e-mei","Tributação do ISSQN na NFS-e do MEI: o que marcar e por que o campo vem travado",
-"MEI que presta serviço no Brasil fica em \"Operação tributável\". Entenda a mensagem \"não podem ser alteradas\", as 4 opções do ISSQN e a retenção na NFS-e.",
+"Aviso \"não podem ser alteradas pois o tributo (ISSQN) será apurado pelo Simples Nacional\" é normal no MEI. Veja o que é \"exceto retenção\" e o que marcar.",
 """<h1>Tributação do ISSQN na NFS-e do MEI: o que marcar e por que o campo vem travado</h1>
 <p>Na etapa <strong>Valores</strong> do Emissor Nacional da NFS-e aparece o bloco <strong>"Tributação Municipal"</strong>, com a pergunta sobre a <strong>"Tributação do ISSQN sobre o serviço prestado"</strong>. Muitos MEIs travam aqui: o campo vem marcado, não deixa mudar e mostra um aviso dizendo que as informações <strong>"não podem ser alteradas"</strong>. Isso é normal. Este guia explica o que cada opção significa, por que o sistema decide sozinho para o MEI e o que fazer quando o cliente fala em ISS retido.</p>
 <h2>Resposta curta</h2>
 <p>Se você é MEI e prestou um serviço para um cliente no Brasil, a situação é <strong>"Operação tributável"</strong>. O ISS do MEI já está pago no <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>, em valor fixo de <strong>R$ 5 por mês</strong> para quem presta serviço, por isso a nota não calcula ISS nenhum. Você não precisa preencher alíquota, base de cálculo nem valor do imposto.</p>
 <h2>O aviso "As informações de Tributação Municipal abaixo não podem ser alteradas"</h2>
-<p>Quando o emissor reconhece que o CNPJ é de um MEI, ele preenche o bloco de tributação municipal sozinho e mostra um aviso parecido com este: <em>"As informações de Tributação Municipal abaixo não podem ser alteradas, pois o tributo (ISSQN) será apurado pelo Simples Nacional"</em>. O texto exato pode variar um pouco entre versões do emissor, mas a ideia é a mesma:</p>
+<p>Quando o emissor reconhece que o CNPJ é de um MEI, ele preenche o bloco de tributação municipal sozinho e mostra um aviso. Na versão atual, o texto é: <em>"As informações de tributação municipal abaixo, exceto retenção, não podem ser alteradas pois o tributo (ISSQN) será apurado pelo Simples Nacional. Para alguns serviços, dedução/redução pode ser alterada. Confira as regras do sistema."</em> Versões anteriores mostravam só a primeira frase, sem o "exceto retenção". A ideia é a mesma:</p>
 <ul><li>o ISS do MEI não é calculado nota a nota;</li>
 <li>ele é cobrado no DAS mensal, junto com o INSS (e o ICMS, se houver comércio ou indústria);</li>
 <li>por isso o sistema trava os campos e não deixa você informar alíquota ou valor.</li></ul>
 <p>Não é erro de cadastro nem bloqueio do seu CNPJ. Siga para a próxima etapa.</p>
+<h3>O que significam "exceto retenção" e "dedução/redução pode ser alterada"</h3>
+<ul><li><strong>"Exceto retenção":</strong> a única pergunta do bloco que continua aberta é a da retenção do ISSQN. Para o MEI, a resposta é sem retenção, como explicado mais abaixo.</li>
+<li><strong>"Para alguns serviços, dedução/redução pode ser alterada":</strong> algumas atividades, como certos serviços de construção, admitem deduzir materiais da base de cálculo nas regras do município. Para a grande maioria dos MEIs, não há nada a preencher: deixe sem dedução e sem redução.</li>
+<li><strong>"Confira as regras do sistema":</strong> é um lembrete genérico para casos especiais. Se o seu serviço é comum e o cliente está no Brasil, siga em frente.</li></ul>
 <h2>As 4 opções de tributação do ISSQN</h2>
 <p>O campo existe para todas as empresas, não só para o MEI. Pelo manual da NFS-e Nacional, as opções são:</p>
 <table><tr><th>Opção</th><th>Quando se usa</th><th>Para o MEI</th></tr>
@@ -1076,7 +1080,7 @@ META={
   ("Por que não aparece a opção de cancelar a NFS-e?","Quando a nota não cumpre as condições de cancelamento automático do município, o emissor troca a opção por \"Solicitar Análise Fiscal\". Também não dá para cancelar se o cliente já confirmou a nota, se há análise pendente ou se a prefeitura bloqueou a nota."),
   ("Cancelar NFS-e muda o DAS do MEI?","Não. O MEI paga valor fixo no DAS, sem ISS calculado por nota. O que muda é o controle: a nota cancelada sai do faturamento do mês, do relatório mensal e da conta do limite anual.")],
  rel=["nota-fiscal-mei","tributacao-do-issqn-nfs-e-mei","relatorio-mensal-de-receitas-brutas-mei"]),
-"tributacao-do-issqn-nfs-e-mei":dict(grupo="nf",pub="2026-11-24",mod="2026-11-24",gratis=True,tit="Tributação do ISSQN MEI na NFS-e: o que marcar",
+"tributacao-do-issqn-nfs-e-mei":dict(grupo="nf",pub="2026-11-24",mod="2026-12-11",gratis=True,tit="Tributação do ISSQN MEI na NFS-e: o que marcar",
  resumo=["MEI que presta serviço no Brasil fica em <strong>\"Operação tributável\"</strong>; o emissor costuma preencher e travar esse bloco sozinho.",
   "O aviso de que as informações de Tributação Municipal <strong>não podem ser alteradas</strong> é normal: o ISS do MEI é pago no DAS, em valor fixo de R$ 5 por mês.",
   "Na pergunta de retenção, o MEI fica <strong>sem retenção</strong> do ISSQN."],
