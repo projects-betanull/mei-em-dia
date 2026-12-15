@@ -24,3 +24,4 @@ https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs
 https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei-cliente-exterior/
 https://projects-betanull.github.io/mei-em-dia/emissao-simplificada-nfs-e-mei-servicos-favoritos/
 https://projects-betanull.github.io/mei-em-dia/alterar-atividade-mei-ocupacao-portal-do-empreendedor/
+https://projects-betanull.github.io/mei-em-dia/baixa-do-mei-como-encerrar-cnpj/

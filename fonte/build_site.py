@@ -1025,6 +1025,50 @@ A.append(("alterar-atividade-mei-ocupacao-portal-do-empreendedor","Como alterar 
 <p>A receita das ocupações novas soma no mesmo faturamento do MEI e conta para o limite do ano (R$ 81 mil em 2026 e R$ 110 mil em 2027). No relatório mensal, separe o que veio de comércio e de indústria do que veio de serviços, porque a DASN-SIMEI pede os valores por tipo de atividade.</p>
 """))
 
+A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ no Portal do Empreendedor (e o que fazer depois)",
+"Baixa do MEI pelo Portal do Empreendedor: \"Já sou MEI\" > \"Baixa de MEI\" > \"Solicitar baixa\". É grátis, dívidas não impedem. Veja o DAS do mês e a DASN de extinção.",
+"""<h1>Baixa do MEI: como encerrar o CNPJ no Portal do Empreendedor (e o que fazer depois)</h1>
+<p>Fim de ano é quando muita gente decide fechar o MEI: o negócio não andou, virou emprego com carteira ou o faturamento vai passar do limite. A baixa é feita pela internet, de graça, em poucos minutos. O que costuma dar problema é o que vem depois: o DAS do mês da baixa, a declaração de extinção e as dívidas que continuam existindo. Este guia mostra o caminho no Portal do Empreendedor e a lista do que fazer antes e depois de encerrar.</p>
+<h2>Resposta curta</h2>
+<p>No Portal do Empreendedor, entre em <strong>"Já sou MEI"</strong>, abra o serviço <strong>"Baixa de MEI"</strong> e clique em <strong>"Solicitar baixa"</strong>. Faça login com a conta gov.br, confira os dados, marque a declaração de baixa e confirme. A baixa é gratuita e vale na hora. <strong>Dívidas não impedem a baixa</strong>, mas passam a ser cobradas da pessoa física. Depois, pague o DAS até o mês da baixa e entregue a <strong>DASN-SIMEI de extinção</strong> no prazo.</p>
+<h2>Antes de dar baixa: a lista de conferência</h2>
+<ul><li><strong>Emita as últimas notas fiscais</strong> dos serviços e vendas já feitos. Depois da baixa, o CNPJ não emite mais nota.</li>
+<li><strong>Se tem empregado</strong>, faça o desligamento no eSocial antes de pedir a baixa.</li>
+<li><strong>Some o faturamento do ano</strong> até a data da baixa: você vai precisar dele na declaração de extinção. Se usa o <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas brutas</a>, o total já está pronto.</li>
+<li><strong>Veja se não é o caso de só mudar a atividade.</strong> Se o problema é a ocupação, a <a href="https://projects-betanull.github.io/mei-em-dia/alterar-atividade-mei-ocupacao-portal-do-empreendedor/">atualização cadastral</a> resolve sem fechar o CNPJ.</li>
+<li><strong>Escolha a data.</strong> O DAS é cobrado pelo mês inteiro (veja abaixo). Dar baixa no último dia do mês ou no primeiro dia do mês seguinte faz diferença de uma guia.</li></ul>
+<h2>Passo a passo da baixa no Portal do Empreendedor</h2>
+<ol><li>Acesse o Portal do Empreendedor, no gov.br, e clique em <strong>"Já sou MEI"</strong>.</li>
+<li>Escolha <strong>"Baixa de MEI"</strong> e clique em <strong>"Solicitar baixa"</strong>.</li>
+<li>Entre com a conta gov.br do titular (em geral, nível prata ou ouro).</li>
+<li>Confira os dados do CNPJ que aparecem na tela.</li>
+<li>Leia e marque a <strong>declaração de baixa</strong>.</li>
+<li>Confirme o pedido. A baixa é registrada na hora.</li>
+<li>Guarde o comprovante. Depois, emita a <strong>Certidão de Baixa de Inscrição no CNPJ</strong> no site da Receita Federal, pela emissão do comprovante de inscrição e situação cadastral.</li></ol>
+<p>Não existe taxa para a baixa feita pelo próprio MEI. Desconfie de sites que cobram para "fechar o CNPJ".</p>
+<h2>O DAS do mês da baixa</h2>
+<p>O DAS do MEI não é proporcional: <strong>o mês da baixa conta inteiro</strong>. Veja dois exemplos:</p>
+<table><tr><th>Data da baixa</th><th>Últimas guias a pagar</th></tr>
+<tr><td>31 de março</td><td>DAS de março (vence em 20 de abril)</td></tr>
+<tr><td>1º de abril</td><td>DAS de março (vence em 20 de abril) e DAS de abril (vence em 20 de maio)</td></tr></table>
+<p>Em 2026, cada guia custa R$ 82,05 (comércio ou indústria), R$ 86,05 (serviços) ou R$ 87,05 (os dois). As guias continuam disponíveis no PGMEI depois da baixa, e as que estiverem em atraso podem ser parceladas. Valores e vencimentos estão no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI</a>.</p>
+<h2>A DASN-SIMEI de extinção</h2>
+<p>Quem dá baixa entrega uma declaração anual especial, a <strong>DASN-SIMEI de extinção</strong>, com o faturamento de 1º de janeiro até a data da baixa. O prazo depende do mês do encerramento:</p>
+<table><tr><th>Mês da baixa</th><th>Prazo da declaração de extinção</th></tr>
+<tr><td>Janeiro a abril</td><td>Até 30 de junho do mesmo ano</td></tr>
+<tr><td>Maio a dezembro</td><td>Até o último dia do mês seguinte ao da baixa</td></tr></table>
+<p>Exemplo: quem der baixa em dezembro de 2026 entrega a declaração de extinção até <strong>31 de janeiro de 2027</strong>. Atrasar gera multa de 2% ao mês sobre os tributos declarados, com mínimo de R$ 50. Se a declaração do ano anterior ainda não foi entregue, faça as duas. O passo a passo da declaração está no guia da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a>.</p>
+<h2>E as dívidas?</h2>
+<p>A baixa não depende de estar em dia. Pela Lei Complementar 123/2006, o MEI pode encerrar mesmo com DAS em atraso, mas os débitos não somem: o titular continua responsável por eles, que podem ser cobrados no CPF e ir para a dívida ativa.</p>
+<p>Há uma novidade importante: a <strong>LC 238/2026</strong> perdoa a parte do INSS do DAS vencida até 13 de outubro de 2026, de forma automática, a partir de 1º de janeiro de 2027. O ICMS e o ISS da guia não entram no perdão. A exigência de pagar em dia as guias do primeiro semestre de 2027 vale para quem continua MEI. Se você está pensando em fechar com dívida antiga, entenda as regras no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS e do perdão das dívidas</a> antes de decidir.</p>
+<h2>INSS depois da baixa</h2>
+<p>As contribuições pagas no DAS continuam valendo para a aposentadoria e outros benefícios. Quem para de contribuir mantém a qualidade de segurado por um período (em geral, 12 meses depois da última contribuição, podendo chegar a 24 meses para quem já tem mais de 120 contribuições). Quem continua trabalhando por conta própria, sem CNPJ, pode contribuir como contribuinte individual.</p>
+<h2>Prefeitura, estado e alvarás</h2>
+<p>A baixa pelo portal é comunicada aos outros órgãos, mas na prática vale conferir. Depois de alguns dias, consulte sua inscrição municipal (e a estadual, se vendia produtos) e, se ainda aparecer ativa, peça o encerramento na prefeitura ou na Secretaria da Fazenda do estado.</p>
+<h2>Posso abrir outro MEI depois?</h2>
+<p>Pode. O número do CNPJ antigo não volta, mas você pode abrir um novo MEI no futuro, desde que não tenha dois ao mesmo tempo e cumpra as regras de enquadramento. Dívidas antigas no seu CPF podem atrapalhar, por isso resolva as pendências antes.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -1040,6 +1084,14 @@ A.append(("alterar-atividade-mei-ocupacao-portal-do-empreendedor","Como alterar 
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"baixa-do-mei-como-encerrar-cnpj":dict(grupo="obr",pub="2026-12-15",mod="2026-12-15",gratis=True,tit="Baixa do MEI: como encerrar o CNPJ e o que fazer depois",
+ resumo=["Caminho: <strong>\"Já sou MEI\" > \"Baixa de MEI\" > \"Solicitar baixa\"</strong>. É grátis e vale na hora; dívidas não impedem.",
+  "O DAS do mês da baixa é devido <strong>inteiro</strong>. Baixa no fim do mês evita uma guia a mais.",
+  "DASN-SIMEI de extinção: baixa de janeiro a abril, até 30/06; de maio a dezembro, até o <strong>último dia do mês seguinte</strong> (baixa em dez/2026: até 31/01/2027)."],
+ faq=[("Posso dar baixa no MEI com dívidas?","Pode. A baixa não depende de estar em dia, mas os débitos continuam existindo e podem ser cobrados do titular, no CPF."),
+  ("Qual o prazo da DASN-SIMEI de extinção?","Se a baixa for de janeiro a abril, até 30 de junho do mesmo ano. Se for de maio a dezembro, até o último dia do mês seguinte ao da baixa."),
+  ("Preciso pagar o DAS do mês em que dei baixa?","Sim. O DAS do MEI não é proporcional: o mês da baixa é cobrado inteiro, com vencimento no dia 20 do mês seguinte.")],
+ rel=["dasn-simei-declaracao-anual-mei","das-mei-valor-vencimento","alterar-atividade-mei-ocupacao-portal-do-empreendedor"]),
 "alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-11",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Atualização Cadastral de MEI\" > \"Solicitar\"</strong>, com login gov.br prata ou ouro. É grátis e vale na hora.",
   "O MEI tem <strong>1 ocupação principal</strong> e até <strong>15 secundárias</strong>, todas da lista de ocupações permitidas.",
@@ -1047,7 +1099,7 @@ META={
  faq=[("Quantas atividades o MEI pode ter?","Uma ocupação principal e até 15 ocupações secundárias, todas escolhidas da lista de ocupações permitidas ao MEI."),
   ("Alterar a atividade do MEI custa alguma coisa?","Não. A atualização cadastral pelo Portal do Empreendedor é gratuita e feita pelo próprio MEI, com a conta gov.br."),
   ("Mudar a atividade muda o valor do DAS?","Pode mudar. O DAS soma R$ 1 de ICMS para comércio ou indústria e R$ 5 de ISS para serviços. Quem passa a ter as duas atividades paga os dois valores.")],
- rel=["das-mei-valor-vencimento","codigo-de-tributacao-nacional-nfs-e-mei","dasn-simei-declaracao-anual-mei"]),
+ rel=["das-mei-valor-vencimento","codigo-de-tributacao-nacional-nfs-e-mei","baixa-do-mei-como-encerrar-cnpj"]),
 "emissao-simplificada-nfs-e-mei-servicos-favoritos":dict(grupo="nf",pub="2026-12-08",mod="2026-12-08",gratis=True,tit="Emissão simplificada NFS-e MEI: Serviços Favoritos",
  resumo=["A <strong>emissão simplificada</strong> é exclusiva do MEI: você informa o cliente, escolhe um serviço cadastrado e digita o valor.",
   "Antes, cadastre o serviço em <strong>\"Serviços Favoritos\"</strong> (estrela no menu): município, apelido, Código de Tributação Nacional, item da NBS e descrição.",
