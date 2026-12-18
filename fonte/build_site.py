@@ -1109,6 +1109,11 @@ A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado 
 <p>Na dúvida, mande os dois: ambos são gratuitos e saem na hora. Quem dá baixa no MEI emite outro documento, a certidão de baixa do CNPJ, como mostra o guia da <a href="https://projects-betanull.github.io/mei-em-dia/baixa-do-mei-como-encerrar-cnpj/">baixa do MEI</a>.</p>
 <h2>CCMEI digital pelo aplicativo</h2>
 <p>O aplicativo do MEI, da Receita Federal, emite uma versão simplificada do certificado, com <strong>QR code</strong>: quem recebe aponta a câmera do celular e confere a autenticidade. É prático para mostrar na hora, mas para abrir conta, assinar contrato ou participar de licitação prefira o PDF completo do portal.</p>
+<h2>Antes de mandar o CCMEI para alguém</h2>
+<ul><li>Confira se o nome fantasia e o endereço são os que você usa com clientes e no banco.</li>
+<li>Veja se a ocupação do serviço ou produto que você vai vender aparece no certificado. Se não aparecer, inclua antes de fechar negócio, porque a nota fiscal precisa bater com as atividades do CNPJ.</li>
+<li>Mande o PDF original, sem editar. Um arquivo alterado perde valor como comprovante.</li>
+<li>Guarde uma cópia junto com os comprovantes do DAS e as notas do mês: no fim do ano, isso facilita a declaração anual.</li></ul>
 <h2>Os dados do CCMEI estão errados</h2>
 <p>O certificado só mostra o que está no cadastro. Se o endereço, a ocupação ou a forma de atuação estão errados, corrija pela atualização cadastral do MEI no próprio Portal do Empreendedor e emita o CCMEI de novo. Se a situação aparece diferente de ativa, verifique pendências: DAS em atraso não impede a emissão, mas a falta da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> por vários anos pode levar ao cancelamento do CNPJ.</p>
 """))
