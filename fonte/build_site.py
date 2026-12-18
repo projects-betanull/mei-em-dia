@@ -1069,6 +1069,50 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 <p>Pode. O número do CNPJ antigo não volta, mas você pode abrir um novo MEI no futuro, desde que não tenha dois ao mesmo tempo e cumpra as regras de enquadramento. Dívidas antigas no seu CPF podem atrapalhar, por isso resolva as pendências antes.</p>
 """))
 
+A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado do MEI no Portal do Empreendedor (e para que serve)",
+"CCMEI no Portal do Empreendedor: \"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\". É grátis, não vence e mostra ocupações e situação. Veja a diferença para o cartão CNPJ.",
+"""<h1>CCMEI: como emitir o certificado do MEI no Portal do Empreendedor (e para que serve)</h1>
+<p>O banco pediu o "certificado do MEI" para abrir a conta PJ, o fornecedor quer um documento que prove que você é MEI ou você acabou de mudar de atividade e precisa do comprovante novo. Em todos esses casos, o documento é o <strong>CCMEI</strong>, o Certificado da Condição de Microempreendedor Individual. Ele é emitido de graça, pela internet, quantas vezes você quiser. Este guia mostra onde emitir, o que o certificado traz e como ele se diferencia do cartão CNPJ.</p>
+<h2>Resposta curta</h2>
+<p>No Portal do Empreendedor, no gov.br, clique em <strong>"Já sou MEI"</strong> e depois em <strong>"Emissão de Comprovante (CCMEI)"</strong>. Entre com a conta gov.br, informe o CPF ou o CNPJ, clique em <strong>"Continuar"</strong> e baixe o PDF. O CCMEI é gratuito, <strong>não tem prazo de validade</strong> e mostra a situação do MEI no dia em que foi emitido. Por isso, quando alguém pedir, emita um novo.</p>
+<h2>Passo a passo para emitir o CCMEI</h2>
+<ol><li>Acesse o Portal do Empreendedor, no site gov.br.</li>
+<li>Clique em <strong>"Já sou MEI"</strong>.</li>
+<li>Escolha <strong>"Emissão de Comprovante (CCMEI)"</strong>. Em algumas versões do portal, o nome aparece como "Emitir comprovante" ou "Emissão do Certificado".</li>
+<li>Entre com a conta gov.br do titular. Prefira o nível prata ou ouro: com o nível bronze, alguns serviços do portal ficam limitados.</li>
+<li>Informe o CPF ou o CNPJ e clique em <strong>"Continuar"</strong>.</li>
+<li>O certificado aparece em PDF. Baixe, salve no celular e imprima se precisar.</li></ol>
+<p>Não existe "segunda via": o documento é gerado na hora, com os dados atuais do cadastro. Desconfie de sites que cobram para emitir o CCMEI; o serviço oficial é gratuito.</p>
+<h2>O que aparece no CCMEI</h2>
+<table><tr><th>Informação</th><th>O que conferir</th></tr>
+<tr><td>Nome empresarial e nome fantasia</td><td>O nome empresarial do MEI é formado pelo número do CNPJ e o nome do titular</td></tr>
+<tr><td>CNPJ e data de abertura</td><td>Se o número bate com o que você informa nas notas e no banco</td></tr>
+<tr><td>Endereço</td><td>Se está atualizado; mudanças se fazem pela atualização cadastral</td></tr>
+<tr><td>Ocupação principal e secundárias</td><td>Se incluem tudo o que você faz e vende</td></tr>
+<tr><td>Forma de atuação</td><td>Estabelecimento fixo, internet, porta a porta etc.</td></tr>
+<tr><td>Situação cadastral e enquadramento no SIMEI</td><td>Deve aparecer ativa e enquadrada</td></tr></table>
+<p>O certificado também traz a declaração de enquadramento como MEI e o termo de dispensa de alvará e licença de funcionamento para atividades de baixo risco, nos termos da lei.</p>
+<h2>Para que serve</h2>
+<ul><li><strong>Abrir conta PJ</strong> e pedir crédito para o negócio.</li>
+<li><strong>Cadastro em fornecedores</strong>, atacados e plataformas que vendem só para CNPJ.</li>
+<li><strong>Contratos com clientes empresas</strong>, que costumam pedir o comprovante antes do primeiro pagamento.</li>
+<li><strong>Prefeitura e licenças:</strong> o CCMEI comprova a dispensa de alvará para atividades de baixo risco. Atividades de risco maior podem precisar de licença municipal mesmo assim.</li>
+<li><strong>Conferir o próprio cadastro:</strong> depois de <a href="https://projects-betanull.github.io/mei-em-dia/alterar-atividade-mei-ocupacao-portal-do-empreendedor/">alterar a atividade do MEI</a>, emita o CCMEI novo para ter certeza de que a mudança entrou.</li></ul>
+<h2>Validade: por que pedem um CCMEI "recente"</h2>
+<p>O CCMEI não vence. Ele é uma fotografia do cadastro no dia da emissão. Bancos e empresas costumam pedir um certificado emitido há pouco tempo (é comum ver 30, 60 ou 90 dias) porque querem saber a situação atual, não porque exista prazo em lei. Como a emissão é imediata e gratuita, o mais simples é emitir um novo sempre que alguém pedir.</p>
+<h2>CCMEI ou cartão CNPJ?</h2>
+<table><tr><th></th><th>CCMEI</th><th>Cartão CNPJ</th></tr>
+<tr><td>Nome oficial</td><td>Certificado da Condição de Microempreendedor Individual</td><td>Comprovante de Inscrição e de Situação Cadastral</td></tr>
+<tr><td>Onde emitir</td><td>Portal do Empreendedor</td><td>Site da Receita Federal</td></tr>
+<tr><td>O que comprova</td><td>Que a empresa é MEI, as ocupações e a dispensa de alvará</td><td>Os dados cadastrais do CNPJ (atividades em CNAE, endereço, situação)</td></tr>
+<tr><td>Quem costuma pedir</td><td>Bancos, prefeitura, fornecedores</td><td>Clientes empresas, órgãos públicos, cadastros em geral</td></tr></table>
+<p>Na dúvida, mande os dois: ambos são gratuitos e saem na hora. Quem dá baixa no MEI emite outro documento, a certidão de baixa do CNPJ, como mostra o guia da <a href="https://projects-betanull.github.io/mei-em-dia/baixa-do-mei-como-encerrar-cnpj/">baixa do MEI</a>.</p>
+<h2>CCMEI digital pelo aplicativo</h2>
+<p>O aplicativo do MEI, da Receita Federal, emite uma versão simplificada do certificado, com <strong>QR code</strong>: quem recebe aponta a câmera do celular e confere a autenticidade. É prático para mostrar na hora, mas para abrir conta, assinar contrato ou participar de licitação prefira o PDF completo do portal.</p>
+<h2>Os dados do CCMEI estão errados</h2>
+<p>O certificado só mostra o que está no cadastro. Se o endereço, a ocupação ou a forma de atuação estão errados, corrija pela atualização cadastral do MEI no próprio Portal do Empreendedor e emita o CCMEI de novo. Se a situação aparece diferente de ativa, verifique pendências: DAS em atraso não impede a emissão, mas a falta da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> por vários anos pode levar ao cancelamento do CNPJ.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -1084,6 +1128,14 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"ccmei-como-emitir-certificado-mei":dict(grupo="obr",pub="2026-12-18",mod="2026-12-18",tit="CCMEI: como emitir o certificado do MEI (grátis)",
+ resumo=["Caminho: <strong>\"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\"</strong>, com a conta gov.br. Informe CPF ou CNPJ e baixe o PDF.",
+  "O CCMEI é gratuito e <strong>não vence</strong>: mostra o cadastro no dia da emissão. Emita um novo sempre que pedirem.",
+  "É diferente do <strong>cartão CNPJ</strong>, emitido no site da Receita. O CCMEI comprova a condição de MEI e a dispensa de alvará de baixo risco."],
+ faq=[("O CCMEI tem validade?","Não há prazo de validade em lei. O certificado mostra a situação do MEI na data de emissão; bancos e empresas costumam pedir um emitido recentemente por política própria."),
+  ("Quanto custa emitir o CCMEI?","Nada. A emissão pelo Portal do Empreendedor é gratuita e pode ser repetida quantas vezes for preciso."),
+  ("Qual a diferença entre CCMEI e cartão CNPJ?","O CCMEI, emitido no Portal do Empreendedor, comprova a condição de MEI, as ocupações e a dispensa de alvará. O cartão CNPJ, emitido no site da Receita Federal, é o comprovante de inscrição e situação cadastral do CNPJ.")],
+ rel=["alterar-atividade-mei-ocupacao-portal-do-empreendedor","baixa-do-mei-como-encerrar-cnpj","dasn-simei-declaracao-anual-mei"]),
 "baixa-do-mei-como-encerrar-cnpj":dict(grupo="obr",pub="2026-12-15",mod="2026-12-15",gratis=True,tit="Baixa do MEI: como encerrar o CNPJ e o que fazer depois",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Baixa de MEI\" > \"Solicitar baixa\"</strong>. É grátis e vale na hora; dívidas não impedem.",
   "O DAS do mês da baixa é devido <strong>inteiro</strong>. Baixa no fim do mês evita uma guia a mais.",
@@ -1091,7 +1143,7 @@ META={
  faq=[("Posso dar baixa no MEI com dívidas?","Pode. A baixa não depende de estar em dia, mas os débitos continuam existindo e podem ser cobrados do titular, no CPF."),
   ("Qual o prazo da DASN-SIMEI de extinção?","Se a baixa for de janeiro a abril, até 30 de junho do mesmo ano. Se for de maio a dezembro, até o último dia do mês seguinte ao da baixa."),
   ("Preciso pagar o DAS do mês em que dei baixa?","Sim. O DAS do MEI não é proporcional: o mês da baixa é cobrado inteiro, com vencimento no dia 20 do mês seguinte.")],
- rel=["dasn-simei-declaracao-anual-mei","das-mei-valor-vencimento","alterar-atividade-mei-ocupacao-portal-do-empreendedor"]),
+ rel=["dasn-simei-declaracao-anual-mei","das-mei-valor-vencimento","ccmei-como-emitir-certificado-mei"]),
 "alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-11",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Atualização Cadastral de MEI\" > \"Solicitar\"</strong>, com login gov.br prata ou ouro. É grátis e vale na hora.",
   "O MEI tem <strong>1 ocupação principal</strong> e até <strong>15 secundárias</strong>, todas da lista de ocupações permitidas.",
