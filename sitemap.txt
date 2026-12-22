@@ -26,3 +26,4 @@ https://projects-betanull.github.io/mei-em-dia/emissao-simplificada-nfs-e-mei-se
 https://projects-betanull.github.io/mei-em-dia/alterar-atividade-mei-ocupacao-portal-do-empreendedor/
 https://projects-betanull.github.io/mei-em-dia/baixa-do-mei-como-encerrar-cnpj/
 https://projects-betanull.github.io/mei-em-dia/ccmei-como-emitir-certificado-mei/
+https://projects-betanull.github.io/mei-em-dia/parcelamento-das-mei-como-parcelar/

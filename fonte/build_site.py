@@ -1118,6 +1118,51 @@ A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado 
 <p>O certificado só mostra o que está no cadastro. Se o endereço, a ocupação ou a forma de atuação estão errados, corrija pela atualização cadastral do MEI no próprio Portal do Empreendedor e emita o CCMEI de novo. Se a situação aparece diferente de ativa, verifique pendências: DAS em atraso não impede a emissão, mas a falta da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> por vários anos pode levar ao cancelamento do CNPJ.</p>
 """))
 
+A.append(("parcelamento-das-mei-como-parcelar","Parcelamento do DAS MEI: como parcelar guias atrasadas (e quando esperar o perdão)",
+"Como parcelar o DAS atrasado do MEI: em até 60 vezes, parcela mínima de R$ 50, pedido no Portal do Simples Nacional ou no e-CAC. Veja quando vale esperar o perdão da LC 238/2026.",
+"""<h1>Parcelamento do DAS MEI: como parcelar guias atrasadas (e quando esperar o perdão)</h1>
+<p>Ficou com alguns meses de DAS sem pagar e o valor acumulado assustou? O MEI pode juntar as guias atrasadas e dividir tudo em parcelas mensais, sem contador e sem custo para pedir. Mas, no fim de 2026, há um detalhe que muda a conta: parte dessas dívidas vai ser perdoada pela LC 238/2026 a partir de 1º de janeiro de 2027. Este guia mostra as regras do parcelamento, o passo a passo e como decidir entre parcelar agora ou esperar.</p>
+<h2>Resposta curta</h2>
+<p>O parcelamento do MEI é pedido no <strong>Portal do Simples Nacional</strong>, em "MEI – Serviços", ou no <strong>e-CAC</strong>, com conta gov.br prata ou ouro. A dívida pode ser dividida em <strong>até 60 parcelas</strong>, com <strong>parcela mínima de R$ 50</strong>. O pedido só vale depois que você <strong>paga a primeira parcela</strong> até o vencimento. Antes de pedir, entregue as DASN-SIMEI em atraso. E se as suas guias atrasadas venceram <strong>até 13 de outubro de 2026</strong>, a parte do INSS delas entra no perdão: vale a pena esperar janeiro antes de parcelar.</p>
+<h2>As regras do parcelamento do MEI</h2>
+<table><tr><th>Regra</th><th>Como funciona</th></tr>
+<tr><td>Número de parcelas</td><td>Até 60. Também dá para escolher menos parcelas.</td></tr>
+<tr><td>Parcela mínima</td><td>R$ 50. Por isso, uma dívida de R$ 300 sai em no máximo 6 parcelas.</td></tr>
+<tr><td>Multa</td><td>Multa de mora de 20% sobre cada guia, aplicada ao consolidar a dívida.</td></tr>
+<tr><td>Juros</td><td>Taxa Selic acumulada, mais 1% no mês do pagamento de cada parcela.</td></tr>
+<tr><td>Quando começa a valer</td><td>Só depois do pagamento da 1ª parcela, dentro do vencimento.</td></tr>
+<tr><td>Quando é cancelado</td><td>Com 3 parcelas sem pagamento, seguidas ou não.</td></tr></table>
+<p>Como as parcelas seguintes recebem juros, elas costumam ficar um pouco maiores que a primeira. Pagar em dia evita que a dívida volte a crescer.</p>
+<h2>Antes de pedir: entregue as declarações</h2>
+<p>O sistema só consolida os débitos de anos com a declaração anual entregue. Se ficou alguma <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> para trás, entregue primeiro. A DASN em atraso gera multa própria, de no mínimo R$ 50 por ano, que não entra nesse parcelamento. Depois de entregar, os débitos podem levar alguns dias para aparecer no sistema.</p>
+<h2>Passo a passo para parcelar o DAS</h2>
+<ol><li>Acesse o <strong>Portal do Simples Nacional</strong> e entre em "MEI – Serviços". O login usa o CNPJ, o CPF do responsável e o código de acesso do Simples Nacional. Quem prefere a conta gov.br usa o e-CAC, no serviço "Parcelamento – Microempreendedor Individual".</li>
+<li>Abra o menu de parcelamento e escolha <strong>"Pedido de Parcelamento"</strong>.</li>
+<li>Confira a lista de guias em atraso que o sistema mostra, com multa e juros já somados.</li>
+<li>Escolha o número de parcelas, respeitando o limite de 60 e a parcela mínima de R$ 50.</li>
+<li>Clique em <strong>"Concluir"</strong>. O sistema gera o recibo de adesão.</li>
+<li>Emita a guia da 1ª parcela e pague <strong>até o vencimento</strong>. Sem esse pagamento, o pedido perde o efeito.</li>
+<li>Nos meses seguintes, use a opção <strong>"Emissão de Parcela"</strong> para gerar cada DAS. A guia do mês fica disponível a partir do dia 10 e vence no último dia útil.</li></ol>
+<p>Atenção: o código de acesso do Simples Nacional não funciona no e-CAC, e a senha gov.br não entra no Portal do Simples Nacional. Use o caminho que corresponde ao login que você tem. Os nomes dos menus podem mudar com atualizações; se não encontrar algum, procure por "parcelamento" no próprio portal.</p>
+<h2>Parcelar agora ou esperar o perdão de janeiro?</h2>
+<p>A LC 238/2026 perdoou a <strong>parte do INSS</strong> das guias de DAS vencidas <strong>até 13 de outubro de 2026</strong>, com multa e juros. Segundo a PGFN e a Receita Federal, o cancelamento é automático e será feito nos sistemas a partir de 1º de janeiro de 2027. Quem já pagou não recebe o dinheiro de volta. O guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI</a> explica o perdão em detalhe.</p>
+<p>Na prática, o INSS é a maior parte de cada guia: R$ 81,05 dos R$ 82,05 a R$ 87,05 do DAS de 2026. Por isso, a decisão depende de quando as suas guias venceram:</p>
+<ul><li><strong>Só guias vencidas até 13/10/2026:</strong> a maior parte do valor deve sumir em janeiro. Parcelar agora pode significar pagar uma conta que seria perdoada. Faz mais sentido esperar a atualização dos sistemas e parcelar só o que sobrar, que é a parte de ICMS e ISS.</li>
+<li><strong>Guias vencidas depois de 13/10/2026</strong> (o DAS de setembro, que venceu em 20 de outubro, em diante): essas não entram no perdão. Pague logo, à vista se puder, ou parcele.</li>
+<li><strong>Já tem um parcelamento em andamento:</strong> a lei alcança também os débitos que estão parcelados. Não pare de pagar as parcelas esperando o perdão: com 3 parcelas em aberto o parcelamento é cancelado, e a regra é seguir pagando até a Receita atualizar os valores.</li></ul>
+<p>Há ainda uma condição que vale para todo mundo: para manter o perdão, quem continua MEI precisa pagar em dia o DAS das competências de janeiro a junho de 2027. Este é o pior momento para acumular uma guia nova em atraso.</p>
+<h2>E se a dívida já estiver na Dívida Ativa?</h2>
+<p>Guias atrasadas há mais tempo podem ter sido enviadas para cobrança. Nesse caso, o parcelamento do Simples Nacional não as alcança, e o PGMEI deixa de gerar a guia. A parte do INSS fica com a PGFN e é negociada no portal <strong>Regularize</strong>, nas opções de consultar e negociar a dívida inscrita. A PGFN costuma abrir editais de negociação com condições próprias para o MEI; confira no Regularize o que está aberto. A parte de ICMS e ISS inscrita fica com o estado ou o município, cada um com regras próprias.</p>
+<h2>Posso pedir um segundo parcelamento?</h2>
+<p>Pode. Desde dezembro de 2022, o MEI não fica mais limitado a um pedido por ano. Quem já teve parcelamento e quer reparcelar paga uma entrada maior: 10% da dívida consolidada se já houve um parcelamento, ou 20% se houve mais de um, nunca menos de R$ 50. Para fazer um novo pedido com um parcelamento ainda ativo, é preciso desistir do anterior.</p>
+<h2>Erros que fazem o parcelamento falhar</h2>
+<ul><li><strong>Não pagar a 1ª parcela a tempo.</strong> A guia vencida não pode ser reemitida: é preciso desistir e pedir de novo.</li>
+<li><strong>Pagar parcela pela metade.</strong> Para o sistema, parcela paga a menor conta como não paga.</li>
+<li><strong>Esquecer o DAS do mês.</strong> O parcelamento cobre só o passado. A guia do mês continua sendo devida no dia 20.</li>
+<li><strong>Dar baixa achando que a dívida some.</strong> A <a href="https://projects-betanull.github.io/mei-em-dia/baixa-do-mei-como-encerrar-cnpj/">baixa do MEI</a> encerra o CNPJ, mas as dívidas continuam e podem ser cobradas no CPF do titular.</li></ul>
+<p>Para não voltar a atrasar, deixe um lembrete fixo para o dia 15 e separe o valor do DAS assim que entrar o primeiro pagamento do mês. Com o perdão condicionado aos pagamentos de 2027, a pontualidade vale mais do que nunca.</p>
+"""))
+
 # ---------------------------------------------------------------------------
 # META: dados extras de cada guia.
 #   grupo: nf | obr | ctrl | fin  (seção na página inicial)
@@ -1133,6 +1178,14 @@ A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado 
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
+"parcelamento-das-mei-como-parcelar":dict(grupo="obr",pub="2026-12-22",mod="2026-12-22",gratis=True,tit="Parcelamento do DAS MEI: como parcelar e quando esperar",
+ resumo=["Até <strong>60 parcelas</strong>, mínima de <strong>R$ 50</strong>, pedido no Portal do Simples Nacional (\"Pedido de Parcelamento\") ou no e-CAC.",
+  "O pedido só vale depois do pagamento da <strong>1ª parcela</strong>. Três parcelas em aberto cancelam o parcelamento.",
+  "Guias vencidas até <strong>13/10/2026</strong> têm a parte do INSS perdoada a partir de janeiro de 2027: vale esperar antes de parcelar."],
+ faq=[("Em quantas vezes posso parcelar o DAS do MEI?","Em até 60 parcelas mensais, com parcela mínima de R$ 50. Também é possível escolher menos parcelas."),
+  ("Preciso entregar a DASN-SIMEI antes de parcelar?","Sim. O sistema só consolida débitos de anos com a declaração anual entregue. Entregue as DASN-SIMEI em atraso primeiro."),
+  ("Vale parcelar dívidas que entram no perdão da LC 238/2026?","A parte do INSS das guias vencidas até 13/10/2026 deve ser cancelada a partir de 1º/01/2027, e o que já foi pago não volta. Quem só tem essas guias pode esperar a atualização e parcelar o que sobrar. Quem já tem parcelamento deve continuar pagando.")],
+ rel=["das-mei-valor-vencimento","dasn-simei-declaracao-anual-mei","baixa-do-mei-como-encerrar-cnpj"]),
 "ccmei-como-emitir-certificado-mei":dict(grupo="obr",pub="2026-12-18",mod="2026-12-18",tit="CCMEI: como emitir o certificado do MEI (grátis)",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\"</strong>, com a conta gov.br. Informe CPF ou CNPJ e baixe o PDF.",
   "O CCMEI é gratuito e <strong>não vence</strong>: mostra o cadastro no dia da emissão. Emita um novo sempre que pedirem.",
@@ -1148,7 +1201,7 @@ META={
  faq=[("Posso dar baixa no MEI com dívidas?","Pode. A baixa não depende de estar em dia, mas os débitos continuam existindo e podem ser cobrados do titular, no CPF."),
   ("Qual o prazo da DASN-SIMEI de extinção?","Se a baixa for de janeiro a abril, até 30 de junho do mesmo ano. Se for de maio a dezembro, até o último dia do mês seguinte ao da baixa."),
   ("Preciso pagar o DAS do mês em que dei baixa?","Sim. O DAS do MEI não é proporcional: o mês da baixa é cobrado inteiro, com vencimento no dia 20 do mês seguinte.")],
- rel=["dasn-simei-declaracao-anual-mei","das-mei-valor-vencimento","ccmei-como-emitir-certificado-mei"]),
+ rel=["dasn-simei-declaracao-anual-mei","parcelamento-das-mei-como-parcelar","ccmei-como-emitir-certificado-mei"]),
 "alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-11",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Atualização Cadastral de MEI\" > \"Solicitar\"</strong>, com login gov.br prata ou ouro. É grátis e vale na hora.",
   "O MEI tem <strong>1 ocupação principal</strong> e até <strong>15 secundárias</strong>, todas da lista de ocupações permitidas.",
@@ -1256,7 +1309,7 @@ META={
  faq=[("Preciso pagar o DAS se não faturei nada?","Sim. O DAS é um valor fixo mensal e é devido mesmo nos meses sem faturamento."),
   ("Preciso pedir o perdão das dívidas do DAS?","Não. Segundo a PGFN e a Receita Federal, o cancelamento da parte do INSS vencida até 13/10/2026 é automático a partir de 1º de janeiro de 2027. Para manter o perdão, pague em dia o DAS das competências de janeiro a junho de 2027 (guias que vencem de fevereiro a julho)."),
   ("Quando sai o valor oficial do DAS 2027?","Depois que o governo publicar o decreto do salário mínimo de 2027, o que costuma acontecer no fim de dezembro. O valor novo vale a partir da guia de janeiro, paga em fevereiro.")],
- rel=["mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","relatorio-mensal-de-receitas-brutas-mei","dasn-simei-declaracao-anual-mei"]),
+ rel=["parcelamento-das-mei-como-parcelar","mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","dasn-simei-declaracao-anual-mei"]),
 "dasn-simei-declaracao-anual-mei":dict(grupo="obr",pub="2026-10-30",mod="2026-11-17",tit="DASN-SIMEI 2027: prazo e passo a passo da declaração",gratis=True,
  resumo=["A declaração do ano de 2026 vai até <strong>31 de maio de 2027</strong> e já pode ser enviada em janeiro.",
   "Informa a receita bruta do ano, a parte de comércio/indústria e se teve empregado. É obrigatória mesmo sem faturamento.",
