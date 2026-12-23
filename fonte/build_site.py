@@ -181,7 +181,7 @@ A.append(('das-mei-valor-vencimento','DAS MEI 2026 e 2027: valor, vencimento, at
 <table><tr><th>Atividade</th><th>DAS 2027 (previsão)</th></tr>
 <tr><td>Comércio ou indústria</td><td>R$ 88,05</td></tr><tr><td>Serviços</td><td>R$ 92,05</td></tr><tr><td>Comércio e serviços</td><td>R$ 93,05</td></tr></table>
 <p>O valor novo vale a partir da guia de <strong>janeiro de 2027</strong>, paga em fevereiro. Como 20 de fevereiro de 2027 cai num sábado, essa primeira guia vence em 22 de fevereiro. Esta página será atualizada quando o decreto sair.</p>
-<p>Há ainda um detalhe da Reforma Tributária: a Resolução CGSN 190/2026 prevê, a partir de 2027, uma parcela fixa de <strong>CBS e IBS de R$ 1,00 por mês</strong> (R$ 0,994 + R$ 0,006) no DAS do MEI, ao lado do ICMS e do ISS. Se ela entrar em todas as guias, cada valor da tabela acima sobe R$ 1. A composição exata por atividade será confirmada na guia gerada no Portal do Empreendedor. Veja o que mais muda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
+<p>Há ainda um detalhe da Reforma Tributária: a Resolução CGSN 190/2026 prevê, a partir de 2027, uma parcela fixa de <strong>CBS e IBS de R$ 1,00 por mês</strong> (R$ 0,994 + R$ 0,006) no DAS do MEI, ao lado do ICMS e do ISS. Se ela entrar em todas as guias, cada valor da tabela acima sobe R$ 1. Em 21 de dezembro, porém, um acordo homologado no STF <strong>adiou a cobrança da CBS e do IBS para 1º de março de 2027</strong>, e ainda não há orientação oficial sobre como ficam as guias do MEI de janeiro e fevereiro. O DAS continua sendo devido nesses meses, e o reajuste pelo salário mínimo não muda. A composição exata por atividade será confirmada na guia gerada no Portal do Empreendedor. Veja o que mais muda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
 <h2>Vencimento</h2>
 <p>O DAS vence no <strong>dia 20 de cada mês</strong> e se refere ao mês anterior: o DAS de março vence em 20 de abril. Se o dia 20 cair em fim de semana ou feriado, o prazo passa para o dia útil seguinte. Em novembro de 2026, por exemplo, o dia 20 é feriado nacional (Dia da Consciência Negra) e cai numa sexta-feira, então o DAS de outubro vence na <strong>segunda-feira, 23 de novembro</strong>. Aproveite a data para preencher também o <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas</a> do mês anterior, que tem o mesmo prazo.</p>
 <h2>Como pagar</h2>
@@ -527,7 +527,8 @@ A.append(("nfs-e-nacional-simples-nacional-novembro-2026-mei","NFS-e Nacional ob
 <table><tr><th>Quando</th><th>O que acontece</th></tr>
 <tr><td>Desde set/2023</td><td>MEI emite NFS-e só pelo Emissor Nacional</td></tr>
 <tr><td>1º/11/2026</td><td>ME e EPP do Simples também passam a emitir só pelo Emissor Nacional</td></tr>
-<tr><td>1º/1/2027</td><td>Começam a valer as regras de IBS e CBS para o Simples Nacional nos documentos fiscais</td></tr></table>
+<tr><td>1º/1/2027</td><td>Empresas do Simples começam a informar IBS e CBS na NFS-e da maior parte dos serviços (<a href="https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ibs-e-cbs">Ato Conjunto RFB/CGIBS 7/2026</a>). O MEI é dispensado desse destaque</td></tr>
+<tr><td>1º/3/2027</td><td>Prazo dos demais documentos do Simples e nova data de início da cobrança da CBS e do IBS, adiada por acordo no STF</td></tr></table>
 <p>Para o MEI, o ponto de atenção em 2027 é a regra de documento fiscal da Reforma: a Resolução CGSN 190/2026 passa a exigir documento em toda venda, mas a Resolução CGSN 195/2026 permite que a DASN-SIMEI cumpra esse papel nas vendas a pessoa física. Veja os detalhes no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a> e o passo a passo de emissão no <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei/">guia de nota fiscal do MEI</a>.</p>
 <h2>Checklist rápido para o MEI</h2>
 <ul><li>Sua conta gov.br está no nível prata ou ouro? É ela que dá acesso ao Emissor Nacional.</li>
@@ -574,19 +575,31 @@ A.append(("como-sair-das-dividas","Como sair das dívidas: plano em 7 passos par
 <p>Redirecione o valor que ia para as parcelas para uma <a href="https://projects-betanull.github.io/mei-em-dia/reserva-de-emergencia/">reserva de emergência</a>. É ela que evita que o próximo imprevisto vire uma nova dívida no cartão.</p>
 ""","fin"))
 
-A.append(("mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","MEI na Reforma Tributária em 2027: IBS, CBS, DAS e nota fiscal para pessoa física",
-"O que muda para o MEI em 1º de janeiro de 2027: CBS e IBS no DAS, nota fiscal em toda venda, a DASN-SIMEI como documento fiscal para pessoa física e o nanoempreendedor.",
-"""<h1>MEI na Reforma Tributária em 2027: IBS, CBS, DAS e nota fiscal para pessoa física</h1>
-<p>Em <strong>1º de janeiro de 2027</strong> a Reforma Tributária do consumo começa a valer de verdade para as empresas do Simples Nacional, e o MEI está incluído. Entre agosto e outubro de 2026 saíram três normas que mudam o dia a dia do microempreendedor: a <strong>Resolução CGSN nº 190/2026</strong>, a <strong>Resolução CGSN nº 195/2026</strong> e o <strong>Decreto nº 13.140/2026</strong>. Muita notícia desencontrada circulou desde então. Este guia separa o que já está definido do que ainda depende de regulamentação.</p>
+A.append(("mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","Reforma Tributária adiada para março de 2027: o que muda para o MEI no DAS e na nota fiscal",
+"A cobrança da CBS e do IBS passou de 1º de janeiro para 1º de março de 2027. Veja o que isso muda para o MEI, o que continua em janeiro e o que falta definir no DAS.",
+"""<h1>Reforma Tributária adiada para março de 2027: o que muda para o MEI no DAS e na nota fiscal</h1>
+<p>A cobrança dos novos tributos da Reforma Tributária, que começaria em 1º de janeiro, passou para <strong>1º de março de 2027</strong>. Para o MEI, o efeito é pequeno: a parcela de CBS e IBS prevista no DAS é de só R$ 1 por mês, e as outras mudanças de janeiro, como o limite de R$ 110 mil, vêm de outra lei. Este guia mostra o que foi adiado, o que continua em janeiro e o que ainda não tem resposta oficial.</p>
+<h2>O que foi adiado</h2>
+<p>Em 21 de dezembro de 2026, o ministro Dias Toffoli, do STF, homologou um acordo entre o governo federal, o Comitê Gestor do IBS e confederações empresariais (ADIs 8.053 e 8.071). Segundo a <a href="https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1">Advocacia-Geral da União</a>, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em 1º de março de 2027. Até lá, continuam as regras tributárias que valiam em 31 de dezembro de 2026. A <a href="https://arq.migalhas.com.br/arquivos/2026/12/70236ffc_adi-805322.pdf">decisão</a> suspende a mudança de tributação de forma geral, sem citar o MEI nem o DAS.</p>
+<p><strong>A decisão já vale, mas não é definitiva.</strong> No mesmo dia, o ministro Flávio Dino pediu que o caso fosse julgado no plenário presencial, ainda sem data marcada. Enquanto isso, o adiamento <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico">continua em vigor</a>.</p>
+<h2>O que muda e o que não muda para o MEI</h2>
+<table><tr><th>Tema</th><th>Situação em 23/12/2026</th></tr>
+<tr><td>Parcela de CBS e IBS no DAS (R$ 1)</td><td>Estava prevista para janeiro. A decisão do STF não cita o MEI, e falta orientação sobre as guias de janeiro e fevereiro</td></tr>
+<tr><td>Pagamento do DAS</td><td>Continua todo mês, sem pausa. O adiamento não suspende a guia</td></tr>
+<tr><td>Aumento do DAS pelo salário mínimo</td><td>Não depende da Reforma. Vale a partir da competência de janeiro, que vence em 22 de fevereiro</td></tr>
+<tr><td>Limite de R$ 110 mil e até 2 empregados</td><td>Não dependem da Reforma. Vêm da LC 238/2026, com início em 1º de janeiro</td></tr>
+<tr><td>Perdão da parte do INSS do DAS</td><td>Não depende da Reforma. Também vem da LC 238/2026</td></tr>
+<tr><td>Regras de documento fiscal do MEI</td><td>As resoluções preveem 1º de janeiro. Não encontramos comunicado oficial mudando essa data para o MEI</td></tr></table>
 <h2>Resumo do que muda em 2027</h2>
-<table><tr><th>Tema</th><th>Até 31/12/2026</th><th>A partir de 1º/1/2027</th></tr>
-<tr><td>Impostos no DAS</td><td>INSS + ICMS (R$ 1) e/ou ISS (R$ 5)</td><td>Entra uma parcela fixa de CBS e IBS (R$ 1 no total, segundo a Resolução CGSN 190)</td></tr>
+<p>As regras do MEI estão na <strong>Resolução CGSN nº 190/2026</strong>, na <strong>Resolução CGSN nº 195/2026</strong> e no <strong>Decreto nº 13.140/2026</strong>, todos anteriores ao adiamento.</p>
+<table><tr><th>Tema</th><th>Até 31/12/2026</th><th>Previsto para 2027</th></tr>
+<tr><td>Impostos no DAS</td><td>INSS + ICMS (R$ 1) e/ou ISS (R$ 5)</td><td>Parcela fixa de CBS e IBS (R$ 1 no total, segundo a Resolução CGSN 190). Com a cobrança adiada para 1º/3, falta orientação sobre as guias de janeiro e fevereiro</td></tr>
 <tr><td>Nota para empresa (CNPJ)</td><td>Obrigatória</td><td>Continua obrigatória</td></tr>
 <tr><td>Nota para pessoa física</td><td>Só se o cliente pedir</td><td>Regra geral passa a exigir documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel (Resolução CGSN 195)</td></tr>
 <tr><td>Destaque de IBS e CBS na nota</td><td>Não se aplica</td><td>O MEI continua dispensado de destacar os valores</td></tr></table>
 <h2>CBS e IBS: o MEI vai pagar imposto novo?</h2>
 <p>A CBS (federal) substitui o PIS e a Cofins, e o IBS (de estados e municípios) vai substituir aos poucos o ICMS e o ISS, até 2033. O MEI nunca pagou PIS e Cofins, e continua sem calcular imposto sobre cada venda: tudo segue dentro do <strong>valor fixo mensal do DAS</strong>.</p>
-<p>O que muda é a composição da guia. O anexo da Resolução CGSN 190/2026 com os valores fixos do MEI prevê, a partir de 2027, <strong>R$ 0,994 de CBS e R$ 0,006 de IBS</strong>, ou seja, R$ 1,00 por mês, ao lado do R$ 1 de ICMS e dos R$ 5 de ISS, que continuam. Nos anos seguintes, os valores de ICMS e ISS diminuem e os de IBS aumentam, acompanhando a transição.</p>
+<p>O que muda é a composição da guia. O anexo da Resolução CGSN 190/2026 com os valores fixos do MEI prevê, a partir de 2027, <strong>R$ 0,994 de CBS e R$ 0,006 de IBS</strong>, ou seja, R$ 1,00 por mês, ao lado do R$ 1 de ICMS e dos R$ 5 de ISS, que continuam. Essa previsão é anterior ao adiamento da cobrança para 1º de março, e ainda não há orientação oficial sobre como ficam as guias de janeiro e fevereiro. Nos anos seguintes, os valores de ICMS e ISS diminuem e os de IBS aumentam, acompanhando a transição.</p>
 <p>Na prática, a maior mudança no valor do DAS em 2027 continua vindo do <strong>salário mínimo</strong>, que define a parte do INSS (5%). Com a projeção de R$ 1.741 do Orçamento, só o INSS passa de R$ 81,05 para R$ 87,05. O valor exato da guia de janeiro de 2027 aparecerá no Portal do Empreendedor depois do decreto do salário mínimo. Veja as contas atualizadas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
 <h2>Nota fiscal em toda venda: o que a Resolução CGSN 190 mudou</h2>
 <p>A Lei Complementar 214/2025, que regulamentou a Reforma, mudou a regra de documentos fiscais da Lei do Simples. Seguindo essa lei, a Resolução CGSN 190/2026, de agosto, retirou a antiga dispensa de nota nas vendas ao consumidor final, com efeitos a partir de 2027. Pela resolução, o MEI deve usar:</p>
@@ -594,7 +607,7 @@ A.append(("mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","MEI na Reforma Trib
 <li><strong>Nota Fiscal Fácil (NFF)</strong>, de preferência, para venda de mercadorias e alguns serviços de transporte. É o aplicativo gratuito de emissão de nota de produto; a disponibilidade depende do estado.</li></ul>
 <p>A mesma resolução manteve o MEI <strong>dispensado de destacar IBS e CBS</strong> nos documentos que emite. Isso faz sentido: como o imposto é fixo no DAS, não existe valor por venda para mostrar. Se você emite nota por um sistema particular, e não pelo emissor oficial, confirme com o fornecedor que ele estará atualizado para os leiautes de 2027.</p>
 <h2>DASN-SIMEI como documento fiscal: o alívio para quem vende a pessoa física</h2>
-<p>Depois da Resolução 190, muitos MEIs que atendem o público (manicures, ambulantes, pequenos comércios, prestadores de serviço em domicílio) se assustaram com a ideia de emitir uma nota a cada venda de R$ 10. Em <strong>21 de outubro de 2026</strong>, o governo publicou o Decreto nº 13.140/2026 e o CGSN aprovou a Resolução nº 195/2026, que permitem usar a <strong>DASN-SIMEI como documento fiscal eletrônico</strong> nas vendas de mercadorias e serviços do MEI a <strong>consumidor final pessoa física sem CNPJ</strong>, com efeitos a partir de 1º de janeiro de 2027.</p>
+<p>Depois da Resolução 190, muitos MEIs que atendem o público (manicures, ambulantes, pequenos comércios, prestadores de serviço em domicílio) se assustaram com a ideia de emitir uma nota a cada venda de R$ 10. Em <strong>21 de outubro de 2026</strong>, o governo publicou o Decreto nº 13.140/2026 e o CGSN aprovou a Resolução nº 195/2026, que permitem usar a <strong>DASN-SIMEI como documento fiscal eletrônico</strong> nas vendas de mercadorias e serviços do MEI a <strong>consumidor final pessoa física sem CNPJ</strong>, com efeitos a partir de 1º de janeiro de 2027. O acordo homologado no STF trata da cobrança dos tributos, e não encontramos comunicado oficial que mude essa data para o MEI.</p>
 <p>A Receita Federal apresentou a medida como uma simplificação das obrigações da Reforma para MEIs e nanoempreendedores. O que isso significa na prática:</p>
 <ul><li><strong>Vendas a pessoa física:</strong> em vez de uma nota por venda, essas receitas poderão ser informadas na declaração anual. Se o cliente pedir a nota, você continua podendo (e devendo) emitir.</li>
 <li><strong>Vendas a empresas e órgãos públicos:</strong> nada muda. A nota continua obrigatória.</li>
@@ -611,7 +624,7 @@ A.append(("mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","MEI na Reforma Trib
 <li><strong>Pague em dia o DAS das competências de janeiro a junho de 2027</strong> (guias que vencem de fevereiro a julho): é a condição para manter o perdão das dívidas do INSS previsto na LC 238/2026.</li>
 <li><strong>Atualize o teto</strong> do seu controle para o novo <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite de R$ 110 mil em 2027</a>.</li></ol>
 <h2>O que ainda pode mudar</h2>
-<p>A Reforma está em plena fase de regulamentação, e as regras do Simples já foram ajustadas várias vezes em 2026. Os pontos que mais merecem atenção nas próximas semanas são o formato da DASN-SIMEI com as vendas a pessoa física, o valor final do DAS de 2027 e eventuais calendários estaduais da Nota Fiscal Fácil. Este guia será atualizado quando essas orientações forem publicadas.</p>
+<p>O primeiro ponto é o próprio adiamento: o plenário do STF ainda vai julgar o acordo e pode mantê-lo ou mudá-lo. Também merecem atenção nas próximas semanas a orientação sobre as guias de janeiro e fevereiro, o formato da DASN-SIMEI com as vendas a pessoa física, o valor final do DAS de 2027 e eventuais calendários estaduais da Nota Fiscal Fácil. Este guia será atualizado quando essas orientações forem publicadas.</p>
 """))
 
 
@@ -653,13 +666,13 @@ A.append(("valor-aproximado-dos-tributos-nfs-e-mei","Valor aproximado dos tribut
 A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota fiscal e nos prazos",
 "Limite de R$ 110 mil, até 2 empregados, DAS com novo salário mínimo, CBS e IBS, nota fiscal, perdão de dívidas e o calendário do MEI em 2027, em um só lugar.",
 """<h1>MEI 2027: o que muda no limite, no DAS, na nota fiscal e nos prazos</h1>
-<p>2027 é o ano com mais mudanças para o MEI desde 2018. A Lei Complementar 238/2026 aumentou o limite de faturamento e o número de empregados, e a Reforma Tributária começa a valer para o Simples Nacional. Esta página resume tudo o que muda, com o link para o guia completo de cada assunto.</p>
+<p>2027 é o ano com mais mudanças para o MEI desde 2018. A Lei Complementar 238/2026 aumentou o limite de faturamento e o número de empregados, e a Reforma Tributária começa a chegar ao Simples Nacional, com a cobrança dos novos tributos adiada para 1º de março. Esta página resume tudo o que muda, com o link para o guia completo de cada assunto.</p>
 <h2>Resumo: MEI em 2026 e em 2027</h2>
 <table><tr><th>Tema</th><th>2026</th><th>2027</th></tr>
 <tr><td>Limite de faturamento</td><td>R$ 81.000</td><td><strong>R$ 110.000</strong></td></tr>
 <tr><td>Média por mês</td><td>R$ 6.750</td><td>R$ 9.166,67</td></tr>
 <tr><td>Empregados</td><td>1</td><td><strong>Até 2</strong></td></tr>
-<tr><td>DAS (comércio / serviços / os dois)</td><td>R$ 82,05 / 86,05 / 87,05</td><td>Previsão de R$ 88,05 / 92,05 / 93,05, mais R$ 1 de CBS e IBS</td></tr>
+<tr><td>DAS (comércio / serviços / os dois)</td><td>R$ 82,05 / 86,05 / 87,05</td><td>Previsão de R$ 88,05 / 92,05 / 93,05, mais R$ 1 de CBS e IBS (cobrança geral adiada para março)</td></tr>
 <tr><td>Nota para pessoa física</td><td>Só se o cliente pedir</td><td>Documento fiscal em toda venda, mas a DASN-SIMEI poderá cumprir esse papel</td></tr>
 <tr><td>Dívidas antigas do DAS</td><td>Cobradas normalmente</td><td>Parte do INSS vencida até 13/10/2026 é perdoada</td></tr></table>
 <h2>Limite de faturamento: R$ 110 mil</h2>
@@ -667,18 +680,20 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <h2>Até 2 empregados</h2>
 <p>A partir de 1º de janeiro de 2027, o MEI pode ter <strong>dois empregados</strong> com carteira assinada, cada um recebendo o salário mínimo ou o piso da categoria. Os encargos continuam sendo 3% de INSS patronal e 8% de FGTS. Veja quanto custa no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-pode-ter-funcionario/">MEI pode ter funcionário?</a>.</p>
 <h2>DAS: valor novo a partir da guia de janeiro</h2>
-<p>A parte do INSS é de 5% do salário mínimo. Com a projeção de R$ 1.741 da proposta de Orçamento, o DAS ficaria entre R$ 88,05 e R$ 93,05, conforme a atividade. O valor oficial depende do decreto do salário mínimo, que sai no fim de dezembro. A regulamentação da Reforma prevê ainda uma parcela fixa de R$ 1 de CBS e IBS. A primeira guia com o valor novo vence em <strong>22 de fevereiro de 2027</strong>. Contas completas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<p>A parte do INSS é de 5% do salário mínimo. Com a projeção de R$ 1.741 da proposta de Orçamento, o DAS ficaria entre R$ 88,05 e R$ 93,05, conforme a atividade. O valor oficial depende do decreto do salário mínimo, que sai no fim de dezembro. A regulamentação da Reforma prevê ainda uma parcela fixa de R$ 1 de CBS e IBS; como a cobrança desses tributos foi adiada para 1º de março, falta orientação oficial sobre as guias de janeiro e fevereiro. A primeira guia com o valor novo vence em <strong>22 de fevereiro de 2027</strong>. Contas completas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
 <h2>Perdão das dívidas do DAS</h2>
 <p>A LC 238/2026 perdoou a <strong>parte do INSS do DAS vencida até 13 de outubro de 2026</strong>. O cancelamento é automático, a partir de 1º de janeiro de 2027, sem pedido. ICMS e ISS não entram. Para manter o perdão, quem continua MEI precisa pagar em dia o DAS das competências de janeiro a junho de 2027, com vencimentos de fevereiro a julho. Veja as condições no <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">guia do DAS</a>.</p>
 <h2>Nota fiscal e Reforma Tributária</h2>
+<p>A cobrança da CBS e do IBS passou de 1º de janeiro para <strong>1º de março de 2027</strong>, por acordo homologado no STF em 21 de dezembro. A decisão vale desde já, mas ainda será julgada pelo plenário. O acordo não trata do limite de R$ 110 mil nem dos 2 empregados, que vêm da LC 238/2026.</p>
 <p>Pela Resolução CGSN 190/2026, a regra geral passa a exigir documento fiscal em toda venda a partir de 2027. Para aliviar quem vende a pessoa física, a Resolução CGSN 195/2026 e o Decreto 13.140/2026 permitem que a <strong>DASN-SIMEI sirva de documento fiscal</strong> nessas vendas. Para empresas e órgãos públicos, a nota continua obrigatória, e o MEI segue dispensado de destacar IBS e CBS. Entenda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a> e veja como emitir no guia de <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei/">nota fiscal do MEI</a>.</p>
 <h2>Calendário do MEI em 2027</h2>
 <table><tr><th>Data</th><th>O que acontece</th></tr>
 <tr><td>Fim de dezembro de 2026</td><td>Decreto do salário mínimo define o valor do DAS de 2027</td></tr>
-<tr><td>1º de janeiro</td><td>Passam a valer o limite de R$ 110 mil, os 2 empregados, o perdão de dívidas e as regras da Reforma</td></tr>
+<tr><td>1º de janeiro</td><td>Passam a valer o limite de R$ 110 mil, os 2 empregados, o perdão de dívidas e as regras de documento fiscal do MEI</td></tr>
 <tr><td>A partir de janeiro</td><td>Já é possível enviar a DASN-SIMEI referente a 2026</td></tr>
 <tr><td>22 de fevereiro</td><td>Vence o primeiro DAS com o valor novo (competência de janeiro)</td></tr>
 <tr><td>Todo dia 20</td><td>DAS do mês anterior e <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas</a></td></tr>
+<tr><td>1º de março</td><td>Nova data de início da cobrança da CBS e do IBS (o plenário do STF ainda vai julgar o adiamento)</td></tr>
 <tr><td>31 de maio</td><td>Fim do prazo da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> referente a 2026</td></tr>
 <tr><td>Março a maio (datas a confirmar)</td><td>Declaração do <a href="https://projects-betanull.github.io/mei-em-dia/imposto-de-renda-mei-parcela-isenta-2027/">Imposto de Renda 2027</a> da pessoa física, com a parcela isenta do lucro do MEI</td></tr>
 <tr><td>Fevereiro a julho</td><td>Vencem os DAS das competências de janeiro a junho, que precisam ser pagos em dia para manter o perdão</td></tr></table>
@@ -1270,21 +1285,24 @@ META={
   ("O MEI deve marcar \"Informar alíquota do Simples Nacional\"?","Não precisa. Essa opção é a regra facilitada do artigo 9º do Decreto 8.264/2014 para microempresas e empresas de pequeno porte do Simples, que têm alíquota. O MEI paga valor fixo no DAS e pode simplesmente não informar, pelo artigo 8º."),
   ("Informei um valor de tributos por engano. Vou pagar mais imposto?","Não. O campo é só informativo para o cliente. O imposto do MEI é o valor fixo mensal do DAS, que não muda com o que aparece nesse campo.")],
  rel=["tributacao-do-issqn-nfs-e-mei","nota-fiscal-mei","mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal"]),
-"mei-2027-o-que-muda":dict(grupo="obr",sim=True,pub="2026-11-12",mod="2026-11-17",gratis=True,tit="Tabela MEI 2027: tudo o que muda e o calendário do ano",
+"mei-2027-o-que-muda":dict(grupo="obr",sim=True,pub="2026-11-12",mod="2026-12-23",gratis=True,tit="Tabela MEI 2027: tudo o que muda e o calendário do ano",
  resumo=["Limite sobe para <strong>R$ 110 mil</strong> e o MEI pode ter <strong>até 2 empregados</strong> (LC 238/2026).",
-  "O DAS muda com o novo salário mínimo e ganha uma parcela fixa de R$ 1 de CBS e IBS.",
+  "O DAS muda com o novo salário mínimo. A parcela de R$ 1 de CBS e IBS também está prevista, mas a cobrança desses tributos foi adiada para <strong>1º de março</strong>.",
   "Nas vendas a pessoa física, a DASN-SIMEI poderá servir de documento fiscal. Dívidas do INSS do DAS vencidas até 13/10/2026 são perdoadas."],
- faq=[("Quando começam a valer as mudanças do MEI em 2027?","Em 1º de janeiro de 2027: limite de R$ 110 mil, até 2 empregados, perdão das dívidas do INSS do DAS e regras da Reforma Tributária. O DAS com o novo salário mínimo começa na guia de janeiro, que vence em 22 de fevereiro."),
+ faq=[("Quando começam a valer as mudanças do MEI em 2027?","Em 1º de janeiro de 2027: limite de R$ 110 mil, até 2 empregados e perdão das dívidas do INSS do DAS. A cobrança da CBS e do IBS, da Reforma Tributária, foi adiada para 1º de março. O DAS com o novo salário mínimo começa na guia de janeiro, que vence em 22 de fevereiro."),
   ("O que o MEI deve fazer ainda em 2026?","Conferir o faturamento do ano contra o limite de R$ 81 mil, não contratar o segundo empregado antes de janeiro, consultar as dívidas que entram no perdão e testar o acesso gov.br ao Emissor Nacional da NFS-e."),
   ("O MEI vai acabar com a Reforma Tributária?","Não. O MEI continua existindo e pagando os impostos em valor fixo no DAS, que passa a incluir uma parcela de CBS e IBS.")],
  rel=["limite-mei-2027","das-mei-valor-vencimento","imposto-de-renda-mei-parcela-isenta-2027"]),
-"mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal":dict(grupo="nf",pub="2026-11-10",mod="2026-11-17",tit="MEI na Reforma Tributária 2027: DAS, IBS, CBS e nota",gratis=True,
- resumo=["A partir de <strong>1º/1/2027</strong>, o DAS ganha uma parcela fixa de CBS e IBS (R$ 0,994 + R$ 0,006). O MEI não calcula imposto por venda.",
+"mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal":dict(grupo="nf",pub="2026-11-10",mod="2026-12-23",tit="Reforma tributária adiada para março: o que muda no MEI",gratis=True,
+ resumo=["A cobrança da CBS e do IBS foi adiada de 1º/1 para <strong>1º/3/2027</strong>. A decisão do STF já vale, mas o plenário ainda vai julgá-la.",
+  "Para o MEI, a parcela prevista é de <strong>R$ 1 por mês</strong> no DAS. Falta orientação oficial sobre as guias de janeiro e fevereiro. O DAS continua sendo pago normalmente.",
   "A Resolução CGSN 190/2026 passa a exigir documento fiscal em toda venda, mas a <strong>DASN-SIMEI poderá servir de documento fiscal</strong> nas vendas a pessoa física (Resolução CGSN 195/2026).",
   "Para empresas e órgãos públicos, a nota continua obrigatória. O MEI segue dispensado de destacar IBS e CBS na nota."],
- faq=[("O MEI vai ter que emitir nota fiscal para pessoa física em 2027?","A Resolução CGSN 190/2026 retirou a dispensa a partir de 2027, mas a Resolução CGSN 195/2026 e o Decreto 13.140/2026 permitem usar a DASN-SIMEI como documento fiscal nas vendas a consumidor final pessoa física sem CNPJ. Se o cliente pedir a nota, ela deve ser emitida."),
+ faq=[("A Reforma Tributária foi adiada para o MEI?","A cobrança da CBS e do IBS passou de 1º de janeiro para 1º de março de 2027, por acordo homologado no STF em 21/12/2026. A decisão não cita o MEI, e falta orientação sobre a parcela de R$ 1 prevista no DAS de janeiro e fevereiro. O plenário do STF ainda vai julgar o acordo."),
+  ("O limite de R$ 110 mil do MEI também foi adiado?","Não. O novo limite e a possibilidade de ter até 2 empregados vêm da Lei Complementar 238/2026, que não faz parte do acordo sobre a Reforma. A previsão continua sendo 1º de janeiro de 2027."),
+  ("O MEI vai ter que emitir nota fiscal para pessoa física em 2027?","A Resolução CGSN 190/2026 retirou a dispensa a partir de 2027, mas a Resolução CGSN 195/2026 e o Decreto 13.140/2026 permitem usar a DASN-SIMEI como documento fiscal nas vendas a consumidor final pessoa física sem CNPJ. Se o cliente pedir a nota, ela deve ser emitida."),
   ("O MEI precisa destacar IBS e CBS na nota fiscal?","Não. A Resolução CGSN 190/2026 mantém o MEI dispensado de destacar IBS e CBS nos documentos fiscais, porque esses tributos são pagos em valor fixo dentro do DAS."),
-  ("O DAS do MEI vai aumentar em 2027?","Sim, principalmente por causa do novo salário mínimo, que define a parte do INSS. Além disso, a regulamentação prevê uma parcela fixa de R$ 1 de CBS e IBS. O valor exato aparece no Portal do Empreendedor depois do decreto do salário mínimo.")],
+  ("O DAS do MEI vai aumentar em 2027?","Sim, principalmente por causa do novo salário mínimo, que define a parte do INSS. Além disso, a regulamentação prevê uma parcela fixa de R$ 1 de CBS e IBS, cuja cobrança geral foi adiada para março. O valor exato aparece no Portal do Empreendedor depois do decreto do salário mínimo.")],
  rel=["nota-fiscal-mei","das-mei-valor-vencimento","nfs-e-nacional-simples-nacional-novembro-2026-mei"]),
 "limite-mei-2027":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-11-08",tit="Limite do MEI 2027: R$ 110 mil (e R$ 81 mil em 2026)",gratis=True,
  resumo=["Em 2026 o limite continua em <strong>R$ 81 mil</strong>. Pela LC 238/2026, sobe para <strong>R$ 110 mil em 2027</strong> e <strong>R$ 140 mil em 2028</strong>.",
@@ -1302,9 +1320,9 @@ META={
   ("E se eu não faturei nada no mês?","O mais seguro é preencher o relatório com os valores zerados e guardá-lo, para manter a sequência de meses documentada."),
   ("O relatório mensal ajuda na declaração anual?","Sim. A soma dos 12 relatórios dá o faturamento do ano, separado em comércio, indústria e serviços, que é exatamente o que a DASN-SIMEI pede.")],
  rel=["planilha-relatorio-mensal-mei-gratis","dasn-simei-declaracao-anual-mei","limite-mei-2027"]),
-"das-mei-valor-vencimento":dict(grupo="obr",pub="2026-10-30",mod="2026-11-17",tit="DAS MEI 2026 e 2027: valor, vencimento e atraso",gratis=True,
+"das-mei-valor-vencimento":dict(grupo="obr",pub="2026-10-30",mod="2026-12-23",tit="DAS MEI 2026 e 2027: valor, vencimento e atraso",gratis=True,
  resumo=["Em 2026: <strong>R$ 82,05</strong> (comércio/indústria), <strong>R$ 86,05</strong> (serviços) ou <strong>R$ 87,05</strong> (os dois). Vence no <strong>dia 20</strong>.",
-  "Em 2027 o valor sobe com o novo salário mínimo (previsão de R$ 88,05 a R$ 93,05), mais uma parcela fixa de R$ 1 de CBS e IBS prevista pela Reforma.",
+  "Em 2027 o valor sobe com o novo salário mínimo (previsão de R$ 88,05 a R$ 93,05), mais uma parcela fixa de R$ 1 de CBS e IBS prevista pela Reforma, cuja cobrança geral foi adiada para março.",
   "A parte do INSS das dívidas vencidas até 13/10/2026 será perdoada automaticamente em 2027, se você pagar em dia as guias das competências de janeiro a junho de 2027."],
  faq=[("Preciso pagar o DAS se não faturei nada?","Sim. O DAS é um valor fixo mensal e é devido mesmo nos meses sem faturamento."),
   ("Preciso pedir o perdão das dívidas do DAS?","Não. Segundo a PGFN e a Receita Federal, o cancelamento da parte do INSS vencida até 13/10/2026 é automático a partir de 1º de janeiro de 2027. Para manter o perdão, pague em dia o DAS das competências de janeiro a junho de 2027 (guias que vencem de fevereiro a julho)."),
@@ -1373,7 +1391,7 @@ META={
  faq=[("Posso deixar a reserva na poupança?","A poupança é segura e tem resgate imediato, mas costuma render menos que Tesouro Selic ou CDB com liquidez diária."),
   ("Monto a reserva ou quito as dívidas primeiro?","Dívidas de juros altos, como rotativo do cartão e cheque especial, vêm primeiro, mantendo uma reserva mínima para não voltar ao crédito no próximo imprevisto.")],
  rel=["como-fazer-orcamento-pessoal","como-sair-das-dividas","separar-dinheiro-pessoal-e-da-empresa-mei"]),
-"nfs-e-nacional-simples-nacional-novembro-2026-mei":dict(grupo="nf",pub="2026-10-31",mod="2026-11-17",tit="NFS-e Nacional: o que muda para o MEI em novembro de 2026",
+"nfs-e-nacional-simples-nacional-novembro-2026-mei":dict(grupo="nf",pub="2026-10-31",mod="2026-12-23",tit="NFS-e Nacional: o que muda para o MEI em novembro de 2026",
  resumo=["Desde <strong>1º/11/2026</strong>, ME e EPP do Simples emitem a nota de serviço só pelo Emissor Nacional.",
   "O MEI já usa o Emissor Nacional desde setembro de 2023: para você, <strong>nada muda agora</strong>.",
   "O ISS continua municipal e, no MEI, segue dentro do DAS."],
