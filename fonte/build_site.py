@@ -679,7 +679,7 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <h2>O que fazer em janeiro</h2>
 <ol><li><strong>Feche o faturamento de 2026</strong> e compare com o limite de R$ 81 mil, que é o que vale para esse ano.</li>
 <li><strong>Troque o teto</strong> do seu <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a> para R$ 110 mil e o DAS para o valor novo.</li>
-<li><strong>Pague o DAS de dezembro até 20 de janeiro.</strong> Ele venceu depois de 13/10/2026, então não entra no perdão.</li>
+<li><strong>Pague o DAS de dezembro até 20 de janeiro.</strong> Ele vence depois de 13/10/2026, então não entra no perdão.</li>
 <li><strong>Consulte suas pendências</strong> na Receita Federal e no Regularize e confira se a parte do INSS perdoada saiu da lista.</li>
 <li><strong>Envie a DASN-SIMEI</strong> de 2026 assim que ela abrir, sem esperar maio.</li></ol>
 """))
