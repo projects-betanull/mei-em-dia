@@ -21,7 +21,7 @@ table{border-collapse:collapse;width:100%;margin:16px 0;display:block;overflow-x
 .planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:16px 0}.plano{background:#fff;border:1px solid #d1d5db;border-radius:12px;padding:16px;display:flex;flex-direction:column}.plano.top{border:2px solid #1f6f5c;box-shadow:0 2px 8px rgba(31,111,92,.15)}.plano small{color:#1f6f5c;font-weight:700;text-transform:uppercase;font-size:.75rem;letter-spacing:.04em}.plano strong{font-size:1.05rem;line-height:1.3}.preco{font-size:1.5rem;font-weight:800;margin:6px 0}.preco small{display:block;font-size:.8rem;text-transform:none;letter-spacing:0;color:#6b7280;font-weight:400}.plano ul{padding-left:18px;margin:4px 0 8px;font-size:.92rem;flex:1}.plano .btn{text-align:center}
 .novo{font-style:normal;background:#fff3cd;color:#8a5a00;border-radius:6px;padding:1px 7px;font-size:.75rem;font-weight:700;vertical-align:middle}
 @media(max-width:560px){.prazos{grid-template-columns:1fr}h1{font-size:1.6rem}.chips a{font-size:.85rem;padding:5px 10px;margin:0 4px 6px 0}header nav{gap:4px 12px}}
-footer{text-align:center;color:#6b7280;font-size:.85rem;padding:30px 20px;border-top:1px solid #e5e7eb}footer a{color:#6b7280}.aviso{font-size:.85rem;color:#6b7280}"""
+footer{text-align:center;color:#6b7280;font-size:.85rem;padding:30px 20px;border-top:1px solid #e5e7eb}footer a{color:#6b7280}.aviso{font-size:.85rem;color:#6b7280}.fontes{font-size:.95rem}.fontes ul{padding-left:20px}"""
 CHECKOUT2="https://pay.kiwify.com.br/YThmb2o"
 # Combo (MEI + Financeira). Preço: R$ 44,90 desde 1º/12/2026 (foi R$ 39,90 na Black Friday, até 30/11/2026).
 CHECKOUT3="https://pay.kiwify.com.br/JJkSEmX"; COMBO_PRECO="44,90"
@@ -145,7 +145,8 @@ A.append(("relatorio-mensal-de-receitas-brutas-mei","Relatório Mensal de Receit
 """<h1>Relatório Mensal de Receitas Brutas do MEI: o que é e como preencher</h1>
 <p>O Relatório Mensal de Receitas Brutas é um resumo de tudo o que o MEI faturou no mês. É obrigatório para todo MEI, mas <strong>não é enviado ao governo</strong>: você preenche, assina e guarda, junto com as notas fiscais de compras e de vendas do mês.</p>
 <h2>Prazo</h2>
-<p>O relatório de cada mês deve ser preenchido até o <strong>dia 20 do mês seguinte</strong>. Guarde os relatórios e as notas por <strong>5 anos</strong>: em caso de fiscalização, eles são a prova do seu faturamento. O prazo é o mesmo do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>, então dá para resolver os dois no mesmo dia.</p>
+<p>O relatório de cada mês deve ser preenchido até o <strong>dia 20 do mês seguinte</strong>. <strong>Vendeu a prazo?</strong> Pela <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes">orientação do Portal do Empreendedor</a>, a receita entra no mês em que a venda foi feita, não no mês em que o cliente pagou.</p>
+<p>Guarde os relatórios e as notas por <strong>5 anos</strong>: em caso de fiscalização, eles são a prova do seu faturamento. O prazo é o mesmo do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>, então dá para resolver os dois no mesmo dia.</p>
 <h2>Como o relatório é dividido</h2>
 <p>O modelo oficial tem três blocos, um para cada tipo de receita, e cada bloco tem três linhas: o que você recebeu <strong>sem documento fiscal</strong> (dispensado de nota), o que recebeu <strong>com nota emitida</strong> e o total do bloco. Ao todo são 10 campos:</p>
 <table><tr><th>Campo</th><th>O que informar</th></tr>
@@ -162,35 +163,52 @@ A.append(("relatorio-mensal-de-receitas-brutas-mei","Relatório Mensal de Receit
 <h2>Erros comuns</h2>
 <ul><li>Lançar só o que teve nota e esquecer as vendas em dinheiro ou Pix.</li><li>Descontar despesas: o relatório é de receita <em>bruta</em>.</li><li>Deixar para preencher tudo em maio, na hora da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">declaração anual (DASN-SIMEI)</a>.</li></ul>
 """))
-A.append(('das-mei-valor-vencimento','DAS MEI 2026 e 2027: valor, vencimento, atraso e perdão das dívidas',
-'Valor do DAS MEI em 2026, previsão para 2027, vencimento no dia 20, multa por atraso, parcelamento e o perdão das dívidas do INSS do MEI pela LC 238/2026.',
-"""<h1>DAS MEI 2026 e 2027: valor, vencimento, atraso e perdão das dívidas</h1>
-<p>O DAS (Documento de Arrecadação do Simples Nacional) é o imposto mensal fixo do MEI. Ele junta, numa guia só, a contribuição para o INSS e os impostos da sua atividade, e é devido todo mês, mesmo nos meses sem faturamento. Este guia mostra quanto custa em 2026, a previsão para 2027, o que acontece se atrasar e como funciona o perdão de dívidas aprovado em outubro de 2026.</p>
+A.append(('das-mei-valor-vencimento','DAS MEI 2027: valor oficial, vencimentos, atraso e perdão das dívidas',
+'DAS MEI 2027: R$ 88,15 (comércio), R$ 92,15 (serviços) ou R$ 93,15 (os dois), com o salário mínimo de R$ 1.743. Veja os vencimentos, o atraso e o perdão das dívidas.',
+"""<h1>DAS MEI 2027: valor oficial, vencimentos, atraso e perdão das dívidas</h1>
+<p>O DAS (Documento de Arrecadação do Simples Nacional) é o imposto mensal fixo do MEI. Ele junta, numa guia só, a contribuição para o INSS e os impostos da sua atividade, e é devido todo mês, mesmo nos meses sem faturamento. Este guia mostra o valor de 2027, já com o salário mínimo oficial, todos os vencimentos do ano, o que acontece se atrasar e como funciona o perdão de dívidas aprovado em outubro de 2026.</p>
 <h2>Como o valor do DAS é calculado</h2>
 <ul><li><strong>INSS:</strong> 5% do salário mínimo. É o que garante aposentadoria por idade, auxílio por incapacidade, salário-maternidade e pensão para a família.</li>
 <li><strong>ICMS: R$ 1</strong>, para comércio e indústria.</li><li><strong>ISS: R$ 5</strong>, para serviços.</li></ul>
 <p>ICMS e ISS são valores fixos. Toda mudança anual vem da parte do INSS, que acompanha o salário mínimo. O MEI caminhoneiro tem regra própria: a parte do INSS é de 12% do salário mínimo.</p>
+<h2>Valor do DAS em 2027</h2>
+<p>O <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm">Decreto nº 13.219, de 23 de dezembro de 2026</a>, fixou o salário mínimo em <strong>R$ 1.743</strong> a partir de 1º de janeiro. Com isso, a parte do INSS (5%) passa a R$ 87,15:</p>
+<table><tr><th>Atividade</th><th>Conta</th><th>DAS 2027</th><th>Aumento sobre 2026</th></tr>
+<tr><td>Comércio ou indústria</td><td>R$ 87,15 + R$ 1</td><td><strong>R$ 88,15</strong></td><td>R$ 6,10</td></tr>
+<tr><td>Serviços</td><td>R$ 87,15 + R$ 5</td><td><strong>R$ 92,15</strong></td><td>R$ 6,10</td></tr>
+<tr><td>Comércio e serviços</td><td>R$ 87,15 + R$ 1 + R$ 5</td><td><strong>R$ 93,15</strong></td><td>R$ 6,10</td></tr></table>
+<p>O valor novo começa na guia de <strong>janeiro</strong>, que vence em 22 de fevereiro. A guia de dezembro, que vence em 20 de janeiro, ainda usa o valor de 2026.</p>
 <h2>Valor do DAS em 2026</h2>
 <p>Com o salário mínimo de R$ 1.621, a parte do INSS é de R$ 81,05:</p>
 <table><tr><th>Atividade</th><th>Composição</th><th>DAS 2026</th></tr>
 <tr><td>Comércio ou indústria</td><td>R$ 81,05 + R$ 1</td><td><strong>R$ 82,05</strong></td></tr>
 <tr><td>Serviços</td><td>R$ 81,05 + R$ 5</td><td><strong>R$ 86,05</strong></td></tr>
 <tr><td>Comércio e serviços</td><td>R$ 81,05 + R$ 1 + R$ 5</td><td><strong>R$ 87,05</strong></td></tr></table>
-<h2>Quanto vai ser o DAS em 2027?</h2>
-<p>O valor depende do salário mínimo de 2027, que só é oficializado por decreto no fim de dezembro, depois da inflação de novembro. A proposta de Orçamento enviada ao Congresso projeta <strong>R$ 1.741</strong>. Se esse valor for confirmado, o DAS fica assim:</p>
-<table><tr><th>Atividade</th><th>DAS 2027 (previsão)</th></tr>
-<tr><td>Comércio ou indústria</td><td>R$ 88,05</td></tr><tr><td>Serviços</td><td>R$ 92,05</td></tr><tr><td>Comércio e serviços</td><td>R$ 93,05</td></tr></table>
-<p>O valor novo vale a partir da guia de <strong>janeiro de 2027</strong>, paga em fevereiro. Como 20 de fevereiro de 2027 cai num sábado, essa primeira guia vence em 22 de fevereiro. Esta página será atualizada quando o decreto sair.</p>
-<p>Há ainda um detalhe da Reforma Tributária: a Resolução CGSN 190/2026 prevê, a partir de 2027, uma parcela fixa de <strong>CBS e IBS de R$ 1,00 por mês</strong> (R$ 0,994 + R$ 0,006) no DAS do MEI, ao lado do ICMS e do ISS. Se ela entrar em todas as guias, cada valor da tabela acima sobe R$ 1. Em 21 de dezembro, porém, um acordo homologado no STF <strong>adiou a cobrança da CBS e do IBS para 1º de março de 2027</strong>, e ainda não há orientação oficial sobre como ficam as guias do MEI de janeiro e fevereiro. O DAS continua sendo devido nesses meses, e o reajuste pelo salário mínimo não muda. A composição exata por atividade será confirmada na guia gerada no Portal do Empreendedor. Veja o que mais muda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
-<h2>Vencimento</h2>
-<p>O DAS vence no <strong>dia 20 de cada mês</strong> e se refere ao mês anterior: o DAS de março vence em 20 de abril. Se o dia 20 cair em fim de semana ou feriado, o prazo passa para o dia útil seguinte. Em novembro de 2026, por exemplo, o dia 20 é feriado nacional (Dia da Consciência Negra) e cai numa sexta-feira, então o DAS de outubro vence na <strong>segunda-feira, 23 de novembro</strong>. Aproveite a data para preencher também o <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas</a> do mês anterior, que tem o mesmo prazo.</p>
+<h2>Reforma Tributária: pode haver mais R$ 1 na guia</h2>
+<p>A Resolução CGSN 190/2026 prevê, a partir de 2027, uma parcela fixa de <strong>CBS e IBS de R$ 1,00 por mês</strong> (R$ 0,994 + R$ 0,006) no DAS do MEI, ao lado do ICMS e do ISS. Se ela entrar em todas as guias, cada valor de 2027 sobe R$ 1. Em 21 de dezembro, porém, um acordo homologado no STF <strong>adiou a cobrança da CBS e do IBS para 1º de março de 2027</strong>, e ainda não há orientação oficial sobre como ficam as guias do MEI de janeiro e fevereiro. O DAS continua sendo devido nesses meses, e o reajuste pelo salário mínimo não muda. A composição exata por atividade será confirmada na guia gerada no Portal do Empreendedor. Veja o que mais muda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
+<h2>Vencimentos do DAS em 2027</h2>
+<p>O DAS vence no <strong>dia 20 de cada mês</strong> e se refere ao mês anterior. Quando o dia 20 cai em fim de semana ou feriado nacional, vale o dia útil seguinte:</p>
+<table><tr><th>Mês da guia</th><th>Vence em 2027</th></tr>
+<tr><td>Dezembro de 2026</td><td>20 de janeiro (quarta)</td></tr>
+<tr><td>Janeiro</td><td>22 de fevereiro (segunda)</td></tr>
+<tr><td>Fevereiro</td><td>22 de março (segunda)</td></tr>
+<tr><td>Março</td><td>20 de abril (terça)</td></tr>
+<tr><td>Abril</td><td>20 de maio (quinta)</td></tr>
+<tr><td>Maio</td><td>21 de junho (segunda)</td></tr>
+<tr><td>Junho</td><td>20 de julho (terça)</td></tr>
+<tr><td>Julho</td><td>20 de agosto (sexta)</td></tr>
+<tr><td>Agosto</td><td>20 de setembro (segunda)</td></tr>
+<tr><td>Setembro</td><td>20 de outubro (quarta)</td></tr>
+<tr><td>Outubro</td><td>22 de novembro (segunda)</td></tr>
+<tr><td>Novembro</td><td>20 de dezembro (segunda)</td></tr></table>
+<p>O <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas</a> tem prazo no dia 20, então dá para resolver os dois juntos.</p>
 <h2>Como pagar</h2>
 <ol><li>Acesse o Portal do Empreendedor (gov.br/mei) ou o app MEI e entre em "Pagamento de contribuição mensal (DAS)".</li>
 <li>Informe o CNPJ, escolha o ano e marque os meses que quer pagar.</li>
 <li>Gere a guia e pague por Pix (QR Code na própria guia), boleto ou internet banking.</li></ol>
 <p>Também dá para cadastrar o <strong>débito automático</strong> no portal, o que evita esquecimentos. E vale incluir o DAS no seu <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro mensal</a> como uma despesa fixa.</p>
 <h2>E se atrasar?</h2>
-<ul><li><strong>Multa de 0,33% por dia</strong> de atraso, limitada a 20% do valor da guia. Num DAS de R$ 86,05, a multa chega ao teto de R$ 17,21 com cerca de 61 dias.</li>
+<ul><li><strong>Multa de 0,33% por dia</strong> de atraso, limitada a 20% do valor da guia. Num DAS de R$ 92,15, a multa chega ao teto de R$ 18,43 com cerca de 61 dias.</li>
 <li><strong>Juros pela taxa Selic</strong>, acumulada a partir do mês seguinte ao vencimento, mais 1% no mês do pagamento.</li>
 <li>Os meses sem pagamento <strong>não contam</strong> para os benefícios do INSS.</li>
 <li>Dívidas acumuladas vão para a Dívida Ativa (a parte federal, com a PGFN; ICMS e ISS, com o estado e o município) e o CNPJ pode ser cancelado.</li></ul>
@@ -202,10 +220,11 @@ A.append(('das-mei-valor-vencimento','DAS MEI 2026 e 2027: valor, vencimento, at
 <li><strong>Há uma condição:</strong> quem continuar MEI precisa pagar em dia o DAS das <strong>competências de janeiro a junho de 2027</strong>, ou seja, as guias que vencem de fevereiro a julho de 2027. Atrasar nesse período pode cancelar o perdão, e a dívida antiga volta a ser cobrada.</li>
 <li><strong>A data é 13 de outubro.</strong> Algumas manchetes publicadas em 13 de novembro falaram em dívidas "vencidas até esta sexta-feira (13)", o que fez muita gente entender 13 de novembro. A lei e a portaria falam em 13 de outubro de 2026: o DAS de setembro, que venceu em 20 de outubro, já fica de fora.</li>
 <li>Quem já pagou não recebe o dinheiro de volta.</li>
-<li>Perdoar a dívida não é o mesmo que pagar a contribuição. Se esses meses fazem diferença para a sua aposentadoria ou para algum benefício, consulte o INSS antes de contar com eles.</li></ul>
+<li>Perdoar a dívida não é o mesmo que pagar a contribuição. Segundo a <a href="https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei">PGFN</a>, é o INSS que vai definir o efeito desses meses na aposentadoria e nos benefícios.</li>
+<li><strong>Quem já deu baixa ou deixou de ser MEI também tem direito,</strong> se a dívida é da época em que era MEI. Para essas pessoas não vale a exigência de pagar em dia as guias de 2027.</li></ul>
 <p>Você pode consultar suas pendências no Portal de Serviços da Receita Federal (dívidas ainda não inscritas) e no Regularize, da PGFN (dívidas em Dívida Ativa).</p>
 <h2>Como parcelar o DAS atrasado</h2>
-<p>Dívidas que não entram no perdão (ICMS, ISS e guias vencidas depois de 13/10/2026) podem ser parceladas no Portal do Simples Nacional, em "Parcelamento - Microempreendedor Individual". Se a dívida já estiver na Dívida Ativa, o parcelamento é feito pelo Regularize.</p>
+<p>Dívidas que não entram no perdão (ICMS, ISS e guias vencidas depois de 13/10/2026) podem ser parceladas no Portal do Simples Nacional, em "Parcelamento - Microempreendedor Individual". Se a dívida já estiver na Dívida Ativa, o parcelamento é feito pelo Regularize. Regras e passo a passo no guia do <a href="https://projects-betanull.github.io/mei-em-dia/parcelamento-das-mei-como-parcelar/">parcelamento do DAS MEI</a>.</p>
 <h2>Dicas para nunca mais atrasar</h2>
 <ul><li>Ative o débito automático ou um lembrete fixo para o dia 15.</li>
 <li>Separe o valor do DAS na conta da empresa assim que receber o primeiro pagamento do mês.</li>
@@ -258,40 +277,38 @@ A.append(('dasn-simei-declaracao-anual-mei','DASN-SIMEI 2027: prazo, passo a pas
 <li>Passar do limite e só perceber na hora da declaração.</li></ul>
 """))
 A.append(("nota-fiscal-mei","Nota fiscal MEI: quando é obrigatória e como emitir (e o que muda em 2027)",
-"Quando o MEI precisa emitir nota fiscal, a diferença entre NFS-e e NF-e, como emitir pelo emissor nacional e a mudança prevista para 2027.",
+"Quando o MEI precisa emitir nota fiscal, a diferença entre NFS-e e NF-e, o que preencher em cada etapa do Emissor Nacional e o que muda em 2027.",
 """<h1>Nota fiscal MEI: quando é obrigatória e como emitir (e o que muda em 2027)</h1>
-<p>Nota fiscal é uma das maiores dúvidas de quem é MEI. A regra geral é simples, mas existe uma mudança importante prevista para 2027 que vale acompanhar desde já.</p>
-<h2>Quando a nota é obrigatória hoje</h2>
-<table><tr><th>Situação</th><th>Nota fiscal</th></tr>
-<tr><td>Venda ou serviço para empresa (CNPJ)</td><td>Obrigatória</td></tr>
-<tr><td>Venda ou serviço para órgão público</td><td>Obrigatória</td></tr>
-<tr><td>Venda ou serviço para pessoa física (CPF)</td><td>Só se o cliente pedir</td></tr></table>
-<p>Mesmo quando a nota não é obrigatória, o valor recebido conta como faturamento e entra no <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal</a> e no <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite anual de faturamento</a> (R$ 81 mil em 2026 e R$ 110 mil a partir de 2027).</p>
-<h2>NFS-e ou NF-e?</h2>
-<ul><li><strong>NFS-e (serviços):</strong> o MEI prestador de serviços emite pelo <strong>Emissor Nacional da NFS-e</strong> (site nfse.gov.br ou app NFS-e Mobile), com login gov.br. É gratuito. Desde 1º/11/2026, ME e EPP do Simples também usam esse emissor (veja <a href="https://projects-betanull.github.io/mei-em-dia/nfs-e-nacional-simples-nacional-novembro-2026-mei/">o que mudou em novembro</a>).</li>
-<li><strong>NF-e (produtos):</strong> quem vende mercadorias emite a nota de produto, que depende de credenciamento na Secretaria da Fazenda do seu estado e de um sistema emissor autorizado.</li></ul>
-<p>Quem vende produtos e serviços pode precisar dos dois tipos.</p>
-<h2>Como emitir a NFS-e, passo a passo</h2>
-<ol><li>Acesse o Emissor Nacional com sua conta gov.br (nível prata ou ouro).</li>
-<li>No primeiro acesso, confira os dados do seu CNPJ.</li>
-<li>Clique em emitir nota e informe os dados do cliente (CPF ou CNPJ).</li>
-<li>Escolha o código do serviço que corresponde ao que você fez, descreva o serviço e informe o valor.</li>
-<li>No campo "Valor aproximado dos tributos", marque "Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014)". Veja o motivo no guia do <a href="https://projects-betanull.github.io/mei-em-dia/valor-aproximado-dos-tributos-nfs-e-mei/">valor aproximado dos tributos na NFS-e do MEI</a>.</li>
-<li>Confira tudo e emita. O PDF e o XML ficam salvos no sistema.</li></ol>
-<p>Dica: cadastre como favoritos os clientes e serviços que se repetem. A emissão cai para menos de um minuto.</p>
-<h2>O que muda em 2027</h2>
+<p>Para empresa, o MEI emite nota. Para pessoa física, até o fim de 2026, só se o cliente pedir. Este guia mostra qual nota usar, o que preencher em cada etapa do Emissor Nacional da NFS-e e o que muda em 2027.</p>
+<h2>Quando a nota é obrigatória</h2>
 <table><tr><th>Cliente</th><th>Até 31/12/2026</th><th>A partir de 1º/1/2027</th></tr>
-<tr><td>Empresa (CNPJ) ou órgão público</td><td>Nota obrigatória</td><td>Nota obrigatória</td></tr>
-<tr><td>Pessoa física (CPF)</td><td>Só se o cliente pedir</td><td>Regra geral exige documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel; se o cliente pedir a nota, emita</td></tr></table>
-<p>A mudança vem da Resolução CGSN 190/2026, ajustada em outubro pela Resolução CGSN 195/2026. Para mercadorias, a recomendação passa a ser a Nota Fiscal Fácil. A explicação completa, com o que ainda depende de regulamentação, está no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>. Na prática, quem registra toda venda no controle mensal, separando clientes pessoa física e empresa, vai sentir muito menos a mudança.</p>
+<tr><td>Empresa (CNPJ) ou órgão público</td><td>Obrigatória</td><td>Obrigatória</td></tr>
+<tr><td>Pessoa física (CPF)</td><td>Só se o cliente pedir</td><td>A regra geral exige documento fiscal, mas a declaração anual (DASN-SIMEI) pode cumprir esse papel. Se o cliente pedir a nota, emita</td></tr></table>
+<p>A mudança de 2027 vem da Resolução CGSN 190/2026, ajustada pela Resolução CGSN 195/2026 e pelo Decreto 13.140/2026. O que ainda falta definir está no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a>.</p>
+<p>Mesmo sem nota, o valor conta como faturamento: entra no <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal</a> e no <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite do ano</a> (R$ 81 mil em 2026 e R$ 110 mil em 2027).</p>
+<h2>NFS-e ou NF-e?</h2>
+<ul><li><strong>NFS-e (serviços):</strong> emitida de graça no Emissor Nacional, no site nfse.gov.br ou no app NFS-e Mobile, com a conta gov.br.</li>
+<li><strong>NF-e (produtos):</strong> depende da Secretaria da Fazenda do seu estado e de um sistema emissor autorizado. Para 2027, a recomendação para mercadorias é a Nota Fiscal Fácil, que varia conforme o estado.</li></ul>
+<p>Quem vende produtos e presta serviços pode precisar dos dois tipos.</p>
+<h2>O que preencher em cada etapa do Emissor Nacional</h2>
+<table><tr><th>Etapa</th><th>O que o MEI informa</th><th>Onde costuma travar</th></tr>
+<tr><td>Pessoas</td><td>Data do serviço e CPF ou CNPJ do cliente</td><td>Cliente de fora do país: veja a <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei-cliente-exterior/">nota para cliente no exterior</a></td></tr>
+<tr><td>Serviço</td><td>Município, código do serviço, item da NBS e descrição</td><td>Achar o <a href="https://projects-betanull.github.io/mei-em-dia/codigo-de-tributacao-nacional-nfs-e-mei/">Código de Tributação Nacional</a>, que não é o CNAE</td></tr>
+<tr><td>Valores</td><td>Valor cobrado do cliente</td><td>O bloco de <a href="https://projects-betanull.github.io/mei-em-dia/tributacao-do-issqn-nfs-e-mei/">tributação do ISSQN</a> vem travado, e isso é normal. Em <a href="https://projects-betanull.github.io/mei-em-dia/valor-aproximado-dos-tributos-nfs-e-mei/">valor aproximado dos tributos</a>, marque "Não informar nenhum valor estimado"</td></tr>
+<tr><td>Revisão</td><td>Confira tudo e emita</td><td>Depois de emitida, a nota não pode ser editada: é preciso <a href="https://projects-betanull.github.io/mei-em-dia/cancelar-nfs-e-mei-emissor-nacional/">cancelar ou substituir</a></td></tr></table>
+<p>Se você presta sempre os mesmos serviços, use a <a href="https://projects-betanull.github.io/mei-em-dia/emissao-simplificada-nfs-e-mei-servicos-favoritos/">emissão simplificada</a>: cadastre o serviço uma vez e, nas próximas notas, informe só o cliente e o valor.</p>
+<h2 id="nfse-nacional">E a mudança de novembro de 2026 na NFS-e?</h2>
+<p>Desde 1º de novembro de 2026, microempresas e empresas de pequeno porte do Simples também emitem a nota de serviço pelo Emissor Nacional (Resolução CGSN 191/2026). <strong>Para o MEI, nada mudou:</strong> ele já usa esse emissor desde setembro de 2023. O ISS continua sendo do município e, no MEI, segue dentro do DAS, em valor fixo de R$ 5 por mês. Quem deixar de ser MEI e virar microempresa no Simples continua no mesmo emissor.</p>
+<p>A partir de 2027, as empresas do Simples começam a informar IBS e CBS na nota, conforme o <a href="https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ibs-e-cbs">cronograma do Portal da NFS-e</a>. O MEI é dispensado desse destaque.</p>
 <h2>Erros comuns</h2>
-<ul><li>Não emitir para empresas por achar que é opcional.</li><li>Usar um código de serviço que não corresponde à atividade.</li>
+<ul><li>Não emitir para empresas por achar que é opcional.</li>
+<li>Usar um código de serviço que não corresponde à atividade.</li>
 <li>Lançar no controle só o que teve nota e esquecer vendas por Pix ou dinheiro.</li></ul>
 """))
 A.append(('mei-pode-ter-funcionario','MEI pode ter funcionário? Em 2027 passam a ser 2: regras, custo e como contratar',
-'Em 2026 o MEI pode ter 1 funcionário; a partir de 2027, até 2 (LC 238/2026). Veja o salário permitido, os encargos de 3% de INSS e 8% de FGTS e quanto custa contratar.',
+'Em 2026 o MEI pode ter 1 funcionário; a partir de 2027, até 2 (LC 238/2026). Veja os encargos e quanto custa contratar: R$ 1.934,73 por mês em 2027.',
 """<h1>MEI pode ter funcionário? Em 2027 passam a ser 2: regras, custo e como contratar</h1>
-<p>Sim. Hoje o MEI pode ter <strong>um empregado</strong> com carteira assinada. Com a Lei Complementar 238/2026, a partir de <strong>1º de janeiro de 2027</strong> esse número sobe para <strong>dois</strong>. Mas há regras de salário e encargos que precisam caber no seu caixa.</p>
+<p>Sim. Até 31 de dezembro de 2026, o MEI pode ter <strong>um empregado</strong> com carteira assinada. Com a Lei Complementar 238/2026, a partir de <strong>1º de janeiro de 2027</strong> esse número sobe para <strong>dois</strong>. Mas há regras de salário e encargos que precisam caber no seu caixa.</p>
 <h2>As regras</h2>
 <table><tr><th>Período</th><th>Empregados permitidos</th></tr>
 <tr><td>Até 31/12/2026</td><td>1</td></tr><tr><td>A partir de 1º/01/2027</td><td>Até 2</td></tr></table>
@@ -302,10 +319,10 @@ A.append(('mei-pode-ter-funcionario','MEI pode ter funcionário? Em 2027 passam 
 <li>O registro é feito pelo <strong>eSocial</strong> (módulo simplificado), antes de a pessoa começar a trabalhar.</li></ul>
 <h2>Quanto custa por mês</h2>
 <p>Sobre o salário, o MEI paga <strong>3% de INSS patronal</strong> e <strong>8% de FGTS</strong>, numa guia única gerada pelo eSocial (DAE):</p>
-<table><tr><th>Item</th><th>2026 (mínimo R$ 1.621)</th><th>2027 (previsão R$ 1.741)</th></tr>
-<tr><td>Salário</td><td>R$ 1.621,00</td><td>R$ 1.741,00</td></tr><tr><td>INSS patronal (3%)</td><td>R$ 48,63</td><td>R$ 52,23</td></tr>
-<tr><td>FGTS (8%)</td><td>R$ 129,68</td><td>R$ 139,28</td></tr><tr><td><strong>Total direto por empregado</strong></td><td><strong>R$ 1.799,31</strong></td><td><strong>R$ 1.932,51</strong></td></tr></table>
-<p class="aviso">O salário mínimo de 2027 ainda não foi oficializado; R$ 1.741 é a projeção da proposta de Orçamento.</p>
+<table><tr><th>Item</th><th>2026 (mínimo R$ 1.621)</th><th>2027 (mínimo R$ 1.743)</th></tr>
+<tr><td>Salário</td><td>R$ 1.621,00</td><td>R$ 1.743,00</td></tr><tr><td>INSS patronal (3%)</td><td>R$ 48,63</td><td>R$ 52,29</td></tr>
+<tr><td>FGTS (8%)</td><td>R$ 129,68</td><td>R$ 139,44</td></tr><tr><td><strong>Total direto por empregado</strong></td><td><strong>R$ 1.799,31</strong></td><td><strong>R$ 1.934,73</strong></td></tr></table>
+<p class="aviso">Salário mínimo de 2027 fixado pelo <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm">Decreto nº 13.219/2026</a>. Se a categoria tiver piso maior, use o piso.</p>
 <p>O INSS do próprio empregado (7,5% na faixa do salário mínimo) é descontado do salário dele, não é custo extra seu.</p>
 <h2>O custo que muita gente esquece</h2>
 <p>Além do mês a mês, separe todo mês uma reserva para 13º salário, férias com 1/3 e o FGTS sobre eles. Na prática, isso acrescenta cerca de <strong>20% a 25%</strong> ao custo. Considere também vale-transporte e uma provisão para a multa de 40% do FGTS em caso de demissão sem justa causa. Com dois empregados, todos esses valores dobram.</p>
@@ -326,7 +343,7 @@ A.append(("controle-financeiro-mei","Controle financeiro para MEI: passo a passo
 <li><strong>Saber o lucro real</strong> mostra se o preço está certo, quais gastos pesam mais e quanto você pode retirar sem quebrar o caixa.</li></ul>
 
 <h2>Passo 1: separe a conta da empresa da conta pessoal</h2>
-<p>Abra uma conta PJ (muitos bancos digitais oferecem conta gratuita para MEI) e use-a só para o negócio. Pagamentos de clientes, inclusive o Pix, entram nela; gastos do negócio saem dela. Misturar as duas contas é o erro número um, porque torna impossível saber o que é do negócio e o que é seu. Veja como fazer isso no guia <a href="https://projects-betanull.github.io/mei-em-dia/separar-dinheiro-pessoal-e-da-empresa-mei/">como separar o dinheiro pessoal do da empresa</a>.</p>
+<p>Abra uma conta PJ (muitos bancos digitais oferecem conta gratuita para MEI) e use-a só para o negócio. Pagamentos de clientes, inclusive o Pix, entram nela; gastos do negócio saem dela. Misturar as duas contas é o erro número um, porque torna impossível saber o que é do negócio e o que é seu. A conta PJ não é obrigatória por lei para o MEI, mas também ajuda a comprovar renda, porque o extrato mostra só o movimento do negócio.</p>
 
 <h2>Passo 2: registre toda entrada e saída</h2>
 <p>Cada venda e cada gasto vira uma linha, com cinco informações:</p>
@@ -382,8 +399,14 @@ A.append(("controle-financeiro-mei","Controle financeiro para MEI: passo a passo
 <p>Com o lucro na mão, a Ana decide sua retirada. Se ela tirar 65% do lucro (cerca de R$ 2.050) e deixar o resto (cerca de R$ 1.100) na conta da empresa, forma uma reserva para meses fracos e para repor estoque.</p>
 <p>E o limite? Se até agosto o faturamento acumulado dela for de R$ 41.300, ela usou 51% do limite e ainda pode faturar R$ 39.700 até dezembro. No ritmo de R$ 5.200 por mês, chegaria a cerca de R$ 62 mil no ano, dentro do teto.</p>
 
-<h2>Passo 5: defina quanto você vai tirar para você</h2>
-<p>Em vez de pegar dinheiro do caixa sempre que precisar, estabeleça uma <strong>retirada fixa por mês</strong>, como se fosse um salário, com base no lucro médio dos últimos meses. Faça uma única transferência para a sua conta pessoal e registre-a como "retirada do dono", não como despesa do negócio. Assim o lucro do mês continua aparecendo certo.</p>
+<h2 id="retirada">Passo 5: defina quanto você vai tirar para você</h2>
+<p>Em vez de pegar dinheiro do caixa sempre que precisar, estabeleça uma <strong>retirada fixa por mês</strong>, como se fosse um salário. Não existe valor fixo por lei. Um jeito prático:</p>
+<ol><li>Calcule o lucro médio dos últimos 3 meses (receitas − despesas).</li>
+<li>Comece retirando de 60% a 70% desse lucro e deixe o resto na conta da empresa, como reserva e capital de giro. É um ponto de partida, não uma regra oficial.</li>
+<li>Faça uma única transferência por mês para a sua conta pessoal e registre como "retirada do dono", não como despesa do negócio.</li>
+<li>Revise o valor a cada trimestre.</li></ol>
+<p>Exemplo: com lucro médio de R$ 4.000, uma retirada de R$ 2.600 (65%) deixa R$ 1.400 no negócio.</p>
+<p><strong>A retirada paga Imposto de Renda?</strong> Não na hora. Na declaração da pessoa física, parte do lucro do MEI é isenta e o que passar disso é tributável. A conta está no guia da <a href="https://projects-betanull.github.io/mei-em-dia/imposto-de-renda-mei-parcela-isenta-2027/">parcela isenta do MEI no Imposto de Renda 2027</a>.</p>
 
 <h2>Passo 6: acompanhe o limite anual todo mês</h2>
 <p>O teto do MEI é de R$ 81 mil em 2026 e sobe para R$ 110 mil em 2027 (ou proporcional, se você abriu a empresa no meio do ano). Olhando o acumulado todo mês, você vê com meses de antecedência se vai passar. Ao chegar perto de 80% do limite, planeje os meses seguintes ou converse com um contador. Mais detalhes no guia do <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite do MEI em 2027</a>.</p>
@@ -404,28 +427,8 @@ A.append(("controle-financeiro-mei","Controle financeiro para MEI: passo a passo
 <p>Para começar sem gastar nada, use a <a href="https://projects-betanull.github.io/mei-em-dia/planilha-relatorio-mensal-mei-gratis/">planilha grátis do relatório mensal</a>. Se quiser que o lucro, o relatório e o limite sejam calculados automaticamente a partir de cada lançamento, a planilha completa está logo abaixo.</p>
 
 """))
-A.append(("separar-dinheiro-pessoal-e-da-empresa-mei","Como o MEI separa o dinheiro pessoal do da empresa (e quanto pode retirar)",
-"Por que misturar contas prejudica o MEI, como definir sua retirada mensal, se o lucro do MEI paga imposto de renda e como organizar na prática.",
-"""<h1>Como o MEI separa o dinheiro pessoal do da empresa (e quanto pode retirar)</h1>
-<p>No MEI, a empresa e a pessoa usam o mesmo nome e, muitas vezes, a mesma conta. Por isso é tão fácil misturar tudo. O resultado: você não sabe se o negócio dá lucro, nem quanto pode gastar sem descapitalizar a empresa.</p>
-<h2>Por que separar</h2>
-<ul><li>Saber o lucro real do negócio.</li><li>Ter dinheiro para repor estoque e pagar o DAS.</li>
-<li>Comprovar renda com mais facilidade (extratos da conta PJ).</li><li>Ter as contas organizadas se o negócio crescer e virar Microempresa.</li></ul>
-<h2>Quanto posso retirar?</h2>
-<p>Não existe valor fixo por lei. Um jeito prático:</p>
-<ol><li>Calcule o lucro médio dos últimos 3 meses (receitas − despesas). Se ainda não tem esses números, comece pelo <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a>.</li>
-<li>Defina sua retirada mensal em torno de 60% a 70% desse lucro.</li>
-<li>Deixe o restante na conta da empresa como reserva e capital de giro.</li></ol>
-<p>Exemplo: lucro médio de R$ 4.000 → retirada de R$ 2.600, com R$ 1.400 ficando no negócio. Revise o valor a cada trimestre.</p>
-<h2>A retirada paga imposto de renda?</h2>
-<p>A retirada em si não paga imposto na hora. Na declaração do IR da pessoa física, parte do lucro do MEI é isenta (um percentual da receita bruta: 8% no comércio e na indústria, 16% no transporte de passageiros e 32% nos serviços) e o que passar disso é tributável. Para a maioria dos MEIs a conta fecha em imposto zero, mas pode haver obrigação de declarar. O cálculo completo, com exemplos, está no guia <a href="https://projects-betanull.github.io/mei-em-dia/imposto-de-renda-mei-parcela-isenta-2027/">parcela isenta do MEI no Imposto de Renda 2027</a>.</p>
-<h2>Como organizar na prática</h2>
-<ul><li>Receba sempre na conta PJ, inclusive o Pix dos clientes.</li><li>Pague as contas do negócio sempre pela conta PJ.</li>
-<li>Faça uma única transferência por mês para a sua conta pessoal: sua retirada.</li>
-<li>Registre essa transferência no controle como "retirada do dono", não como despesa do negócio, para enxergar o lucro real.</li></ul>
-"""))
 A.append(("planilha-relatorio-mensal-mei-gratis","Planilha grátis: Relatório Mensal de Receitas Brutas do MEI",
-"Baixe grátis a planilha do Relatório Mensal de Receitas Brutas do MEI: digite os valores do mês e imprima o relatório no modelo oficial. Excel e Google Planilhas, sem cadastro.",
+"Baixe grátis a planilha do Relatório Mensal do MEI: digite os valores do mês e imprima no modelo oficial. Excel e Google Planilhas, sem cadastro.",
 """<h1>Planilha grátis: Relatório Mensal de Receitas Brutas do MEI</h1>
 <p>Todo MEI precisa preencher e guardar o <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">Relatório Mensal de Receitas Brutas</a>. Para facilitar, montamos uma planilha gratuita: você digita os valores de cada mês em uma tabela e ela monta o relatório no modelo oficial, com os 10 campos, pronto para imprimir e assinar. O download é direto, sem cadastro.</p>
 <p><a class="btn" href="https://projects-betanull.github.io/mei-em-dia/arquivos/Relatorio_Mensal_MEI_Gratis.xlsx">Baixar planilha grátis (.xlsx)</a></p>
@@ -449,7 +452,7 @@ A.append(("planilha-relatorio-mensal-mei-gratis","Planilha grátis: Relatório M
 <tr><td>Venda de produtos que você fabrica, com nota</td><td>Indústria com NF</td></tr>
 <tr><td>Serviços prestados sem emitir nota</td><td>Serviços sem NF</td></tr>
 <tr><td>Serviços com NFS-e emitida</td><td>Serviços com NF</td></tr></table>
-<p>Lance o valor <strong>bruto</strong> recebido, sem descontar despesas, taxas de maquininha ou custo de mercadoria. Vendas por Pix e em dinheiro entram do mesmo jeito.</p>
+<p>Lance o valor <strong>bruto</strong> recebido, sem descontar despesas, taxas de maquininha ou custo de mercadoria. Vendas por Pix e em dinheiro entram do mesmo jeito. Venda a prazo entra no mês da venda, não no do pagamento.</p>
 <h2>Exemplo preenchido</h2>
 <p>Uma MEI que faz unhas e revende esmaltes recebeu em março: R$ 2.800 de serviços sem nota (clientes pessoa física), R$ 1.500 de serviços com nota (um salão parceiro, com CNPJ) e R$ 900 de revenda sem nota. Na linha de março ela digita:</p>
 <table><tr><th>Comércio sem NF</th><th>Serviços sem NF</th><th>Serviços com NF</th><th>Total do mês</th></tr>
@@ -511,30 +514,6 @@ A.append(("reserva-de-emergencia","Reserva de emergência: quanto guardar, onde 
 <h2>Quando usar</h2>
 <p>Só em emergências de verdade: perda de renda, saúde, consertos inadiáveis. Usou? A prioridade passa a ser repor a reserva.</p>
 ""","fin"))
-A.append(("nfs-e-nacional-simples-nacional-novembro-2026-mei","NFS-e Nacional obrigatória a partir de 1º de novembro: o que muda para o MEI",
-"Desde 1º de novembro de 2026, ME e EPP do Simples Nacional emitem nota de serviço pelo Emissor Nacional. Veja o que muda (e o que não muda) para o MEI.",
-"""<h1>NFS-e Nacional obrigatória a partir de 1º de novembro: o que muda para o MEI</h1>
-<p>A partir de <strong>1º de novembro de 2026</strong>, microempresas (ME) e empresas de pequeno porte (EPP) do Simples Nacional que prestam serviços passam a emitir a nota fiscal de serviço obrigatoriamente pelo <strong>Emissor Nacional da NFS-e</strong>, e não mais pelo sistema da prefeitura. A regra está na Resolução CGSN nº 191/2026, que adiou a data original de 1º de setembro.</p>
-<h2>E o MEI? Resposta curta: para você, quase nada muda agora</h2>
-<p>O MEI já é obrigado a emitir a NFS-e pelo Emissor Nacional desde <strong>setembro de 2023</strong>. Se você é MEI prestador de serviço e já emite pelo site nfse.gov.br ou pelo app NFS-e Mobile, continue do mesmo jeito.</p>
-<p>A mudança de novembro vale para quem é ME ou EPP. Mas ela interessa ao MEI em duas situações:</p>
-<ul><li><strong>Se você vai sair do MEI</strong> (por ter passado do <a href="https://projects-betanull.github.io/mei-em-dia/limite-mei-2027/">limite de faturamento</a> ou por contratar mais empregados do que o permitido): como ME no Simples Nacional, você continua emitindo pelo mesmo Emissor Nacional. Não precisa aprender o sistema da prefeitura.</li>
-<li><strong>Se seus clientes são empresas do Simples:</strong> as notas que eles emitem agora seguem o mesmo padrão nacional, o que facilita conferir e guardar documentos.</li></ul>
-<h2>O imposto vai para Brasília?</h2>
-<p>Não. O que muda é <strong>onde a nota é emitida e o formato dela</strong>, que passa a ser igual no país inteiro. O <strong>ISS continua sendo um imposto municipal</strong>: a prefeitura segue responsável por fiscalizar, cobrar e arrecadar, e recebe automaticamente os dados das notas emitidas no ambiente nacional. Para o MEI, o ISS continua embutido no DAS mensal (R$ 5), sem mudança.</p>
-<p>O padrão nacional começou a ser construído em 2021 e 2022, por acordo entre a Receita Federal e entidades de municípios, e vem sendo adotado aos poucos pelas prefeituras. Ele também é a base técnica dos novos tributos da Reforma Tributária (IBS e CBS), que começam a aparecer nas notas a partir de 2027.</p>
-<h2>O que vem em 2027</h2>
-<table><tr><th>Quando</th><th>O que acontece</th></tr>
-<tr><td>Desde set/2023</td><td>MEI emite NFS-e só pelo Emissor Nacional</td></tr>
-<tr><td>1º/11/2026</td><td>ME e EPP do Simples também passam a emitir só pelo Emissor Nacional</td></tr>
-<tr><td>1º/1/2027</td><td>Empresas do Simples começam a informar IBS e CBS na NFS-e da maior parte dos serviços (<a href="https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ibs-e-cbs">Ato Conjunto RFB/CGIBS 7/2026</a>). O MEI é dispensado desse destaque</td></tr>
-<tr><td>1º/3/2027</td><td>Prazo dos demais documentos do Simples e nova data de início da cobrança da CBS e do IBS, adiada por acordo no STF</td></tr></table>
-<p>Para o MEI, o ponto de atenção em 2027 é a regra de documento fiscal da Reforma: a Resolução CGSN 190/2026 passa a exigir documento em toda venda, mas a Resolução CGSN 195/2026 permite que a DASN-SIMEI cumpra esse papel nas vendas a pessoa física. Veja os detalhes no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a> e o passo a passo de emissão no <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei/">guia de nota fiscal do MEI</a>.</p>
-<h2>Checklist rápido para o MEI</h2>
-<ul><li>Sua conta gov.br está no nível prata ou ouro? É ela que dá acesso ao Emissor Nacional.</li>
-<li>Seus clientes e serviços frequentes estão salvos como favoritos no emissor?</li>
-<li>Você registra todas as receitas, com e sem nota, no seu <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle mensal</a>? É isso que monta o relatório mensal e mostra quanto falta para o limite anual.</li></ul>
-"""))
 A.append(("como-sair-das-dividas","Como sair das dívidas: plano em 7 passos para quitar e limpar o nome",
 "Passo a passo para sair das dívidas: listar tudo, priorizar os juros mais caros, negociar com desconto, usar o Desenrola e não voltar a se endividar.",
 """<h1>Como sair das dívidas: plano em 7 passos para quitar e limpar o nome</h1>
@@ -600,7 +579,7 @@ A.append(("mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","Reforma Tributária
 <h2>CBS e IBS: o MEI vai pagar imposto novo?</h2>
 <p>A CBS (federal) substitui o PIS e a Cofins, e o IBS (de estados e municípios) vai substituir aos poucos o ICMS e o ISS, até 2033. O MEI nunca pagou PIS e Cofins, e continua sem calcular imposto sobre cada venda: tudo segue dentro do <strong>valor fixo mensal do DAS</strong>.</p>
 <p>O que muda é a composição da guia. O anexo da Resolução CGSN 190/2026 com os valores fixos do MEI prevê, a partir de 2027, <strong>R$ 0,994 de CBS e R$ 0,006 de IBS</strong>, ou seja, R$ 1,00 por mês, ao lado do R$ 1 de ICMS e dos R$ 5 de ISS, que continuam. Essa previsão é anterior ao adiamento da cobrança para 1º de março, e ainda não há orientação oficial sobre como ficam as guias de janeiro e fevereiro. Nos anos seguintes, os valores de ICMS e ISS diminuem e os de IBS aumentam, acompanhando a transição.</p>
-<p>Na prática, a maior mudança no valor do DAS em 2027 continua vindo do <strong>salário mínimo</strong>, que define a parte do INSS (5%). Com a projeção de R$ 1.741 do Orçamento, só o INSS passa de R$ 81,05 para R$ 87,05. O valor exato da guia de janeiro de 2027 aparecerá no Portal do Empreendedor depois do decreto do salário mínimo. Veja as contas atualizadas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<p>Na prática, a maior mudança no valor do DAS em 2027 continua vindo do <strong>salário mínimo</strong>, que define a parte do INSS (5%). Com o mínimo de R$ 1.743, já oficial, o INSS passa de R$ 81,05 para R$ 87,15. Veja as contas atualizadas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2027</a>.</p>
 <h2>Nota fiscal em toda venda: o que a Resolução CGSN 190 mudou</h2>
 <p>A Lei Complementar 214/2025, que regulamentou a Reforma, mudou a regra de documentos fiscais da Lei do Simples. Seguindo essa lei, a Resolução CGSN 190/2026, de agosto, retirou a antiga dispensa de nota nas vendas ao consumidor final, com efeitos a partir de 2027. Pela resolução, o MEI deve usar:</p>
 <ul><li><strong>NFS-e de padrão nacional</strong> para serviços, emitida de graça no Emissor Nacional (nfse.gov.br ou app NFS-e Mobile), como o MEI já faz desde 2023. Veja o passo a passo no <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei/">guia de nota fiscal do MEI</a>.</li>
@@ -672,7 +651,7 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <tr><td>Limite de faturamento</td><td>R$ 81.000</td><td><strong>R$ 110.000</strong></td></tr>
 <tr><td>Média por mês</td><td>R$ 6.750</td><td>R$ 9.166,67</td></tr>
 <tr><td>Empregados</td><td>1</td><td><strong>Até 2</strong></td></tr>
-<tr><td>DAS (comércio / serviços / os dois)</td><td>R$ 82,05 / 86,05 / 87,05</td><td>Previsão de R$ 88,05 / 92,05 / 93,05, mais R$ 1 de CBS e IBS (cobrança geral adiada para março)</td></tr>
+<tr><td>DAS (comércio / serviços / os dois)</td><td>R$ 82,05 / 86,05 / 87,05</td><td><strong>R$ 88,15 / 92,15 / 93,15</strong>. Pode entrar mais R$ 1 de CBS e IBS (cobrança geral adiada para março)</td></tr>
 <tr><td>Nota para pessoa física</td><td>Só se o cliente pedir</td><td>Documento fiscal em toda venda, mas a DASN-SIMEI poderá cumprir esse papel</td></tr>
 <tr><td>Dívidas antigas do DAS</td><td>Cobradas normalmente</td><td>Parte do INSS vencida até 13/10/2026 é perdoada</td></tr></table>
 <h2>Limite de faturamento: R$ 110 mil</h2>
@@ -680,7 +659,7 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <h2>Até 2 empregados</h2>
 <p>A partir de 1º de janeiro de 2027, o MEI pode ter <strong>dois empregados</strong> com carteira assinada, cada um recebendo o salário mínimo ou o piso da categoria. Os encargos continuam sendo 3% de INSS patronal e 8% de FGTS. Veja quanto custa no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-pode-ter-funcionario/">MEI pode ter funcionário?</a>.</p>
 <h2>DAS: valor novo a partir da guia de janeiro</h2>
-<p>A parte do INSS é de 5% do salário mínimo. Com a projeção de R$ 1.741 da proposta de Orçamento, o DAS ficaria entre R$ 88,05 e R$ 93,05, conforme a atividade. O valor oficial depende do decreto do salário mínimo, que sai no fim de dezembro. A regulamentação da Reforma prevê ainda uma parcela fixa de R$ 1 de CBS e IBS; como a cobrança desses tributos foi adiada para 1º de março, falta orientação oficial sobre as guias de janeiro e fevereiro. A primeira guia com o valor novo vence em <strong>22 de fevereiro de 2027</strong>. Contas completas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<p>A parte do INSS é de 5% do salário mínimo. Com o salário mínimo de R$ 1.743, oficializado em 23 de dezembro, o DAS fica entre <strong>R$ 88,15 e R$ 93,15</strong>, conforme a atividade. A regulamentação da Reforma prevê ainda uma parcela fixa de R$ 1 de CBS e IBS; como a cobrança desses tributos foi adiada para 1º de março, falta orientação oficial sobre as guias de janeiro e fevereiro. A primeira guia com o valor novo vence em <strong>22 de fevereiro de 2027</strong>. Contas completas no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2027</a>.</p>
 <h2>Perdão das dívidas do DAS</h2>
 <p>A LC 238/2026 perdoou a <strong>parte do INSS do DAS vencida até 13 de outubro de 2026</strong>. O cancelamento é automático, a partir de 1º de janeiro de 2027, sem pedido. ICMS e ISS não entram. Para manter o perdão, quem continua MEI precisa pagar em dia o DAS das competências de janeiro a junho de 2027, com vencimentos de fevereiro a julho. Veja as condições no <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">guia do DAS</a>.</p>
 <h2>Nota fiscal e Reforma Tributária</h2>
@@ -688,8 +667,8 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <p>Pela Resolução CGSN 190/2026, a regra geral passa a exigir documento fiscal em toda venda a partir de 2027. Para aliviar quem vende a pessoa física, a Resolução CGSN 195/2026 e o Decreto 13.140/2026 permitem que a <strong>DASN-SIMEI sirva de documento fiscal</strong> nessas vendas. Para empresas e órgãos públicos, a nota continua obrigatória, e o MEI segue dispensado de destacar IBS e CBS. Entenda no guia <a href="https://projects-betanull.github.io/mei-em-dia/mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal/">MEI na Reforma Tributária em 2027</a> e veja como emitir no guia de <a href="https://projects-betanull.github.io/mei-em-dia/nota-fiscal-mei/">nota fiscal do MEI</a>.</p>
 <h2>Calendário do MEI em 2027</h2>
 <table><tr><th>Data</th><th>O que acontece</th></tr>
-<tr><td>Fim de dezembro de 2026</td><td>Decreto do salário mínimo define o valor do DAS de 2027</td></tr>
-<tr><td>1º de janeiro</td><td>Passam a valer o limite de R$ 110 mil, os 2 empregados, o perdão de dívidas e as regras de documento fiscal do MEI</td></tr>
+<tr><td>1º de janeiro</td><td>Passam a valer o limite de R$ 110 mil, os 2 empregados, o salário mínimo de R$ 1.743, o perdão de dívidas e as regras de documento fiscal do MEI</td></tr>
+<tr><td>20 de janeiro</td><td>Vence o DAS de dezembro, ainda com o valor de 2026</td></tr>
 <tr><td>A partir de janeiro</td><td>Já é possível enviar a DASN-SIMEI referente a 2026</td></tr>
 <tr><td>22 de fevereiro</td><td>Vence o primeiro DAS com o valor novo (competência de janeiro)</td></tr>
 <tr><td>Todo dia 20</td><td>DAS do mês anterior e <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatório mensal de receitas</a></td></tr>
@@ -697,17 +676,16 @@ A.append(("mei-2027-o-que-muda","MEI 2027: o que muda no limite, no DAS, na nota
 <tr><td>31 de maio</td><td>Fim do prazo da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> referente a 2026</td></tr>
 <tr><td>Março a maio (datas a confirmar)</td><td>Declaração do <a href="https://projects-betanull.github.io/mei-em-dia/imposto-de-renda-mei-parcela-isenta-2027/">Imposto de Renda 2027</a> da pessoa física, com a parcela isenta do lucro do MEI</td></tr>
 <tr><td>Fevereiro a julho</td><td>Vencem os DAS das competências de janeiro a junho, que precisam ser pagos em dia para manter o perdão</td></tr></table>
-<h2>O que fazer ainda em 2026</h2>
-<ol><li><strong>Confira o faturamento do ano.</strong> Em 2026 o limite ainda é R$ 81 mil; planeje novembro e dezembro se estiver perto.</li>
-<li><strong>Não contrate o segundo empregado antes de janeiro.</strong> Em 2026 isso ainda tira a empresa do MEI.</li>
-<li><strong>Consulte suas pendências</strong> na Receita Federal e no Regularize para saber o que entra no perdão (só o que venceu até 13/10/2026).</li>
-<li><strong>Pague o DAS de outubro até 23 de novembro</strong> (o dia 20 é feriado nacional) e o de novembro até 21 de dezembro (o dia 20 cai num domingo). Guias vencidas depois de 13/10/2026 não entram no perdão.</li>
-<li><strong>Teste seu acesso</strong> ao Emissor Nacional da NFS-e com a conta gov.br prata ou ouro.</li>
-<li><strong>Atualize seu <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a></strong> para o teto de R$ 110 mil em janeiro.</li></ol>
+<h2>O que fazer em janeiro</h2>
+<ol><li><strong>Feche o faturamento de 2026</strong> e compare com o limite de R$ 81 mil, que é o que vale para esse ano.</li>
+<li><strong>Troque o teto</strong> do seu <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a> para R$ 110 mil e o DAS para o valor novo.</li>
+<li><strong>Pague o DAS de dezembro até 20 de janeiro.</strong> Ele venceu depois de 13/10/2026, então não entra no perdão.</li>
+<li><strong>Consulte suas pendências</strong> na Receita Federal e no Regularize e confira se a parte do INSS perdoada saiu da lista.</li>
+<li><strong>Envie a DASN-SIMEI</strong> de 2026 assim que ela abrir, sem esperar maio.</li></ol>
 """))
 
 A.append(("imposto-de-renda-mei-parcela-isenta-2027","Quanto do lucro do MEI é isento no Imposto de Renda 2027: como calcular a parcela isenta",
-"Como calcular a parcela isenta do lucro do MEI (8%, 16% ou 32% da receita), a parte tributável e quando o MEI precisa declarar o IRPF 2027, com exemplos e a nova faixa de isenção.",
+"Como calcular a parcela isenta do lucro do MEI (8%, 16% ou 32% da receita), a parte tributável e quando declarar o IRPF 2027, com exemplos.",
 """<h1>Quanto do lucro do MEI é isento no Imposto de Renda 2027: como calcular a parcela isenta</h1>
 <p>O MEI não paga Imposto de Renda pela empresa: o DAS mensal já cobre os tributos do CNPJ. Mas o dinheiro que sobra e vai para o seu bolso é renda da pessoa física, e só uma parte dele é isenta. Este guia mostra como calcular essa parte, chamada de <strong>parcela isenta</strong>, quanto fica tributável e quando você precisa entregar a declaração do IRPF em 2027, que se refere ao que você ganhou em 2026.</p>
 <h2>Por que o assunto voltou: o MEI e os "penduricalhos"</h2>
@@ -756,21 +734,19 @@ A.append(("imposto-de-renda-mei-parcela-isenta-2027","Quanto do lucro do MEI é 
 <li><strong>Parcela tributável:</strong> ficha "Rendimentos Tributáveis Recebidos de Pessoa Jurídica", com o CNPJ do MEI como fonte pagadora e imposto retido igual a zero.</li></ul>
 <p>Não confunda com a DASN-SIMEI: ela é a declaração da empresa, entregue até 31 de maio, e informa só o faturamento. O IRPF é a declaração da pessoa física e tem prazo próprio (em 2026, foi até 29 de maio).</p>
 <h2>E as dívidas do DAS?</h2>
-<p>O perdão da parte do INSS do DAS vencida até 13 de outubro de 2026 (LC 238/2026) não muda o cálculo do Imposto de Renda: ele mexe só nas dívidas da empresa. Datas, condições e o que fica de fora estão no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<p>O perdão da parte do INSS do DAS vencida até 13 de outubro de 2026 (LC 238/2026) não muda o cálculo do Imposto de Renda: ele mexe só nas dívidas da empresa. Datas, condições e o que fica de fora estão no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2027</a>.</p>
 <h2>O que separar desde já</h2>
 <ol><li>Some a receita de 2026 por tipo (comércio/indústria e serviços), mês a mês, a partir dos seus <a href="https://projects-betanull.github.io/mei-em-dia/relatorio-mensal-de-receitas-brutas-mei/">relatórios mensais</a>.</li>
 <li>Junte os comprovantes das despesas do ano: são eles que provam o lucro.</li>
 <li>Calcule lucro, parcela isenta e parcela tributável com a fórmula acima.</li>
 <li>Some os outros rendimentos da pessoa física e confira os critérios de obrigatoriedade quando a Receita divulgar as regras de 2027.</li>
-<li>Para 2027, mantenha o <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a> em dia e o dinheiro da empresa <a href="https://projects-betanull.github.io/mei-em-dia/separar-dinheiro-pessoal-e-da-empresa-mei/">separado do pessoal</a>: a conta do ano seguinte fica pronta sozinha.</li></ol>
+<li>Para 2027, mantenha o <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/">controle financeiro</a> em dia e o dinheiro da empresa <a href="https://projects-betanull.github.io/mei-em-dia/controle-financeiro-mei/#retirada">separado do pessoal</a>: a conta do ano seguinte fica pronta sozinha.</li></ol>
 """))
 
 A.append(("tributacao-do-issqn-nfs-e-mei","Tributação do ISSQN na NFS-e do MEI: o que marcar e por que o campo vem travado",
 "Aviso \"não podem ser alteradas pois o tributo (ISSQN) será apurado pelo Simples Nacional\" é normal no MEI. Veja o que é \"exceto retenção\" e o que marcar.",
 """<h1>Tributação do ISSQN na NFS-e do MEI: o que marcar e por que o campo vem travado</h1>
 <p>Na etapa <strong>Valores</strong> do Emissor Nacional da NFS-e aparece o bloco <strong>"Tributação Municipal"</strong>, com a pergunta sobre a <strong>"Tributação do ISSQN sobre o serviço prestado"</strong>. Muitos MEIs travam aqui: o campo vem marcado, não deixa mudar e mostra um aviso dizendo que as informações <strong>"não podem ser alteradas"</strong>. Isso é normal. Este guia explica o que cada opção significa, por que o sistema decide sozinho para o MEI e o que fazer quando o cliente fala em ISS retido.</p>
-<h2>Resposta curta</h2>
-<p>Se você é MEI e prestou um serviço para um cliente no Brasil, a situação é <strong>"Operação tributável"</strong>. O ISS do MEI já está pago no <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS</a>, em valor fixo de <strong>R$ 5 por mês</strong> para quem presta serviço, por isso a nota não calcula ISS nenhum. Você não precisa preencher alíquota, base de cálculo nem valor do imposto.</p>
 <h2>O aviso "As informações de Tributação Municipal abaixo não podem ser alteradas"</h2>
 <p>Quando o emissor reconhece que o CNPJ é de um MEI, ele preenche o bloco de tributação municipal sozinho e mostra um aviso. Na versão atual, o texto é: <em>"As informações de tributação municipal abaixo, exceto retenção, não podem ser alteradas pois o tributo (ISSQN) será apurado pelo Simples Nacional. Para alguns serviços, dedução/redução pode ser alterada. Confira as regras do sistema."</em> Versões anteriores mostravam só a primeira frase, sem o "exceto retenção". A ideia é a mesma:</p>
 <ul><li>o ISS do MEI não é calculado nota a nota;</li>
@@ -790,7 +766,7 @@ A.append(("tributacao-do-issqn-nfs-e-mei","Tributação do ISSQN na NFS-e do MEI
 <tr><td>Não incidência</td><td>Atividade que não é serviço tributado pelo ISS</td><td>Não se aplica a quem emite nota de serviço do próprio CNPJ</td></tr></table>
 <p>Na prática, o MEI quase nunca escolhe: o emissor já deixa marcada a situação compatível com o regime do MEI. Se você tem uma situação especial (cliente no exterior, por exemplo) e o emissor não aceitar a opção, procure a prefeitura ou um contador antes de emitir.</p>
 <h2>"Há retenção do ISSQN pelo Tomador/Adquirente ou pelo Intermediário?"</h2>
-<p>Essa é outra pergunta da etapa Valores. <strong>Retenção</strong> é quando o cliente desconta o ISS do pagamento e recolhe o imposto no seu lugar. Para o MEI, isso não faz sentido: o ISS já está no DAS, em valor fixo, e o MEI não tem alíquota de ISS sobre a nota. Por isso, a resposta do MEI é que <strong>não há retenção</strong> (ISSQN não retido), e o sistema nacional não aceita nota de MEI com ISS retido.</p>
+<p>Essa é outra pergunta da etapa Valores. <strong>Retenção</strong> é quando o cliente desconta o ISS do pagamento e recolhe o imposto no seu lugar. Para o MEI, isso não faz sentido: o ISS já está no DAS, em valor fixo, e o MEI não tem alíquota de ISS sobre a nota. Por isso, a resposta do MEI é que <strong>não há retenção</strong> (ISSQN não retido), como prevê a Lei Complementar 123/2006: quando o ISS é pago em valor fixo mensal, não cabe retenção (art. 21, § 4º, IV).</p>
 <p>Se uma empresa cliente quiser reter ISS do seu pagamento por costume, explique que você é MEI e recolhe o ISS em valor fixo pelo DAS. Se o desconto já foi feito, peça a devolução ao cliente; se ele insistir, vale consultar a prefeitura do município dele.</p>
 <h2>Outros campos do bloco de tributação</h2>
 <ul><li><strong>Benefício municipal</strong> ("Este serviço prestado está amparado por algum benefício municipal?"): o normal para o MEI é não.</li>
@@ -814,8 +790,6 @@ A.append(("cancelar-nfs-e-mei-emissor-nacional","Como cancelar NFS-e do MEI no E
 "Para cancelar NFS-e do MEI: notas emitidas, 3 pontinhos, cancelar ou substituir. Veja o prazo da sua cidade e o que fazer com \"Solicitar Análise Fiscal\".",
 """<h1>Como cancelar NFS-e do MEI no Emissor Nacional (ou substituir a nota errada)</h1>
 <p>Errou o valor, o cliente ou a descrição da nota fiscal de serviço? No Emissor Nacional da NFS-e, que todo MEI usa para notas de serviço desde setembro de 2023, uma nota emitida não pode ser editada. Existem dois caminhos: <strong>cancelar</strong> a nota ou <strong>substituir</strong> por uma nova. Este guia mostra onde ficam as opções, qual escolher, o que significa a opção <strong>"Solicitar Análise Fiscal"</strong> e o que muda no seu controle de MEI depois.</p>
-<h2>Resposta curta</h2>
-<p>Entre no Emissor Nacional, abra a lista de <strong>notas emitidas</strong>, clique nos <strong>três pontinhos</strong> à direita da nota e escolha <strong>cancelar</strong> ou <strong>substituir</strong>. Se a nota ainda estiver dentro das regras do seu município, o cancelamento sai na hora, com motivo e justificativa. Se não estiver, o sistema troca o botão por <strong>"Solicitar Análise Fiscal"</strong>, e quem decide é a prefeitura.</p>
 <h2>Cancelar ou substituir: qual escolher</h2>
 <table><tr><th>Situação</th><th>O que fazer</th></tr>
 <tr><td>O serviço não foi prestado ou a venda foi desfeita</td><td><strong>Cancelar</strong></td></tr>
@@ -867,8 +841,6 @@ A.append(("codigo-de-tributacao-nacional-nfs-e-mei","Código de Tributação Nac
 "O Código de Tributação Nacional tem 6 dígitos: item e subitem da LC 116 mais o desdobro nacional. Veja como o MEI acha o seu e preenche o item da NBS.",
 """<h1>Código de Tributação Nacional na NFS-e do MEI: como achar o seu (e o item da NBS)</h1>
 <p>Na etapa <strong>Serviço</strong> do Emissor Nacional da NFS-e, o MEI precisa escolher o <strong>"Código de Tributação Nacional"</strong>. É o campo que mais trava quem emite a primeira nota: a lista é enorme, os nomes são técnicos e nenhum deles parece com o que você faz no dia a dia. Logo depois vem outro campo novo, o <strong>"Item da NBS correspondente ao serviço prestado"</strong>. Este guia mostra o que cada código significa, como achar o seu sem chutar e o que fazer quando a lista não aceita o código.</p>
-<h2>Resposta curta</h2>
-<p>O Código de Tributação Nacional tem <strong>6 dígitos</strong>: os 4 primeiros são o item e o subitem da lista de serviços da <strong>Lei Complementar 116/2003</strong> (a lei do ISS), e os 2 últimos são um desdobramento nacional criado para a NFS-e. Para achar o seu, parta da atividade do seu MEI, procure no campo por uma <strong>palavra-chave do serviço</strong> (não pelo código CNAE) e escolha a descrição que corresponde ao que você fez naquela nota. Depois, salve o serviço como favorito para não procurar de novo.</p>
 <h2>Como o código é montado</h2>
 <p>A LC 116 organiza os serviços em itens (por exemplo, o item 6 reúne serviços de cuidados pessoais, estética e atividades físicas) e subitens (6.01, 6.02...). Esses códigos têm 4 dígitos. O sistema nacional acrescentou mais 2, o <strong>desdobro</strong>, para separar serviços que estavam juntos no mesmo subitem. Por isso a dúvida "por que o código da NFS-e tem 6 dígitos se a LC 116 usa só 4?" é tão comum: o 01.07 da lei vira, por exemplo, <strong>01.07.01</strong> no emissor.</p>
 <p>Na nota, o código aparece com ou sem pontos, conforme a tela (010701 e 01.07.01 são o mesmo código).</p>
@@ -907,8 +879,6 @@ A.append(("nota-fiscal-mei-cliente-exterior","Nota fiscal MEI para cliente no ex
 "MEI com cliente de fora: tomador \"Exterior\", NIF, \"Há imunidade, exportação de serviço ou não incidência\", modo de prestação e valor em reais. E o limite?",
 """<h1>Nota fiscal MEI para cliente no exterior: como emitir a NFS-e de exportação de serviço</h1>
 <p>Cada vez mais MEIs prestam serviço para clientes de fora: tradução, design, programação, aulas on-line, edição de vídeo. Na hora da nota, o Emissor Nacional da NFS-e mostra campos que não aparecem na nota comum, como <strong>NIF</strong>, <strong>"Modo de Prestação"</strong> e <strong>"Vínculo entre as partes"</strong>. Este guia mostra como preencher cada etapa, o que acontece com o imposto e por que esse dinheiro conta, sim, para o limite do MEI.</p>
-<h2>Resposta curta</h2>
-<p>O MEI pode prestar serviço para cliente no exterior e deve emitir a NFS-e pelo Emissor Nacional, como em qualquer serviço. Na etapa do cliente, escolha que ele está localizado no <strong>"Exterior"</strong>; na etapa do serviço, responda <strong>"Sim"</strong> à pergunta <strong>"Há imunidade, exportação de serviço ou não incidência"</strong> e indique exportação, se o resultado do serviço acontece fora do Brasil. O valor da nota vai <strong>em reais</strong>. O DAS continua o mesmo, e a receita <strong>entra no limite anual do MEI</strong> (R$ 81 mil em 2026 e R$ 110 mil em 2027).</p>
 <h2>Antes de emitir: o que separar</h2>
 <ul><li>Nome completo ou razão social do cliente e endereço no exterior (cidade, código postal, estado ou província e país).</li>
 <li>O <strong>NIF</strong> do cliente, se ele tiver: é o número de identificação fiscal do país dele (o equivalente ao nosso CPF ou CNPJ).</li>
@@ -949,8 +919,6 @@ A.append(("emissao-simplificada-nfs-e-mei-servicos-favoritos","Emissão simplifi
 "A emissão simplificada é exclusiva do MEI e usa os \"Serviços Favoritos\". Veja como cadastrar o favorito, emitir a nota e quando usar a emissão completa.",
 """<h1>Emissão simplificada da NFS-e do MEI: como cadastrar "Serviços Favoritos" e emitir em 1 minuto</h1>
 <p>O Emissor Nacional da NFS-e tem duas formas de emitir nota: a <strong>emissão completa</strong>, com todas as etapas e campos, e a <strong>emissão simplificada</strong>, uma modalidade <strong>exclusiva do MEI</strong>. Na simplificada, você informa o cliente, escolhe um serviço já cadastrado e digita o valor. O segredo está no cadastro prévio, chamado <strong>"Serviços Favoritos"</strong>. Este guia mostra como preparar o emissor uma vez e emitir as próximas notas em cerca de um minuto, e em que casos a simplificada não serve.</p>
-<h2>Resposta curta</h2>
-<p>Antes da primeira emissão simplificada, confira as <strong>configurações</strong> (e-mail, telefone e valor aproximado dos tributos) e cadastre pelo menos um serviço em <strong>"Serviços Favoritos"</strong>, com município, apelido, Código de Tributação Nacional, item da NBS e descrição. Depois, na emissão simplificada, basta informar o cliente, escolher o favorito, digitar o valor e clicar em <strong>"Emitir NFS-e"</strong>. Para cliente no exterior ou situações tributárias especiais, use a emissão completa.</p>
 <h2>Emissão simplificada x emissão completa</h2>
 <table><tr><th></th><th>Emissão simplificada</th><th>Emissão completa</th></tr>
 <tr><td>Quem pode usar</td><td>Só MEI</td><td>Todos os emissores</td></tr>
@@ -1001,8 +969,6 @@ A.append(("alterar-atividade-mei-ocupacao-portal-do-empreendedor","Como alterar 
 "No Portal do Empreendedor: \"Já sou MEI\" > \"Atualização Cadastral\". Troque a ocupação principal ou inclua até 15 secundárias, grátis. Veja o efeito no DAS e na nota.",
 """<h1>Como alterar a atividade do MEI (ocupação principal e secundárias) no Portal do Empreendedor</h1>
 <p>Começou a fazer um serviço novo, passou a vender produtos além de prestar serviços ou abriu o MEI com a atividade errada? A atividade do MEI, chamada de <strong>ocupação</strong> no Portal do Empreendedor (e ligada a um código CNAE), pode ser trocada ou ampliada pela internet, de graça, em poucos minutos. Este guia mostra o caminho no portal, as regras de quantas ocupações você pode ter e o que muda no DAS e na nota fiscal depois da alteração.</p>
-<h2>Resposta curta</h2>
-<p>No Portal do Empreendedor, entre em <strong>"Já sou MEI"</strong>, abra a <strong>"Atualização Cadastral"</strong> do MEI e clique em <strong>"Solicitar"</strong>. Faça login com a conta gov.br (nível prata ou ouro), altere a <strong>ocupação principal</strong> ou inclua, altere ou remova até <strong>15 ocupações secundárias</strong>, aceite as declarações e confirme. A mudança é gratuita, vale na hora e gera um novo <strong>CCMEI</strong>. Só podem ser escolhidas ocupações permitidas ao MEI.</p>
 <h2>Ocupação principal e ocupações secundárias</h2>
 <ul><li><strong>Ocupação principal:</strong> é a atividade mais importante do seu negócio. Só existe uma.</li>
 <li><strong>Ocupações secundárias:</strong> são as outras atividades que você também exerce. Podem ser até 15.</li></ul>
@@ -1026,7 +992,7 @@ A.append(("alterar-atividade-mei-ocupacao-portal-do-empreendedor","Como alterar 
 <tr><td>Só comércio ou indústria (INSS + R$ 1 de ICMS)</td><td>R$ 82,05</td></tr>
 <tr><td>Só serviços (INSS + R$ 5 de ISS)</td><td>R$ 86,05</td></tr>
 <tr><td>Comércio e serviços (INSS + R$ 1 + R$ 5)</td><td>R$ 87,05</td></tr></table>
-<p>Ou seja: se você era só prestador de serviço e incluiu uma ocupação de comércio, o DAS sobe R$ 1. Se era só comércio e incluiu um serviço, sobe R$ 5. A mudança aparece nas guias seguintes; confira o valor ao gerar o próximo DAS. Em 2027, os valores mudam com o novo salário mínimo, como explica o guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2026 e 2027</a>.</p>
+<p>Ou seja: se você era só prestador de serviço e incluiu uma ocupação de comércio, o DAS sobe R$ 1. Se era só comércio e incluiu um serviço, sobe R$ 5. A mudança aparece nas guias seguintes; confira o valor ao gerar o próximo DAS. Em 2027, os valores passam a R$ 88,15, R$ 92,15 e R$ 93,15, como explica o guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI 2027</a>.</p>
 <h2>Prefeitura e licenças</h2>
 <p>Alterar a ocupação no portal não substitui as exigências do município. Dependendo da atividade e do endereço, a prefeitura pode pedir consulta prévia, alvará, licença sanitária ou outra providência. Isso vale principalmente para alimentos, beleza, saúde e atividades com atendimento ao público no endereço. Na dúvida, procure a sala do empreendedor ou o setor de licenciamento da sua cidade.</p>
 <h2>E a nota fiscal?</h2>
@@ -1044,8 +1010,6 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 "Baixa do MEI pelo Portal do Empreendedor: \"Já sou MEI\" > \"Baixa de MEI\" > \"Solicitar baixa\". É grátis, dívidas não impedem. Veja o DAS do mês e a DASN de extinção.",
 """<h1>Baixa do MEI: como encerrar o CNPJ no Portal do Empreendedor (e o que fazer depois)</h1>
 <p>Fim de ano é quando muita gente decide fechar o MEI: o negócio não andou, virou emprego com carteira ou o faturamento vai passar do limite. A baixa é feita pela internet, de graça, em poucos minutos. O que costuma dar problema é o que vem depois: o DAS do mês da baixa, a declaração de extinção e as dívidas que continuam existindo. Este guia mostra o caminho no Portal do Empreendedor e a lista do que fazer antes e depois de encerrar.</p>
-<h2>Resposta curta</h2>
-<p>No Portal do Empreendedor, entre em <strong>"Já sou MEI"</strong>, abra o serviço <strong>"Baixa de MEI"</strong> e clique em <strong>"Solicitar baixa"</strong>. Faça login com a conta gov.br, confira os dados, marque a declaração de baixa e confirme. A baixa é gratuita e vale na hora. <strong>Dívidas não impedem a baixa</strong>, mas passam a ser cobradas da pessoa física. Depois, pague o DAS até o mês da baixa e entregue a <strong>DASN-SIMEI de extinção</strong> no prazo.</p>
 <h2>Antes de dar baixa: a lista de conferência</h2>
 <ul><li><strong>Emita as últimas notas fiscais</strong> dos serviços e vendas já feitos. Depois da baixa, o CNPJ não emite mais nota.</li>
 <li><strong>Se tem empregado</strong>, faça o desligamento no eSocial antes de pedir a baixa.</li>
@@ -1066,7 +1030,7 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 <table><tr><th>Data da baixa</th><th>Últimas guias a pagar</th></tr>
 <tr><td>31 de março</td><td>DAS de março (vence em 20 de abril)</td></tr>
 <tr><td>1º de abril</td><td>DAS de março (vence em 20 de abril) e DAS de abril (vence em 20 de maio)</td></tr></table>
-<p>Em 2026, cada guia custa R$ 82,05 (comércio ou indústria), R$ 86,05 (serviços) ou R$ 87,05 (os dois). As guias continuam disponíveis no PGMEI depois da baixa, e as que estiverem em atraso podem ser parceladas. Valores e vencimentos estão no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI</a>.</p>
+<p>Em 2026, cada guia custa R$ 82,05 (comércio ou indústria), R$ 86,05 (serviços) ou R$ 87,05 (os dois). A partir da guia de janeiro de 2027, os valores são R$ 88,15, R$ 92,15 e R$ 93,15. As guias continuam disponíveis no PGMEI depois da baixa, e as que estiverem em atraso podem ser parceladas. Valores e vencimentos estão no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS MEI</a>.</p>
 <h2>A DASN-SIMEI de extinção</h2>
 <p>Quem dá baixa entrega uma declaração anual especial, a <strong>DASN-SIMEI de extinção</strong>, com o faturamento de 1º de janeiro até a data da baixa. O prazo depende do mês do encerramento:</p>
 <table><tr><th>Mês da baixa</th><th>Prazo da declaração de extinção</th></tr>
@@ -1075,7 +1039,7 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 <p>Exemplo: quem der baixa em dezembro de 2026 entrega a declaração de extinção até <strong>31 de janeiro de 2027</strong>. Atrasar gera multa de 2% ao mês sobre os tributos declarados, com mínimo de R$ 50. Se a declaração do ano anterior ainda não foi entregue, faça as duas. O passo a passo da declaração está no guia da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a>.</p>
 <h2>E as dívidas?</h2>
 <p>A baixa não depende de estar em dia. Pela Lei Complementar 123/2006, o MEI pode encerrar mesmo com DAS em atraso, mas os débitos não somem: o titular continua responsável por eles, que podem ser cobrados no CPF e ir para a dívida ativa.</p>
-<p>Há uma novidade importante: a <strong>LC 238/2026</strong> perdoa a parte do INSS do DAS vencida até 13 de outubro de 2026, de forma automática, a partir de 1º de janeiro de 2027. O ICMS e o ISS da guia não entram no perdão. A exigência de pagar em dia as guias do primeiro semestre de 2027 vale para quem continua MEI. Se você está pensando em fechar com dívida antiga, entenda as regras no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS e do perdão das dívidas</a> antes de decidir.</p>
+<p>Há uma novidade importante: a <strong>LC 238/2026</strong> perdoa a parte do INSS do DAS vencida até 13 de outubro de 2026, de forma automática, a partir de 1º de janeiro de 2027. O ICMS e o ISS da guia não entram no perdão. A exigência de pagar em dia as guias do primeiro semestre de 2027 vale só para quem continua MEI: segundo a <a href="https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei">PGFN</a>, quem deu baixa mantém o perdão sem essa condição. Se você está pensando em fechar com dívida antiga, entenda as regras no guia do <a href="https://projects-betanull.github.io/mei-em-dia/das-mei-valor-vencimento/">DAS e do perdão das dívidas</a> antes de decidir.</p>
 <h2>INSS depois da baixa</h2>
 <p>As contribuições pagas no DAS continuam valendo para a aposentadoria e outros benefícios. Quem para de contribuir mantém a qualidade de segurado por um período (em geral, 12 meses depois da última contribuição, podendo chegar a 24 meses para quem já tem mais de 120 contribuições). Quem continua trabalhando por conta própria, sem CNPJ, pode contribuir como contribuinte individual.</p>
 <h2>Prefeitura, estado e alvarás</h2>
@@ -1085,11 +1049,9 @@ A.append(("baixa-do-mei-como-encerrar-cnpj","Baixa do MEI: como encerrar o CNPJ 
 """))
 
 A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado do MEI no Portal do Empreendedor (e para que serve)",
-"CCMEI no Portal do Empreendedor: \"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\". É grátis, não vence e mostra ocupações e situação. Veja a diferença para o cartão CNPJ.",
+"CCMEI no Portal do Empreendedor: \"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\". É grátis e não vence. Veja a diferença para o cartão CNPJ.",
 """<h1>CCMEI: como emitir o certificado do MEI no Portal do Empreendedor (e para que serve)</h1>
 <p>O banco pediu o "certificado do MEI" para abrir a conta PJ, o fornecedor quer um documento que prove que você é MEI ou você acabou de mudar de atividade e precisa do comprovante novo. Em todos esses casos, o documento é o <strong>CCMEI</strong>, o Certificado da Condição de Microempreendedor Individual. Ele é emitido de graça, pela internet, quantas vezes você quiser. Este guia mostra onde emitir, o que o certificado traz e como ele se diferencia do cartão CNPJ.</p>
-<h2>Resposta curta</h2>
-<p>No Portal do Empreendedor, no gov.br, clique em <strong>"Já sou MEI"</strong> e depois em <strong>"Emissão de Comprovante (CCMEI)"</strong>. Entre com a conta gov.br, informe o CPF ou o CNPJ, clique em <strong>"Continuar"</strong> e baixe o PDF. O CCMEI é gratuito, <strong>não tem prazo de validade</strong> e mostra a situação do MEI no dia em que foi emitido. Por isso, quando alguém pedir, emita um novo.</p>
 <h2>Passo a passo para emitir o CCMEI</h2>
 <ol><li>Acesse o Portal do Empreendedor, no site gov.br.</li>
 <li>Clique em <strong>"Já sou MEI"</strong>.</li>
@@ -1130,15 +1092,13 @@ A.append(("ccmei-como-emitir-certificado-mei","CCMEI: como emitir o certificado 
 <li>Mande o PDF original, sem editar. Um arquivo alterado perde valor como comprovante.</li>
 <li>Guarde uma cópia junto com os comprovantes do DAS e as notas do mês: no fim do ano, isso facilita a declaração anual.</li></ul>
 <h2>Os dados do CCMEI estão errados</h2>
-<p>O certificado só mostra o que está no cadastro. Se o endereço, a ocupação ou a forma de atuação estão errados, corrija pela atualização cadastral do MEI no próprio Portal do Empreendedor e emita o CCMEI de novo. Se a situação aparece diferente de ativa, verifique pendências: DAS em atraso não impede a emissão, mas a falta da <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a> por vários anos pode levar ao cancelamento do CNPJ.</p>
+<p>O certificado só mostra o que está no cadastro. Se o endereço, a ocupação ou a forma de atuação estão errados, corrija pela atualização cadastral do MEI no próprio Portal do Empreendedor e emita o CCMEI de novo. Se a situação aparece diferente de ativa, verifique pendências: DAS em atraso não impede a emissão, mas o CNPJ pode ser cancelado se o MEI passar 12 meses seguidos sem pagar o DAS e sem entregar a <a href="https://projects-betanull.github.io/mei-em-dia/dasn-simei-declaracao-anual-mei/">DASN-SIMEI</a>.</p>
 """))
 
 A.append(("parcelamento-das-mei-como-parcelar","Parcelamento do DAS MEI: como parcelar guias atrasadas (e quando esperar o perdão)",
-"Como parcelar o DAS atrasado do MEI: em até 60 vezes, parcela mínima de R$ 50, pedido no Portal do Simples Nacional ou no e-CAC. Veja quando vale esperar o perdão da LC 238/2026.",
+"Parcele o DAS atrasado do MEI em até 60 vezes, com parcela mínima de R$ 50. Veja onde pedir e quando vale esperar o perdão da LC 238/2026.",
 """<h1>Parcelamento do DAS MEI: como parcelar guias atrasadas (e quando esperar o perdão)</h1>
 <p>Ficou com alguns meses de DAS sem pagar e o valor acumulado assustou? O MEI pode juntar as guias atrasadas e dividir tudo em parcelas mensais, sem contador e sem custo para pedir. Mas, no fim de 2026, há um detalhe que muda a conta: parte dessas dívidas vai ser perdoada pela LC 238/2026 a partir de 1º de janeiro de 2027. Este guia mostra as regras do parcelamento, o passo a passo e como decidir entre parcelar agora ou esperar.</p>
-<h2>Resposta curta</h2>
-<p>O parcelamento do MEI é pedido no <strong>Portal do Simples Nacional</strong>, em "MEI – Serviços", ou no <strong>e-CAC</strong>, com conta gov.br prata ou ouro. A dívida pode ser dividida em <strong>até 60 parcelas</strong>, com <strong>parcela mínima de R$ 50</strong>. O pedido só vale depois que você <strong>paga a primeira parcela</strong> até o vencimento. Antes de pedir, entregue as DASN-SIMEI em atraso. E se as suas guias atrasadas venceram <strong>até 13 de outubro de 2026</strong>, a parte do INSS delas entra no perdão: vale a pena esperar janeiro antes de parcelar.</p>
 <h2>As regras do parcelamento do MEI</h2>
 <table><tr><th>Regra</th><th>Como funciona</th></tr>
 <tr><td>Número de parcelas</td><td>Até 60. Também dá para escolher menos parcelas.</td></tr>
@@ -1164,7 +1124,7 @@ A.append(("parcelamento-das-mei-como-parcelar","Parcelamento do DAS MEI: como pa
 <p>Na prática, o INSS é a maior parte de cada guia: R$ 81,05 dos R$ 82,05 a R$ 87,05 do DAS de 2026. Por isso, a decisão depende de quando as suas guias venceram:</p>
 <ul><li><strong>Só guias vencidas até 13/10/2026:</strong> a maior parte do valor deve sumir em janeiro. Parcelar agora pode significar pagar uma conta que seria perdoada. Faz mais sentido esperar a atualização dos sistemas e parcelar só o que sobrar, que é a parte de ICMS e ISS.</li>
 <li><strong>Guias vencidas depois de 13/10/2026</strong> (o DAS de setembro, que venceu em 20 de outubro, em diante): essas não entram no perdão. Pague logo, à vista se puder, ou parcele.</li>
-<li><strong>Já tem um parcelamento em andamento:</strong> a lei alcança também os débitos que estão parcelados. Não pare de pagar as parcelas esperando o perdão: com 3 parcelas em aberto o parcelamento é cancelado, e a regra é seguir pagando até a Receita atualizar os valores.</li></ul>
+<li><strong>Já tem um parcelamento em andamento:</strong> segundo a <a href="https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei">PGFN</a>, o acordo que só tem INSS do MEI é cancelado automaticamente em 1º de janeiro de 2027. O acordo que mistura INSS com outros débitos é revisto, sem você pedir. Até lá a cobrança continua: siga pagando e confira o saldo em janeiro.</li></ul>
 <p>Há ainda uma condição que vale para todo mundo: para manter o perdão, quem continua MEI precisa pagar em dia o DAS das competências de janeiro a junho de 2027. Este é o pior momento para acumular uma guia nova em atraso.</p>
 <h2>E se a dívida já estiver na Dívida Ativa?</h2>
 <p>Guias atrasadas há mais tempo podem ter sido enviadas para cobrança. Nesse caso, o parcelamento do Simples Nacional não as alcança, e o PGMEI deixa de gerar a guia. A parte do INSS fica com a PGFN e é negociada no portal <strong>Regularize</strong>, nas opções de consultar e negociar a dívida inscrita. A PGFN costuma abrir editais de negociação com condições próprias para o MEI; confira no Regularize o que está aberto. A parte de ICMS e ISS inscrita fica com o estado ou o município, cada um com regras próprias.</p>
@@ -1193,35 +1153,33 @@ A.append(("parcelamento-das-mei-como-parcelar","Parcelamento do DAS MEI: como pa
 # ---------------------------------------------------------------------------
 GRUPOS=[("obr","Impostos, prazos e obrigações do MEI","mei"),("nf","Nota fiscal","mei"),("ctrl","Organização financeira do MEI","mei"),("fin","Finanças pessoais","financas")]
 META={
-"parcelamento-das-mei-como-parcelar":dict(grupo="obr",pub="2026-12-22",mod="2026-12-22",gratis=True,tit="Parcelamento do DAS MEI: como parcelar e quando esperar",
+"parcelamento-das-mei-como-parcelar":dict(grupo="obr",pub="2026-12-22",mod="2026-12-28",gratis=True,tit="Parcelamento do DAS MEI: como parcelar e quando esperar",
  resumo=["Até <strong>60 parcelas</strong>, mínima de <strong>R$ 50</strong>, pedido no Portal do Simples Nacional (\"Pedido de Parcelamento\") ou no e-CAC.",
   "O pedido só vale depois do pagamento da <strong>1ª parcela</strong>. Três parcelas em aberto cancelam o parcelamento.",
   "Guias vencidas até <strong>13/10/2026</strong> têm a parte do INSS perdoada a partir de janeiro de 2027: vale esperar antes de parcelar."],
- faq=[("Em quantas vezes posso parcelar o DAS do MEI?","Em até 60 parcelas mensais, com parcela mínima de R$ 50. Também é possível escolher menos parcelas."),
+ faq=[
   ("Preciso entregar a DASN-SIMEI antes de parcelar?","Sim. O sistema só consolida débitos de anos com a declaração anual entregue. Entregue as DASN-SIMEI em atraso primeiro."),
   ("Vale parcelar dívidas que entram no perdão da LC 238/2026?","A parte do INSS das guias vencidas até 13/10/2026 deve ser cancelada a partir de 1º/01/2027, e o que já foi pago não volta. Quem só tem essas guias pode esperar a atualização e parcelar o que sobrar. Quem já tem parcelamento deve continuar pagando.")],
  rel=["das-mei-valor-vencimento","dasn-simei-declaracao-anual-mei","baixa-do-mei-como-encerrar-cnpj"]),
-"ccmei-como-emitir-certificado-mei":dict(grupo="obr",pub="2026-12-18",mod="2026-12-18",tit="CCMEI: como emitir o certificado do MEI (grátis)",
+"ccmei-como-emitir-certificado-mei":dict(grupo="obr",pub="2026-12-18",mod="2026-12-28",tit="CCMEI: como emitir o certificado do MEI (grátis)",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Emissão de Comprovante (CCMEI)\"</strong>, com a conta gov.br. Informe CPF ou CNPJ e baixe o PDF.",
   "O CCMEI é gratuito e <strong>não vence</strong>: mostra o cadastro no dia da emissão. Emita um novo sempre que pedirem.",
   "É diferente do <strong>cartão CNPJ</strong>, emitido no site da Receita. O CCMEI comprova a condição de MEI e a dispensa de alvará de baixo risco."],
  faq=[("O CCMEI tem validade?","Não há prazo de validade em lei. O certificado mostra a situação do MEI na data de emissão; bancos e empresas costumam pedir um emitido recentemente por política própria."),
-  ("Quanto custa emitir o CCMEI?","Nada. A emissão pelo Portal do Empreendedor é gratuita e pode ser repetida quantas vezes for preciso."),
   ("Qual a diferença entre CCMEI e cartão CNPJ?","O CCMEI, emitido no Portal do Empreendedor, comprova a condição de MEI, as ocupações e a dispensa de alvará. O cartão CNPJ, emitido no site da Receita Federal, é o comprovante de inscrição e situação cadastral do CNPJ.")],
  rel=["alterar-atividade-mei-ocupacao-portal-do-empreendedor","baixa-do-mei-como-encerrar-cnpj","dasn-simei-declaracao-anual-mei"]),
-"baixa-do-mei-como-encerrar-cnpj":dict(grupo="obr",pub="2026-12-15",mod="2026-12-15",gratis=True,tit="Baixa do MEI: como encerrar o CNPJ e o que fazer depois",
+"baixa-do-mei-como-encerrar-cnpj":dict(grupo="obr",pub="2026-12-15",mod="2026-12-28",gratis=True,tit="Baixa do MEI: como encerrar o CNPJ e o que fazer depois",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Baixa de MEI\" > \"Solicitar baixa\"</strong>. É grátis e vale na hora; dívidas não impedem.",
   "O DAS do mês da baixa é devido <strong>inteiro</strong>. Baixa no fim do mês evita uma guia a mais.",
   "DASN-SIMEI de extinção: baixa de janeiro a abril, até 30/06; de maio a dezembro, até o <strong>último dia do mês seguinte</strong> (baixa em dez/2026: até 31/01/2027)."],
  faq=[("Posso dar baixa no MEI com dívidas?","Pode. A baixa não depende de estar em dia, mas os débitos continuam existindo e podem ser cobrados do titular, no CPF."),
-  ("Qual o prazo da DASN-SIMEI de extinção?","Se a baixa for de janeiro a abril, até 30 de junho do mesmo ano. Se for de maio a dezembro, até o último dia do mês seguinte ao da baixa."),
   ("Preciso pagar o DAS do mês em que dei baixa?","Sim. O DAS do MEI não é proporcional: o mês da baixa é cobrado inteiro, com vencimento no dia 20 do mês seguinte.")],
  rel=["dasn-simei-declaracao-anual-mei","parcelamento-das-mei-como-parcelar","ccmei-como-emitir-certificado-mei"]),
-"alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-11",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
+"alterar-atividade-mei-ocupacao-portal-do-empreendedor":dict(grupo="obr",sim=True,pub="2026-12-11",mod="2026-12-28",gratis=True,tit="Alterar atividade do MEI no Portal do Empreendedor",
  resumo=["Caminho: <strong>\"Já sou MEI\" > \"Atualização Cadastral de MEI\" > \"Solicitar\"</strong>, com login gov.br prata ou ouro. É grátis e vale na hora.",
   "O MEI tem <strong>1 ocupação principal</strong> e até <strong>15 secundárias</strong>, todas da lista de ocupações permitidas.",
   "Incluir comércio num MEI só de serviços soma R$ 1 ao DAS; incluir serviço num MEI só de comércio soma R$ 5. Emita o novo CCMEI no fim."],
- faq=[("Quantas atividades o MEI pode ter?","Uma ocupação principal e até 15 ocupações secundárias, todas escolhidas da lista de ocupações permitidas ao MEI."),
+ faq=[
   ("Alterar a atividade do MEI custa alguma coisa?","Não. A atualização cadastral pelo Portal do Empreendedor é gratuita e feita pelo próprio MEI, com a conta gov.br."),
   ("Mudar a atividade muda o valor do DAS?","Pode mudar. O DAS soma R$ 1 de ICMS para comércio ou indústria e R$ 5 de ISS para serviços. Quem passa a ter as duas atividades paga os dois valores.")],
  rel=["das-mei-valor-vencimento","codigo-de-tributacao-nacional-nfs-e-mei","baixa-do-mei-como-encerrar-cnpj"]),
@@ -1229,7 +1187,7 @@ META={
  resumo=["A <strong>emissão simplificada</strong> é exclusiva do MEI: você informa o cliente, escolhe um serviço cadastrado e digita o valor.",
   "Antes, cadastre o serviço em <strong>\"Serviços Favoritos\"</strong> (estrela no menu): município, apelido, Código de Tributação Nacional, item da NBS e descrição.",
   "Para cliente no exterior ou situação tributária especial, use a <strong>emissão completa</strong>."],
- faq=[("Quem pode usar a emissão simplificada da NFS-e?","Só o MEI. Os demais emissores usam a emissão completa do Emissor Nacional."),
+ faq=[
   ("Por que não aparece nenhum serviço na emissão simplificada?","Porque a emissão simplificada usa os \"Serviços Favoritos\". Cadastre pelo menos um serviço em \"+ Novo Serviço Favorito\", com o Código de Tributação Nacional e a descrição, e ele passa a aparecer na lista."),
   ("Dá para emitir nota para cliente no exterior pela emissão simplificada?","Não. A exportação de serviço exige a emissão completa, com o tomador no exterior e os campos de comércio exterior.")],
  rel=["codigo-de-tributacao-nacional-nfs-e-mei","nota-fiscal-mei","valor-aproximado-dos-tributos-nfs-e-mei"]),
@@ -1238,8 +1196,7 @@ META={
   "Na etapa Serviço, responda \"Sim\" em <strong>\"Há imunidade, exportação de serviço ou não incidência\"</strong> e preencha o bloco de comércio exterior (serviço a distância: <strong>Transfronteiriço</strong>).",
   "O valor vai em reais, o DAS não muda e a receita <strong>conta para o limite do MEI</strong>: não há limite extra de exportação."],
  faq=[("MEI pode emitir nota fiscal para cliente no exterior?","Pode. A NFS-e é emitida pelo Emissor Nacional, com o tomador localizado no \"Exterior\", o NIF do cliente (se houver) e as informações de comércio exterior. O valor da nota é informado em reais."),
-  ("O faturamento do exterior conta para o limite do MEI?","Sim. Segundo a Receita Federal, o limite do MEI é um só, somando mercado interno e externo. O limite adicional de exportação vale para ME e EPP do Simples, não para o MEI."),
-  ("O MEI paga mais imposto ao exportar serviço?","Não. O MEI paga o valor fixo mensal do DAS, que não depende do faturamento nem de onde está o cliente.")],
+  ("O faturamento do exterior conta para o limite do MEI?","Sim. Segundo a Receita Federal, o limite do MEI é um só, somando mercado interno e externo. O limite adicional de exportação vale para ME e EPP do Simples, não para o MEI."),],
  rel=["limite-mei-2027","codigo-de-tributacao-nacional-nfs-e-mei","nota-fiscal-mei"]),
 "codigo-de-tributacao-nacional-nfs-e-mei":dict(grupo="nf",pub="2026-12-01",mod="2026-12-01",gratis=True,tit="Código de Tributação Nacional MEI: como achar na NFS-e",
  resumo=["O <strong>Código de Tributação Nacional</strong> tem 6 dígitos: item e subitem da LC 116 mais o desdobro nacional (ex.: 01.07.01, suporte técnico em informática).",
@@ -1257,43 +1214,38 @@ META={
   ("Por que não aparece a opção de cancelar a NFS-e?","Quando a nota não cumpre as condições de cancelamento automático do município, o emissor troca a opção por \"Solicitar Análise Fiscal\". Também não dá para cancelar se o cliente já confirmou a nota, se há análise pendente ou se a prefeitura bloqueou a nota."),
   ("Cancelar NFS-e muda o DAS do MEI?","Não. O MEI paga valor fixo no DAS, sem ISS calculado por nota. O que muda é o controle: a nota cancelada sai do faturamento do mês, do relatório mensal e da conta do limite anual.")],
  rel=["nota-fiscal-mei","tributacao-do-issqn-nfs-e-mei","relatorio-mensal-de-receitas-brutas-mei"]),
-"tributacao-do-issqn-nfs-e-mei":dict(grupo="nf",pub="2026-11-24",mod="2026-12-11",gratis=True,tit="Tributação do ISSQN MEI na NFS-e: o que marcar",
+"tributacao-do-issqn-nfs-e-mei":dict(grupo="nf",pub="2026-11-24",mod="2026-12-28",gratis=True,tit="Tributação do ISSQN MEI na NFS-e: o que marcar",
  resumo=["MEI que presta serviço no Brasil fica em <strong>\"Operação tributável\"</strong>; o emissor costuma preencher e travar esse bloco sozinho.",
   "O aviso de que as informações de Tributação Municipal <strong>não podem ser alteradas</strong> é normal: o ISS do MEI é pago no DAS, em valor fixo de R$ 5 por mês.",
   "Na pergunta de retenção, o MEI fica <strong>sem retenção</strong> do ISSQN."],
  faq=[("Por que a tributação municipal da NFS-e do MEI não pode ser alterada?","Porque o ISS do MEI não é calculado em cada nota. Ele é pago no DAS mensal, em valor fixo, pelo Simples Nacional. Por isso o Emissor Nacional preenche e trava o bloco de tributação municipal."),
-  ("Qual a tributação do ISSQN do MEI na nota fiscal de serviço?","Para serviço prestado no Brasil, \"Operação tributável\". As outras opções (imunidade, exportação de serviço e não incidência) são para casos especiais."),
   ("O cliente pode reter ISS da nota do MEI?","Não. O MEI recolhe o ISS em valor fixo no DAS e a NFS-e de MEI sai sem retenção do ISSQN. Se um cliente descontar o ISS por engano, peça a devolução.")],
  rel=["valor-aproximado-dos-tributos-nfs-e-mei","nota-fiscal-mei","cancelar-nfs-e-mei-emissor-nacional"]),
 "imposto-de-renda-mei-parcela-isenta-2027":dict(grupo="obr",pub="2026-11-17",mod="2026-11-17",gratis=True,tit="Parcela isenta do MEI no IR 2027: como calcular",
  resumo=["A parcela isenta é um percentual da receita bruta do ano: <strong>8%</strong> no comércio e na indústria, <strong>16%</strong> no transporte de passageiros e <strong>32%</strong> nos serviços.",
   "Parcela tributável = lucro (receita − despesas comprovadas) − parcela isenta. Se o lucro for menor, ele é todo isento.",
   "Com a Lei 15.270/2025, quem tem até <strong>R$ 60 mil</strong> de rendimentos tributáveis em 2026 não paga IR, mas pode ser obrigado a declarar."],
- faq=[("Quanto do lucro do MEI é isento de Imposto de Renda?","Sem contabilidade completa, é isento o valor de 8% da receita bruta anual no comércio e na indústria, 16% no transporte de passageiros e 32% nos serviços, limitado ao lucro. O que passar disso é rendimento tributável."),
-  ("Como calcular a parte tributável do MEI?","Lucro apurado (receita bruta menos despesas comprovadas) menos a parcela isenta. Exemplo: serviços com R$ 60 mil de receita e R$ 12 mil de despesas têm R$ 48 mil de lucro, R$ 19.200 isentos e R$ 28.800 tributáveis."),
+ faq=[
   ("O MEI precisa declarar Imposto de Renda em 2027?","Só se cumprir algum critério de obrigatoriedade, que a Receita divulga no começo de 2027. Na declaração de 2026, o principal era ter mais de R$ 35.584 de rendimentos tributáveis, contando a parcela tributável do MEI e outras rendas."),
   ("A isenção de até R$ 5 mil vale para o MEI?","Vale para a pessoa física. Na declaração de 2027, rendimentos tributáveis de até R$ 60 mil no ano, incluindo a parte tributável do lucro do MEI, ficam com imposto zero, e há desconto parcial até R$ 88.200."),
   ("A DASN-SIMEI substitui a declaração do Imposto de Renda?","Não. A DASN-SIMEI é a declaração anual da empresa e informa o faturamento. O IRPF é a declaração da pessoa física, com regras e prazo próprios.")],
- rel=["dasn-simei-declaracao-anual-mei","separar-dinheiro-pessoal-e-da-empresa-mei","das-mei-valor-vencimento"]),
+ rel=["dasn-simei-declaracao-anual-mei","controle-financeiro-mei","das-mei-valor-vencimento"]),
 "valor-aproximado-dos-tributos-nfs-e-mei":dict(grupo="nf",pub="2026-11-12",mod="2026-11-27",tit="Valor aproximado dos tributos MEI: o que colocar na NFS-e",
  resumo=["O MEI marca <strong>\"Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014)\"</strong>.",
   "O artigo 8º do Decreto 8.264/2014 torna essa informação <strong>facultativa para o MEI</strong>, que paga os impostos em valor fixo no DAS.",
   "A opção pode ficar salva nas configurações do Emissor Nacional (ícone de engrenagem)."],
  faq=[("Qual a diferença entre preencher os valores monetários, configurar os percentuais e não informar?","Na primeira, você digita em reais a estimativa de tributos de cada NFS-e. Na segunda, cadastra percentuais e o emissor calcula a estimativa sozinho. Na terceira, \"Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014)\", a nota sai sem a estimativa, que é o indicado para o MEI."),
-  ("O que o MEI coloca em valor aproximado dos tributos na nota fiscal?","A opção \"Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014)\". O artigo 8º desse decreto torna a informação facultativa para o MEI."),
-  ("O MEI é obrigado a informar os tributos na NFS-e?","Não. A Lei 12.741/2012 exige a informação nas vendas ao consumidor, mas o Decreto 8.264/2014 tornou a regra facultativa para o MEI."),
   ("O MEI deve marcar \"Informar alíquota do Simples Nacional\"?","Não precisa. Essa opção é a regra facilitada do artigo 9º do Decreto 8.264/2014 para microempresas e empresas de pequeno porte do Simples, que têm alíquota. O MEI paga valor fixo no DAS e pode simplesmente não informar, pelo artigo 8º."),
   ("Informei um valor de tributos por engano. Vou pagar mais imposto?","Não. O campo é só informativo para o cliente. O imposto do MEI é o valor fixo mensal do DAS, que não muda com o que aparece nesse campo.")],
  rel=["tributacao-do-issqn-nfs-e-mei","nota-fiscal-mei","mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal"]),
-"mei-2027-o-que-muda":dict(grupo="obr",sim=True,pub="2026-11-12",mod="2026-12-23",gratis=True,tit="Tabela MEI 2027: tudo o que muda e o calendário do ano",
+"mei-2027-o-que-muda":dict(grupo="obr",sim=True,pub="2026-11-12",mod="2026-12-28",gratis=True,tit="Tabela MEI 2027: tudo o que muda e o calendário do ano",
  resumo=["Limite sobe para <strong>R$ 110 mil</strong> e o MEI pode ter <strong>até 2 empregados</strong> (LC 238/2026).",
-  "O DAS muda com o novo salário mínimo. A parcela de R$ 1 de CBS e IBS também está prevista, mas a cobrança desses tributos foi adiada para <strong>1º de março</strong>.",
+  "O DAS passa a <strong>R$ 88,15, R$ 92,15 ou R$ 93,15</strong>, conforme a atividade. A parcela de R$ 1 de CBS e IBS também está prevista, mas a cobrança desses tributos foi adiada para <strong>1º de março</strong>.",
   "Nas vendas a pessoa física, a DASN-SIMEI poderá servir de documento fiscal. Dívidas do INSS do DAS vencidas até 13/10/2026 são perdoadas."],
  faq=[("Quando começam a valer as mudanças do MEI em 2027?","Em 1º de janeiro de 2027: limite de R$ 110 mil, até 2 empregados e perdão das dívidas do INSS do DAS. A cobrança da CBS e do IBS, da Reforma Tributária, foi adiada para 1º de março. O DAS com o novo salário mínimo começa na guia de janeiro, que vence em 22 de fevereiro."),
-  ("O que o MEI deve fazer ainda em 2026?","Conferir o faturamento do ano contra o limite de R$ 81 mil, não contratar o segundo empregado antes de janeiro, consultar as dívidas que entram no perdão e testar o acesso gov.br ao Emissor Nacional da NFS-e."),
   ("O MEI vai acabar com a Reforma Tributária?","Não. O MEI continua existindo e pagando os impostos em valor fixo no DAS, que passa a incluir uma parcela de CBS e IBS.")],
  rel=["limite-mei-2027","das-mei-valor-vencimento","imposto-de-renda-mei-parcela-isenta-2027"]),
-"mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal":dict(grupo="nf",pub="2026-11-10",mod="2026-12-23",tit="Reforma tributária adiada para março: o que muda no MEI",gratis=True,
+"mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal":dict(grupo="nf",pub="2026-11-10",mod="2026-12-28",tit="Reforma tributária adiada para março: o que muda no MEI",gratis=True,
  resumo=["A cobrança da CBS e do IBS foi adiada de 1º/1 para <strong>1º/3/2027</strong>. A decisão do STF já vale, mas o plenário ainda vai julgá-la.",
   "Para o MEI, a parcela prevista é de <strong>R$ 1 por mês</strong> no DAS. Falta orientação oficial sobre as guias de janeiro e fevereiro. O DAS continua sendo pago normalmente.",
   "A Resolução CGSN 190/2026 passa a exigir documento fiscal em toda venda, mas a <strong>DASN-SIMEI poderá servir de documento fiscal</strong> nas vendas a pessoa física (Resolução CGSN 195/2026).",
@@ -1302,17 +1254,17 @@ META={
   ("O limite de R$ 110 mil do MEI também foi adiado?","Não. O novo limite e a possibilidade de ter até 2 empregados vêm da Lei Complementar 238/2026, que não faz parte do acordo sobre a Reforma. A previsão continua sendo 1º de janeiro de 2027."),
   ("O MEI vai ter que emitir nota fiscal para pessoa física em 2027?","A Resolução CGSN 190/2026 retirou a dispensa a partir de 2027, mas a Resolução CGSN 195/2026 e o Decreto 13.140/2026 permitem usar a DASN-SIMEI como documento fiscal nas vendas a consumidor final pessoa física sem CNPJ. Se o cliente pedir a nota, ela deve ser emitida."),
   ("O MEI precisa destacar IBS e CBS na nota fiscal?","Não. A Resolução CGSN 190/2026 mantém o MEI dispensado de destacar IBS e CBS nos documentos fiscais, porque esses tributos são pagos em valor fixo dentro do DAS."),
-  ("O DAS do MEI vai aumentar em 2027?","Sim, principalmente por causa do novo salário mínimo, que define a parte do INSS. Além disso, a regulamentação prevê uma parcela fixa de R$ 1 de CBS e IBS, cuja cobrança geral foi adiada para março. O valor exato aparece no Portal do Empreendedor depois do decreto do salário mínimo.")],
- rel=["nota-fiscal-mei","das-mei-valor-vencimento","nfs-e-nacional-simples-nacional-novembro-2026-mei"]),
+  ("O DAS do MEI vai aumentar em 2027?","Sim, principalmente por causa do novo salário mínimo, que define a parte do INSS. Além disso, a regulamentação prevê uma parcela fixa de R$ 1 de CBS e IBS, cuja cobrança geral foi adiada para março. Sem essa parcela, o DAS de 2027 é de R$ 88,15, R$ 92,15 ou R$ 93,15, conforme a atividade.")],
+ rel=["nota-fiscal-mei","das-mei-valor-vencimento","mei-2027-o-que-muda"]),
 "limite-mei-2027":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-11-08",tit="Limite do MEI 2027: R$ 110 mil (e R$ 81 mil em 2026)",gratis=True,
  resumo=["Em 2026 o limite continua em <strong>R$ 81 mil</strong>. Pela LC 238/2026, sobe para <strong>R$ 110 mil em 2027</strong> e <strong>R$ 140 mil em 2028</strong>.",
   "Não existe limite mensal. Quem abre o MEI em 2027 tem R$ 9.166,67 por mês de atividade.",
   "Passou até 20% (R$ 132 mil em 2027): DAS complementar e vira ME em janeiro. Acima disso, o desenquadramento volta a janeiro."],
- faq=[("O limite de R$ 110 mil já vale em 2026?","Não. Até 31 de dezembro de 2026 o limite é de R$ 81 mil. O novo teto vale para o faturamento a partir de 1º de janeiro de 2027."),
+ faq=[
   ("Quanto o MEI pode faturar por mês em 2027?","Não existe limite mensal, só o anual de R$ 110 mil. A média é de R$ 9.166,67 por mês, mas você pode faturar mais em um mês e menos em outro."),
   ("Vendas sem nota fiscal contam para o limite?","Sim. O limite considera o faturamento bruto: tudo o que você recebeu com vendas e serviços, com ou sem nota fiscal.")],
  rel=["mei-2027-o-que-muda","mei-pode-ter-funcionario","das-mei-valor-vencimento"]),
-"relatorio-mensal-de-receitas-brutas-mei":dict(grupo="obr",pub="2026-10-30",mod="2026-11-17",tit="Relatório mensal do MEI: o que é e como preencher",gratis=True,
+"relatorio-mensal-de-receitas-brutas-mei":dict(grupo="obr",pub="2026-10-30",mod="2026-12-28",tit="Relatório mensal do MEI: o que é e como preencher",gratis=True,
  resumo=["É obrigatório para todo MEI, mas <strong>não é enviado ao governo</strong>: você preenche, assina e guarda.",
   "Prazo: até o <strong>dia 20 do mês seguinte</strong>.",
   "Guarde os relatórios e as notas fiscais por <strong>5 anos</strong>."],
@@ -1320,13 +1272,12 @@ META={
   ("E se eu não faturei nada no mês?","O mais seguro é preencher o relatório com os valores zerados e guardá-lo, para manter a sequência de meses documentada."),
   ("O relatório mensal ajuda na declaração anual?","Sim. A soma dos 12 relatórios dá o faturamento do ano, separado em comércio, indústria e serviços, que é exatamente o que a DASN-SIMEI pede.")],
  rel=["planilha-relatorio-mensal-mei-gratis","dasn-simei-declaracao-anual-mei","limite-mei-2027"]),
-"das-mei-valor-vencimento":dict(grupo="obr",pub="2026-10-30",mod="2026-12-23",tit="DAS MEI 2026 e 2027: valor, vencimento e atraso",gratis=True,
- resumo=["Em 2026: <strong>R$ 82,05</strong> (comércio/indústria), <strong>R$ 86,05</strong> (serviços) ou <strong>R$ 87,05</strong> (os dois). Vence no <strong>dia 20</strong>.",
-  "Em 2027 o valor sobe com o novo salário mínimo (previsão de R$ 88,05 a R$ 93,05), mais uma parcela fixa de R$ 1 de CBS e IBS prevista pela Reforma, cuja cobrança geral foi adiada para março.",
+"das-mei-valor-vencimento":dict(grupo="obr",pub="2026-10-30",mod="2026-12-28",tit="DAS MEI 2027: valor oficial, vencimentos e atraso",gratis=True,
+ resumo=["Em 2027: <strong>R$ 88,15</strong> (comércio ou indústria), <strong>R$ 92,15</strong> (serviços) ou <strong>R$ 93,15</strong> (os dois), a partir da guia que vence em 22 de fevereiro.",
+  "Em 2026: R$ 82,05, R$ 86,05 ou R$ 87,05. A guia de dezembro, que vence em 20 de janeiro, ainda usa esses valores.",
   "A parte do INSS das dívidas vencidas até 13/10/2026 será perdoada automaticamente em 2027, se você pagar em dia as guias das competências de janeiro a junho de 2027."],
  faq=[("Preciso pagar o DAS se não faturei nada?","Sim. O DAS é um valor fixo mensal e é devido mesmo nos meses sem faturamento."),
-  ("Preciso pedir o perdão das dívidas do DAS?","Não. Segundo a PGFN e a Receita Federal, o cancelamento da parte do INSS vencida até 13/10/2026 é automático a partir de 1º de janeiro de 2027. Para manter o perdão, pague em dia o DAS das competências de janeiro a junho de 2027 (guias que vencem de fevereiro a julho)."),
-  ("Quando sai o valor oficial do DAS 2027?","Depois que o governo publicar o decreto do salário mínimo de 2027, o que costuma acontecer no fim de dezembro. O valor novo vale a partir da guia de janeiro, paga em fevereiro.")],
+  ("O DAS que vence em janeiro de 2027 já tem o valor novo?","Não. A guia que vence em 20 de janeiro é a de dezembro de 2026 e usa os valores de 2026. O valor novo começa na guia de janeiro, que vence em 22 de fevereiro.")],
  rel=["parcelamento-das-mei-como-parcelar","mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal","dasn-simei-declaracao-anual-mei"]),
 "dasn-simei-declaracao-anual-mei":dict(grupo="obr",pub="2026-10-30",mod="2026-11-17",tit="DASN-SIMEI 2027: prazo e passo a passo da declaração",gratis=True,
  resumo=["A declaração do ano de 2026 vai até <strong>31 de maio de 2027</strong> e já pode ser enviada em janeiro.",
@@ -1334,25 +1285,24 @@ META={
   "Atraso gera multa de 2% ao mês sobre os impostos, com mínimo de <strong>R$ 50</strong>."],
  faq=[("Quem não faturou nada precisa entregar a DASN-SIMEI?","Sim. A entrega é obrigatória para todo MEI que esteve ativo no ano, mesmo com faturamento zero."),
   ("Na declaração de 2027 já vale o limite de R$ 110 mil?","Não. A declaração de 2027 é sobre o faturamento de 2026, cujo limite é de R$ 81 mil. O teto de R$ 110 mil vale para o faturamento de 2027, declarado em 2028."),
-  ("A DASN-SIMEI substitui o imposto de renda da pessoa física?","Não. São declarações diferentes: a DASN-SIMEI é da empresa, e a obrigação de declarar o IR como pessoa física depende das suas rendas."),
-  ("Errei a declaração. Dá para corrigir?","Sim. Envie uma declaração retificadora para o mesmo ano pelo Portal do Empreendedor, preenchendo todos os campos de novo.")],
+  ("A DASN-SIMEI substitui o imposto de renda da pessoa física?","Não. São declarações diferentes: a DASN-SIMEI é da empresa, e a obrigação de declarar o IR como pessoa física depende das suas rendas."),],
  rel=["relatorio-mensal-de-receitas-brutas-mei","imposto-de-renda-mei-parcela-isenta-2027","limite-mei-2027"]),
-"nota-fiscal-mei":dict(grupo="nf",pub="2026-10-30",mod="2026-11-17",tit="Como emitir nota fiscal MEI e quando ela é obrigatória",gratis=True,
- resumo=["Hoje a nota é obrigatória para vendas e serviços a <strong>empresas (CNPJ)</strong> e órgãos públicos.",
-  "Para pessoa física, só se o cliente pedir. Em 2027, a regra geral passa a exigir documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel nessas vendas.",
+"nota-fiscal-mei":dict(grupo="nf",pub="2026-10-30",mod="2026-12-28",tit="Como emitir nota fiscal MEI e quando ela é obrigatória",gratis=True,
+ resumo=["A nota é obrigatória para vendas e serviços a <strong>empresas (CNPJ)</strong> e órgãos públicos.",
+  "Para pessoa física, até o fim de 2026, só se o cliente pedir. Em 2027, a regra geral passa a exigir documento fiscal, mas a DASN-SIMEI pode cumprir esse papel nessas vendas.",
   "A NFS-e de serviços é emitida de graça no <strong>Emissor Nacional</strong> (nfse.gov.br)."],
- faq=[("O MEI precisa emitir nota para pessoa física?","Em 2026, só se o cliente pedir. Para 2027, veja a seção \"O que muda em 2027\" acima: a regra geral passa a exigir documento fiscal, mas a DASN-SIMEI poderá cumprir esse papel nessas vendas."),
+ faq=[
   ("Emitir nota fiscal de serviço tem custo?","Não. O Emissor Nacional da NFS-e (site e app) é gratuito; basta a conta gov.br nível prata ou ouro."),
   ("Venda sem nota entra no faturamento?","Sim. Ela entra no relatório mensal e conta para o limite anual de faturamento.")],
- rel=["codigo-de-tributacao-nacional-nfs-e-mei","emissao-simplificada-nfs-e-mei-servicos-favoritos","valor-aproximado-dos-tributos-nfs-e-mei"]),
-"mei-pode-ter-funcionario":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-11-08",tit="MEI pode ter funcionário? Regras e custo em 2026 e 2027",
+ rel=["emissao-simplificada-nfs-e-mei-servicos-favoritos","tributacao-do-issqn-nfs-e-mei","cancelar-nfs-e-mei-emissor-nacional"]),
+"mei-pode-ter-funcionario":dict(grupo="obr",sim=True,pub="2026-10-30",mod="2026-12-28",tit="MEI pode ter funcionário? Regras e custo em 2026 e 2027",
  resumo=["Em 2026 o MEI pode ter <strong>1 empregado</strong>. A partir de 1º/01/2027, pela LC 238/2026, até <strong>2</strong>.",
   "Cada um recebe salário mínimo ou piso da categoria. Encargos: <strong>3% de INSS + 8% de FGTS</strong>.",
-  "Custo direto em 2026: cerca de R$ 1.799 por empregado, mais 20% a 25% de 13º, férias e reservas."],
- faq=[("Posso contratar o segundo funcionário ainda em 2026?","Não. Em 2026 o limite continua sendo de 1 empregado, e contratar o segundo tira a empresa do MEI. A regra de até 2 vale a partir de 1º de janeiro de 2027."),
+  "Custo direto em 2027, no salário mínimo: <strong>R$ 1.934,73</strong> por empregado (R$ 1.799,31 em 2026), mais 13º, férias e reservas."],
+ faq=[
   ("Onde registro o funcionário do MEI?","No eSocial, no módulo simplificado, antes de a pessoa começar a trabalhar. Os encargos são pagos em uma guia única (DAE).")],
  rel=["limite-mei-2027","controle-financeiro-mei","das-mei-valor-vencimento"]),
-"controle-financeiro-mei":dict(grupo="ctrl",sim=True,pub="2026-10-30",mod="2026-11-08",tit="Controle financeiro para MEI: passo a passo com exemplo",
+"controle-financeiro-mei":dict(grupo="ctrl",sim=True,pub="2026-10-30",mod="2026-12-28",tit="Controle financeiro para MEI: passo a passo com exemplo",
  resumo=["Separe a conta da empresa da pessoal e registre <strong>toda</strong> entrada e saída, com ou sem nota.",
   "Feche o mês até o dia 20: pague o DAS, preencha o relatório mensal e veja lucro, margem e uso do limite.",
   "Defina uma retirada fixa para você, com base no lucro médio."],
@@ -1360,19 +1310,11 @@ META={
   ("Preciso registrar as despesas também?","Para o governo, o essencial são as receitas. Mas sem as despesas você não sabe o seu lucro, que é o número que mostra se o negócio vale a pena e quanto você pode retirar."),
   ("Posso usar minha conta pessoal para o MEI?","Pode, mas não é recomendado. Com uma conta só, fica muito difícil separar o que é do negócio, e o controle perde a utilidade."),
   ("Quanto tempo leva por mês?","Lançando as vendas no dia a dia, o fechamento do mês leva de 15 a 30 minutos.")],
- rel=["separar-dinheiro-pessoal-e-da-empresa-mei","relatorio-mensal-de-receitas-brutas-mei","limite-mei-2027"]),
-"separar-dinheiro-pessoal-e-da-empresa-mei":dict(grupo="ctrl",pub="2026-10-30",mod="2026-11-17",tit="MEI: como separar o dinheiro pessoal do da empresa",
- resumo=["Receba e pague tudo do negócio por uma <strong>conta PJ</strong> separada.",
-  "Defina uma retirada mensal fixa de cerca de <strong>60% a 70% do lucro médio</strong>.",
-  "Registre a retirada como \"retirada do dono\", não como despesa."],
- faq=[("O MEI é obrigado a ter conta PJ?","Não há obrigação legal, mas a conta separada é a forma mais simples de saber o que é do negócio e o que é seu."),
-  ("Quanto o MEI pode retirar por mês?","Não existe valor fixo por lei. Um ponto de partida é retirar de 60% a 70% do lucro médio dos últimos 3 meses e deixar o resto como reserva do negócio.")],
- rel=["controle-financeiro-mei","imposto-de-renda-mei-parcela-isenta-2027","reserva-de-emergencia"]),
-"planilha-relatorio-mensal-mei-gratis":dict(grupo="obr",pub="2026-10-30",mod="2026-11-17",tit="Planilha Relatório Mensal MEI grátis (Excel e Google)",
+ rel=["imposto-de-renda-mei-parcela-isenta-2027","relatorio-mensal-de-receitas-brutas-mei","limite-mei-2027"]),
+"planilha-relatorio-mensal-mei-gratis":dict(grupo="obr",pub="2026-10-30",mod="2026-12-28",tit="Planilha Relatório Mensal MEI grátis (Excel e Google)",
  resumo=["Planilha <strong>gratuita</strong>: você digita os valores do mês e o relatório sai no modelo oficial, pronto para imprimir.",
   "Soma o total do mês, o acumulado do ano e os valores da DASN-SIMEI.","Funciona no Excel e no Google Planilhas. Download direto, sem cadastro."],
  faq=[("A planilha grátis funciona no celular?","Sim, pelo app do Google Planilhas ou do Excel. Para imprimir, é mais fácil pelo computador."),
-  ("Preciso me cadastrar para baixar?","Não. O download é direto pelo botão da página."),
   ("Posso usar a planilha para 2026?","Sim. Basta mudar o ano na aba \"Valores do ano\". O modelo do relatório é o mesmo."),
   ("Preciso imprimir o relatório ou posso guardar em PDF?","O relatório precisa ser assinado e guardado por 5 anos com as notas do mês. O caminho mais seguro é imprimir e assinar; se preferir o PDF, guarde também as notas e confirme com um contador se o formato atende ao seu caso."),
   ("O que faço nos meses sem faturamento?","Deixe os valores zerados, imprima o relatório do mês e guarde, para manter a sequência documentada.")],
@@ -1383,28 +1325,66 @@ META={
   "Transforme em limites por categoria e guarde a parte do futuro assim que o dinheiro cair."],
  faq=[("E se as necessidades passarem de 50% da renda?","É comum no Brasil. Comece com 60-30-10 e vá aumentando a parte do futuro aos poucos."),
   ("Como fazer orçamento com renda variável?","Use a média dos últimos 3 meses, ou o menor valor entre eles, para ficar mais seguro.")],
- rel=["reserva-de-emergencia","como-sair-das-dividas","separar-dinheiro-pessoal-e-da-empresa-mei"]),
+ rel=["reserva-de-emergencia","como-sair-das-dividas","controle-financeiro-mei"]),
 "reserva-de-emergencia":dict(grupo="fin",pub="2026-10-30",mod="2026-11-08",tit="Reserva de emergência: quanto guardar e onde deixar",
  resumo=["Guarde de <strong>3 a 6 meses de despesas</strong> (renda estável) ou de <strong>6 a 12 meses</strong> (autônomo ou MEI).",
   "Deixe em aplicação segura e com resgate no mesmo dia, como Tesouro Selic ou CDB com liquidez diária.",
   "Comece com a meta de um mês de despesas e um valor fixo por mês."],
  faq=[("Posso deixar a reserva na poupança?","A poupança é segura e tem resgate imediato, mas costuma render menos que Tesouro Selic ou CDB com liquidez diária."),
   ("Monto a reserva ou quito as dívidas primeiro?","Dívidas de juros altos, como rotativo do cartão e cheque especial, vêm primeiro, mantendo uma reserva mínima para não voltar ao crédito no próximo imprevisto.")],
- rel=["como-fazer-orcamento-pessoal","como-sair-das-dividas","separar-dinheiro-pessoal-e-da-empresa-mei"]),
-"nfs-e-nacional-simples-nacional-novembro-2026-mei":dict(grupo="nf",pub="2026-10-31",mod="2026-12-23",tit="NFS-e Nacional: o que muda para o MEI em novembro de 2026",
- resumo=["Desde <strong>1º/11/2026</strong>, ME e EPP do Simples emitem a nota de serviço só pelo Emissor Nacional.",
-  "O MEI já usa o Emissor Nacional desde setembro de 2023: para você, <strong>nada muda agora</strong>.",
-  "O ISS continua municipal e, no MEI, segue dentro do DAS."],
- faq=[("O MEI precisa fazer algo novo por causa da mudança de novembro?","Não. O MEI já emite a NFS-e pelo Emissor Nacional desde setembro de 2023. A mudança vale para ME e EPP."),
-  ("Onde o MEI emite a nota de serviço?","No site nfse.gov.br ou no app NFS-e Mobile, com a conta gov.br nível prata ou ouro.")],
- rel=["nota-fiscal-mei","codigo-de-tributacao-nacional-nfs-e-mei","tributacao-do-issqn-nfs-e-mei"]),
+ rel=["como-fazer-orcamento-pessoal","como-sair-das-dividas","controle-financeiro-mei"]),
 "como-sair-das-dividas":dict(grupo="fin",pub="2026-11-03",mod="2026-11-08",tit="Como sair das dívidas: plano em 7 passos",
  resumo=["Liste todas as dívidas (o Registrato e a Serasa ajudam a achar as esquecidas).",
   "Quite primeiro as de <strong>juros mais altos</strong>: rotativo do cartão e cheque especial.",
   "Negocie à vista com desconto e só feche parcelas que cabem no orçamento."],
  faq=[("Por quanto tempo uma dívida pode deixar o nome negativado?","Pelo Código de Defesa do Consumidor, a negativação pode durar no máximo 5 anos. Depois de pagar, o credor deve pedir a retirada em até 5 dias úteis."),
   ("Vale pegar um empréstimo para quitar o cartão?","Pode valer se o Custo Efetivo Total for bem menor, a parcela couber no orçamento e você não voltar a usar o crédito que quitou.")],
- rel=["como-fazer-orcamento-pessoal","reserva-de-emergencia","separar-dinheiro-pessoal-e-da-empresa-mei"]),
+ rel=["como-fazer-orcamento-pessoal","reserva-de-emergencia","controle-financeiro-mei"]),
+}
+# Fontes oficiais mostradas no fim de cada guia. Só incluir páginas que foram abertas e conferidas.
+F={
+"lc238":("Lei Complementar 238/2026 (limite, empregados e perdão)","https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm"),
+"lc123":("Lei Complementar 123/2006 (Simples Nacional e MEI)","https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"),
+"dec13219":("Decreto 13.219/2026 (salário mínimo de 2027)","https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"),
+"dec8264":("Decreto 8.264/2014, artigos 8º e 9º","https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8264.htm"),
+"faqmei":("Portal do Empreendedor: perguntas frequentes do MEI","https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"),
+"rfbmei":("Receita Federal: Perguntas e Respostas MEI e Simei (PDF, versão de 2023)","https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/pergunta-resposta/PerguntaoMEI.pdf"),
+"parc":("Receita Federal: Manual do Parcelamento do MEI (PDF)","https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Manual_Parcelamento_MEI.pdf"),
+"pgfn":("PGFN: perguntas frequentes sobre o perdão do MEI","https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei"),
+"guianfse":("Guia do Emissor Público Nacional da NFS-e (PDF)","https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/guia_emissor_publico_nacional_web_snnfse-ern_versao_1-2-1.pdf"),
+"memp":("Ministério do Empreendedorismo: declaração anual no lugar da nota","https://www.gov.br/memp/pt-br/assuntos/noticias/mei-podera-usar-declaracao-anual-no-lugar-da-nota-fiscal-para-pessoas-fisicas"),
+"rfbdasn":("Receita Federal: novas medidas para MEIs na Reforma Tributária","https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/novas-medidas-simplificam-obrigacoes-da-reforma-tributaria-para-nanoempreendedores-e-meis"),
+"svbaixa":("gov.br: serviço de baixa do MEI","https://www.gov.br/pt-br/servicos/portal-do-empreendedor-quero-deixar-de-ser-mei"),
+"svdasn":("gov.br: serviço da declaração anual do MEI","https://www.gov.br/pt-br/servicos/declarar-receita-bruta-anual-para-o-mei"),
+}
+FONTES={
+"das-mei-valor-vencimento":["dec13219","lc238","pgfn","faqmei"],
+"mei-2027-o-que-muda":["lc238","dec13219","memp","pgfn"],
+"limite-mei-2027":["lc238","lc123","rfbmei"],
+"mei-pode-ter-funcionario":["lc238","dec13219","faqmei"],
+"mei-reforma-tributaria-2027-ibs-cbs-nota-fiscal":["memp","rfbdasn","lc238"],
+"nota-fiscal-mei":["guianfse","rfbmei","memp"],
+"relatorio-mensal-de-receitas-brutas-mei":["faqmei","rfbmei"],
+"planilha-relatorio-mensal-mei-gratis":["faqmei","rfbmei"],
+"dasn-simei-declaracao-anual-mei":["svdasn","rfbmei"],
+"controle-financeiro-mei":["faqmei","lc123"],
+"imposto-de-renda-mei-parcela-isenta-2027":["lc123"],
+"tributacao-do-issqn-nfs-e-mei":["guianfse","lc123"],
+"valor-aproximado-dos-tributos-nfs-e-mei":["dec8264","guianfse"],
+"cancelar-nfs-e-mei-emissor-nacional":["guianfse"],
+"codigo-de-tributacao-nacional-nfs-e-mei":["guianfse"],
+"emissao-simplificada-nfs-e-mei-servicos-favoritos":["guianfse"],
+"nota-fiscal-mei-cliente-exterior":["guianfse","rfbmei"],
+"alterar-atividade-mei-ocupacao-portal-do-empreendedor":["faqmei","rfbmei"],
+"baixa-do-mei-como-encerrar-cnpj":["svbaixa","rfbmei","pgfn","lc123"],
+"ccmei-como-emitir-certificado-mei":["faqmei"],
+"parcelamento-das-mei-como-parcelar":["parc","pgfn","lc238"],
+}
+# Guias que foram juntados a outro: a página antiga só redireciona (o GitHub Pages não faz 301;
+# o Google trata o meta refresh de 0 segundo como redirecionamento permanente).
+REDIR={
+"separar-dinheiro-pessoal-e-da-empresa-mei":"controle-financeiro-mei/#retirada",
+"nfs-e-nacional-simples-nacional-novembro-2026-mei":"nota-fiscal-mei/#nfse-nacional",
 }
 TITULOS={a[0]:a[1] for a in A}; DESCS={a[0]:a[2] for a in A}
 
@@ -1441,11 +1421,13 @@ for art in A:
     dt=f'<p class="data">Atualizado em {data_br(mod)}</p>'
     corpo=crumbs+b[:h1_fim]+dt+b[h1_fim:]
     if m.get("resumo"): corpo=com_resumo(corpo,m["resumo"])
-    corpo=com_mini_cta(corpo,prod)
+    if not m.get("sim") and not m.get("gratis"): corpo=com_mini_cta(corpo,prod)
     if m.get("faq"):
         corpo+="<h2>Perguntas frequentes</h2>"+"".join(f"<h3>{q}</h3><p>{r}</p>" for q,r in m["faq"])
+    if FONTES.get(slug):
+        corpo+='<div class="fontes"><h2>Fontes oficiais</h2><ul>'+"".join(f'<li><a href="{F[k][1]}">{html.escape(F[k][0])}</a></li>' for k in FONTES[slug])+'</ul></div>'
     if m.get("sim"): corpo=com_sim(corpo)
-    if m.get("gratis"): corpo+=gratis_box()
+    elif m.get("gratis"): corpo+=gratis_box()  # um quadro de ferramenta por guia, para não cansar o leitor
     aviso='Conteúdo informativo, não é recomendação financeira individual.' if prod=='fin' else 'Conteúdo informativo. Regras podem mudar: confirme no Portal do Empreendedor ou com um contador.'
     corpo+=cta(prod)+'<p class="aviso">'+aviso+'</p>'
     rel=[r for r in m.get("rel",[]) if r in TITULOS]
@@ -1459,6 +1441,10 @@ for art in A:
         sch.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in m["faq"]]})
     open(f"{OUT}/{slug}/index.html","w").write(page(slug+"/",m.get("tit",t),d,corpo,sch,img))
     sm.append((url,mod))
+
+for velho,novo_url in REDIR.items():
+    alvo=f"{BASE}/{novo_url}"; os.makedirs(f"{OUT}/{velho}",exist_ok=True)
+    open(f"{OUT}/{velho}/index.html","w").write(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={alvo}"><link rel="canonical" href="{alvo.split("#")[0]}"><title>Página movida | {SITE}</title></head><body><p>Este guia foi incorporado a outro: <a href="{alvo}">continue a leitura aqui</a>.</p></body></html>')
 
 # página inicial: ferramentas grátis, próximos prazos, planilhas e guias por seção
 FERIADOS=["01-01","04-21","05-01","09-07","10-12","11-02","11-15","11-20","12-25"]  # feriados nacionais fixos
@@ -1528,7 +1514,7 @@ hsch=[{"@context":"https://schema.org","@type":"WebSite","name":SITE,"url":f"{BA
 open(f"{OUT}/index.html","w").write(page("","MEI 2027: limite, DAS, nota fiscal e planilhas | MEI em Dia","Guias grátis e atualizados para o MEI: limite de R$ 110 mil em 2027, valor do DAS, nota fiscal, DASN-SIMEI e IR. Simulador do limite e planilha grátis.",home,hsch,tipo="website"))
 
 # página Sobre (confiança e fontes)
-SOBRE_MOD="2026-11-08"
+SOBRE_MOD="2026-12-28"
 sobre=f"""<nav class="crumbs"><a href="{BASE}/">Início</a></nav><h1>Sobre o MEI em Dia</h1><p class="data">Atualizado em {data_br(SOBRE_MOD)}</p>
 <p>O MEI em Dia publica guias gratuitos e diretos sobre as obrigações do Microempreendedor Individual e sobre organização do dinheiro: limite de faturamento, DAS, nota fiscal, relatório mensal, declaração anual, orçamento e dívidas.</p>
 <h2>De onde vêm as informações</h2>
@@ -1537,7 +1523,11 @@ sobre=f"""<nav class="crumbs"><a href="{BASE}/">Início</a></nav><h1>Sobre o MEI
 <li><strong>Portal da NFS-e Nacional</strong> (nfse.gov.br): emissão de nota fiscal de serviço.</li>
 <li><strong>Banco Central</strong> e órgãos de defesa do consumidor: crédito, dívidas e direitos do consumidor.</li></ul>
 <h2>Como os guias são atualizados</h2>
-<p>Cada guia mostra a data da última atualização. Quando uma regra muda (novo salário mínimo, novo prazo, mudança da Reforma Tributária), o guia é revisado. Valores que dependem de regra ainda em discussão aparecem identificados como previsão.</p>
+<p>Cada guia mostra a data da última atualização. Os guias do MEI trazem, no fim, os links das fontes oficiais. Quando uma regra muda (novo salário mínimo, novo prazo, mudança da Reforma Tributária), o guia é revisado. Valores que dependem de regra ainda em discussão aparecem identificados como previsão.</p>
+<h2>O que foi corrigido em dezembro de 2026</h2>
+<ul><li>DAS de 2027: saiu a previsão (R$ 88,05 a R$ 93,05) e entrou o valor oficial (R$ 88,15 a R$ 93,15), com o salário mínimo de R$ 1.743.</li>
+<li>CBS e IBS: a data de início passou de janeiro para 1º de março de 2027, por acordo no STF.</li>
+<li>Relatório mensal: incluída a regra da venda a prazo, que entra no mês da venda.</li></ul>
 <h2>Como o site se mantém</h2>
 <p>O site é gratuito e se mantém com a venda de duas planilhas: a Planilha MEI 2027 e a Planilha Financeira Pessoal 2027. As chamadas para essas planilhas aparecem identificadas nos guias.</p>
 <h2>Limites deste conteúdo</h2>
